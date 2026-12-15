@@ -1,0 +1,31 @@
+[Script Info]
+; Seminar lecture SEMI4_2: English over the Japanese captions burned into the picture (title cards, name plates,
+; info bars, topic captions), each on a black box over the caption. Made by tools/semi_caps_ass.py from
+; script/en/semi_caps.tsv - edit that, not this file.
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: CapBox,Arial,20,&H00000000,&H00000000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Cap,Arial,28,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.79,0:00:08.53,CapBox,,0,0,0,,{\pos(0,0)\p1}m 29 615 l 583 615 l 583 701 l 29 701{\p0}
+Dialogue: 3,0:00:00.79,0:00:08.53,Cap,,0,0,0,,{\pos(306,658)\fs34\c&H0080FFC0&}▷ Amid the mood of restraint
+Dialogue: 2,0:01:04.99,0:01:08.59,CapBox,,0,0,0,,{\pos(0,0)\p1}m 62 391 l 304 391 l 304 461 l 62 461{\p0}
+Dialogue: 3,0:01:04.99,0:01:08.59,Cap,,0,0,0,,{\pos(183,426)\fs34}Sara Nome
+Dialogue: 2,0:01:11.56,0:01:15.87,CapBox,,0,0,0,,{\pos(0,0)\p1}m 62 391 l 304 391 l 304 461 l 62 461{\p0}
+Dialogue: 3,0:01:11.56,0:01:15.87,Cap,,0,0,0,,{\pos(183,426)\fs34}Mao Nome
+Dialogue: 2,0:01:16.00,0:01:24.11,CapBox,,0,0,0,,{\pos(0,0)\p1}m 484 391 l 676 391 l 676 465 l 484 465{\p0}
+Dialogue: 3,0:01:16.00,0:01:24.11,Cap,,0,0,0,,{\pos(580,428)\fs34}Shin Kudo
+Dialogue: 2,0:01:30.25,0:01:55.14,CapBox,,0,0,0,,{\pos(0,0)\p1}m 168 455 l 674 455 l 674 657 l 168 657{\p0}
+Dialogue: 3,0:01:30.25,0:01:55.14,Cap,,0,0,0,,{\pos(421,556)\fs34}Voice of Shin Kudo\NKenichi Suzumura
+Dialogue: 2,0:01:55.14,0:02:22.00,CapBox,,0,0,0,,{\pos(0,0)\p1}m 158 455 l 664 455 l 664 657 l 158 657{\p0}
+Dialogue: 3,0:01:55.14,0:02:22.00,Cap,,0,0,0,,{\pos(411,556)\fs34}Voice of Sara Nome\NSanae Kobayashi
+Dialogue: 2,0:02:22.00,0:02:42.95,CapBox,,0,0,0,,{\pos(0,0)\p1}m 168 455 l 674 455 l 674 657 l 168 657{\p0}
+Dialogue: 3,0:02:22.00,0:02:42.95,Cap,,0,0,0,,{\pos(421,556)\fs34}Voice of Mao Nome\NYuka Nanri

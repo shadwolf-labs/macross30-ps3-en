@@ -1,0 +1,29 @@
+[Script Info]
+; Seminar lecture SEMI5_3: English over the Japanese captions burned into the picture (title cards, name plates,
+; info bars, topic captions), each on a black box over the caption. Made by tools/semi_caps_ass.py from
+; script/en/semi_caps.tsv - edit that, not this file.
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: CapBox,Arial,20,&H00000000,&H00000000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Cap,Arial,28,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:01.66,0:00:09.63,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 592 615 l 592 701 l 58 701{\p0}
+Dialogue: 3,0:00:01.66,0:00:09.63,Cap,,0,0,0,,{\pos(325,658)\fs34\c&H0080FFC0&}▷ Meeting Klan
+Dialogue: 2,0:01:02.62,0:01:10.46,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 632 615 l 632 701 l 58 701{\p0}
+Dialogue: 3,0:01:02.62,0:01:10.46,Cap,,0,0,0,,{\pos(345,658)\fs34\c&H0080FFC0&}▷ Meeting Grace
+Dialogue: 2,0:02:04.61,0:02:12.06,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 506 615 l 506 701 l 58 701{\p0}
+Dialogue: 3,0:02:04.61,0:02:12.06,Cap,,0,0,0,,{\pos(282,658)\fs34\c&H0080FFC0&}▷ Alto's appeal
+Dialogue: 2,0:03:23.99,0:03:32.04,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 540 615 l 540 701 l 58 701{\p0}
+Dialogue: 3,0:03:23.99,0:03:32.04,Cap,,0,0,0,,{\pos(299,658)\fs34\c&H0080FFC0&}▷ Sheryl's appeal
+Dialogue: 2,0:04:41.74,0:04:49.71,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 506 615 l 506 701 l 58 701{\p0}
+Dialogue: 3,0:04:41.74,0:04:49.71,Cap,,0,0,0,,{\pos(282,658)\fs34\c&H0080FFC0&}▷ Ranka's appeal
+Dialogue: 2,0:06:01.98,0:06:09.83,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 506 615 l 506 701 l 58 701{\p0}
+Dialogue: 3,0:06:01.98,0:06:09.83,Cap,,0,0,0,,{\pos(282,658)\fs34\c&H0080FFC0&}▷ Ozma's appeal

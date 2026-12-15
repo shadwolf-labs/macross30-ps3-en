@@ -1,0 +1,35 @@
+[Script Info]
+; Seminar lecture SEMI3_2: English over the Japanese captions burned into the picture (title cards, name plates,
+; info bars, topic captions), each on a black box over the caption. Made by tools/semi_caps_ass.py from
+; script/en/semi_caps.tsv - edit that, not this file.
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: CapBox,Arial,20,&H00000000,&H00000000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Cap,Arial,28,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:17.31,0:00:19.08,CapBox,,0,0,0,,{\pos(0,0)\p1}m 62 423 l 534 423 l 534 493 l 62 493{\p0}
+Dialogue: 3,0:00:17.31,0:00:19.08,Cap,,0,0,0,,{\pos(298,458)\fs34}Maximilian Jenius
+Dialogue: 2,0:00:19.61,0:00:21.28,CapBox,,0,0,0,,{\pos(0,0)\p1}m 146 385 l 658 385 l 658 459 l 146 459{\p0}
+Dialogue: 3,0:00:19.61,0:00:21.28,Cap,,0,0,0,,{\pos(402,422)\fs34}Milia Fallyna Jenius
+Dialogue: 2,0:00:23.98,0:00:30.85,CapBox,,0,0,0,,{\pos(0,0)\p1}m 70 415 l 426 415 l 426 493 l 70 493{\p0}
+Dialogue: 3,0:00:23.98,0:00:30.85,Cap,,0,0,0,,{\pos(248,454)\fs34}Mylene Jenius
+Dialogue: 2,0:00:35.26,0:00:43.60,CapBox,,0,0,0,,{\pos(0,0)\p1}m 160 455 l 666 455 l 666 653 l 160 653{\p0}
+Dialogue: 3,0:00:35.26,0:00:43.60,Cap,,0,0,0,,{\pos(413,554)\fs34}Voice of Basara Nekki\NNobutoshi Kanna
+Dialogue: 2,0:00:44.67,0:00:51.07,CapBox,,0,0,0,,{\pos(0,0)\p1}m 128 451 l 678 451 l 678 653 l 128 653{\p0}
+Dialogue: 3,0:00:44.67,0:00:51.07,Cap,,0,0,0,,{\pos(403,552)\fs34}Voice of Mylene Jenius\NTomo Sakurai
+Dialogue: 2,0:00:51.07,0:01:08.56,CapBox,,0,0,0,,{\pos(0,0)\p1}m 116 451 l 698 451 l 698 653 l 116 653{\p0}
+Dialogue: 3,0:00:51.07,0:01:08.56,Cap,,0,0,0,,{\pos(407,552)\fs34}Voice of Maximilian Jenius\NSho Hayami
+Dialogue: 2,0:01:12.00,0:01:20.70,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 578 615 l 578 701 l 58 701{\p0}
+Dialogue: 3,0:01:12.00,0:01:20.70,Cap,,0,0,0,,{\pos(318,658)\fs34\c&H0080FFC0&}▷ Meeting Basara
+Dialogue: 2,0:01:51.53,0:01:59.51,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 610 615 l 610 701 l 58 701{\p0}
+Dialogue: 3,0:01:51.53,0:01:59.51,Cap,,0,0,0,,{\pos(334,658)\fs34\c&H0080FFC0&}▷ Meeting Mylene
+Dialogue: 2,0:02:50.99,0:02:59.10,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 606 615 l 606 701 l 58 701{\p0}
+Dialogue: 3,0:02:50.99,0:02:59.10,Cap,,0,0,0,,{\pos(332,658)\fs34\c&H0080FFC0&}▷ Meeting Max

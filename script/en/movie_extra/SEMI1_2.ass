@@ -1,0 +1,27 @@
+[Script Info]
+; Seminar lecture SEMI1_2: English over the Japanese captions burned into the picture (title cards, name plates,
+; info bars, topic captions), each on a black box over the caption. Made by tools/semi_caps_ass.py from
+; script/en/semi_caps.tsv - edit that, not this file.
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: CapBox,Arial,20,&H00000000,&H00000000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Cap,Arial,28,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:21.91,0:00:29.39,CapBox,,0,0,0,,{\pos(0,0)\p1}m 10 619 l 639 619 l 639 697 l 10 697{\p0}
+Dialogue: 3,0:00:21.91,0:00:29.39,Cap,,0,0,0,,{\pos(325,658)\fs34\c&H0080FFC0&}▷ Battleship robots and the city
+Dialogue: 2,0:00:44.37,0:00:51.91,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 619 l 614 619 l 614 697 l 58 697{\p0}
+Dialogue: 3,0:00:44.37,0:00:51.91,Cap,,0,0,0,,{\pos(336,658)\fs34\c&H0080FFC0&}▷ The birth of Lynn Minmay
+Dialogue: 2,0:01:11.36,0:01:19.30,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 619 l 814 619 l 814 697 l 58 697{\p0}
+Dialogue: 3,0:01:11.36,0:01:19.30,Cap,,0,0,0,,{\pos(436,658)\fs34\c&H0080FFC0&}▷ Alien cultures and culture shock
+Dialogue: 2,0:01:57.97,0:02:05.52,CapBox,,0,0,0,,{\pos(0,0)\p1}m 16 619 l 532 619 l 532 697 l 16 697{\p0}
+Dialogue: 3,0:01:57.97,0:02:05.52,Cap,,0,0,0,,{\pos(274,658)\fs34\c&H0080FFC0&}▷ Songs and ending the war
+Dialogue: 2,0:02:30.01,0:02:37.68,CapBox,,0,0,0,,{\pos(0,0)\p1}m 43 619 l 425 619 l 425 697 l 43 697{\p0}
+Dialogue: 3,0:02:30.01,0:02:37.68,Cap,,0,0,0,,{\pos(234,658)\fs34\c&H0080FFC0&}▷ The love triangle

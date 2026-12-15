@@ -1,0 +1,37 @@
+[Script Info]
+; Seminar lecture SEMI6_5: English over the Japanese captions burned into the picture (title cards, name plates,
+; info bars, topic captions), each on a black box over the caption. Made by tools/semi_caps_ass.py from
+; script/en/semi_caps.tsv - edit that, not this file.
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: CapBox,Arial,20,&H00000000,&H00000000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Cap,Arial,28,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:01:11.80,0:01:31.00,CapBox,,0,0,0,,{\pos(0,0)\p1}m 0 572 l 1280 572 l 1280 696 l 0 696{\p0}
+Dialogue: 3,0:01:11.80,0:01:16.28,Cap,,0,0,0,,{\move(1693,634,-816,634)\fs22}Voice cast\NLecturer Sheryl Nome: Aya Endo
+Dialogue: 3,0:01:12.08,0:01:17.28,Cap,,0,0,0,,{\move(2096,634,-816,634)\fs22}Planning: Kaori Onishi
+Dialogue: 3,0:01:13.08,0:01:18.28,Cap,,0,0,0,,{\move(2096,634,-816,634)\fs22}Camera: Kuniyasu Shimotsuma, Kazutoshi Hashiguchi,\NKunji Fujimoto, Taro Yokoyama, Tadashi Sato
+Dialogue: 3,0:01:15.08,0:01:20.28,Cap,,0,0,0,,{\move(2096,634,-816,634)\fs22}Sound: Makoto Kato, Noriyuki Yamane,\NHaruna Izumi, Miki Kuzuu, Hiroki Uto
+Dialogue: 3,0:01:16.08,0:01:21.28,Cap,,0,0,0,,{\move(2096,634,-816,634)\fs22}Lighting: Yukihiro Tamegai,\NMasahiro Hida, Hiroyuki Hara
+Dialogue: 3,0:01:17.08,0:01:22.28,Cap,,0,0,0,,{\move(2096,634,-816,634)\fs22}Editing (EED): Mitsuo Okamoto,\NMasakazu Ogawa
+Dialogue: 3,0:01:18.08,0:01:23.28,Cap,,0,0,0,,{\move(2096,634,-816,634)\fs22}Audio mix (MA): Tetsuya Arikawa
+Dialogue: 3,0:01:19.08,0:01:24.28,Cap,,0,0,0,,{\move(2096,634,-816,634)\fs22}Technical support: Loop,\NNouvelle Vague, Kyoritsu Eizo
+Dialogue: 3,0:01:20.08,0:01:25.28,Cap,,0,0,0,,{\move(2096,634,-816,634)\fs22}Makeup: ELI, Yumi Nakata
+Dialogue: 3,0:01:21.08,0:01:26.28,Cap,,0,0,0,,{\move(2096,634,-816,634)\fs22}CG support: I was a Ballerina co., ltd.
+Dialogue: 3,0:01:22.58,0:01:27.78,Cap,,0,0,0,,{\move(2096,634,-816,634)\fs22}Interview support: Satelight,\NTechno Sound, Kyoko Tsutamura, Tomomi Yano
+Dialogue: 3,0:01:24.08,0:01:29.28,Cap,,0,0,0,,{\move(2096,634,-816,634)\fs22}Director: Masatoshi Ishikawa
+Dialogue: 3,0:01:25.08,0:01:30.28,Cap,,0,0,0,,{\move(2096,634,-816,634)\fs22}Producers: Shinichi Hirai, Ken Shimonuruyu,\NHisanori Kunisaki
+Dialogue: 3,0:01:26.08,0:01:31.00,Cap,,0,0,0,,{\move(2096,634,-659,634)\fs22}Production: Amazon Laterna
+Dialogue: 3,0:01:27.08,0:01:31.00,Cap,,0,0,0,,{\move(2096,634,-99,634)\fs22}Produced by: Big West,\NBandai Namco Games
+Dialogue: 2,0:00:03.79,0:00:11.30,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 806 615 l 806 701 l 58 701{\p0}
+Dialogue: 3,0:00:03.79,0:00:11.30,Cap,,0,0,0,,{\pos(432,658)\fs34\c&H0080FFC0&}▷ Reaching Macross's 30th anniversary
+Dialogue: 2,0:01:31.92,0:01:37.45,CapBox,,0,0,0,,{\pos(0,0)\p1}m 10 581 l 777 581 l 777 697 l 10 697{\p0}
+Dialogue: 3,0:01:31.92,0:01:37.45,Cap,,0,0,0,,{\pos(394,639)\fs23}© 1982,1984,1994,1995,1997,1999,2000,2002 Big West\N© 2007 Big West / Macross F Production Committee, MBS\N© 2009,2011 Big West / Macross F Movie Production Committee\N© 2012 NBGI

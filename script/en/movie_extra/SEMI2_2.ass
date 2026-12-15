@@ -1,0 +1,35 @@
+[Script Info]
+; Seminar lecture SEMI2_2: English over the Japanese captions burned into the picture (title cards, name plates,
+; info bars, topic captions), each on a black box over the caption. Made by tools/semi_caps_ass.py from
+; script/en/semi_caps.tsv - edit that, not this file.
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: CapBox,Arial,20,&H00000000,&H00000000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Cap,Arial,28,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:13.97,0:00:16.64,CapBox,,0,0,0,,{\pos(0,0)\p1}m 54 427 l 378 427 l 378 497 l 54 497{\p0}
+Dialogue: 3,0:00:13.97,0:00:16.64,Cap,,0,0,0,,{\pos(216,462)\fs34}Isamu Dyson
+Dialogue: 2,0:00:16.64,0:00:19.48,CapBox,,0,0,0,,{\pos(0,0)\p1}m 218 427 l 618 427 l 618 501 l 218 501{\p0}
+Dialogue: 3,0:00:16.64,0:00:19.48,Cap,,0,0,0,,{\pos(418,464)\fs34}Guld Goa Bowman
+Dialogue: 2,0:00:24.45,0:00:27.48,CapBox,,0,0,0,,{\pos(0,0)\p1}m 62 427 l 406 427 l 406 501 l 62 501{\p0}
+Dialogue: 3,0:00:24.45,0:00:27.48,Cap,,0,0,0,,{\pos(234,464)\fs34}Myung Fang Lone
+Dialogue: 2,0:00:44.30,0:01:02.09,CapBox,,0,0,0,,{\pos(0,0)\p1}m 114 455 l 698 455 l 698 653 l 114 653{\p0}
+Dialogue: 3,0:00:44.30,0:01:02.09,Cap,,0,0,0,,{\pos(406,554)\fs34}Voice of Isamu Dyson\NTakumi Yamazaki
+Dialogue: 2,0:01:03.52,0:01:26.84,CapBox,,0,0,0,,{\pos(0,0)\p1}m 118 455 l 682 455 l 682 653 l 118 653{\p0}
+Dialogue: 3,0:01:03.52,0:01:26.84,Cap,,0,0,0,,{\pos(400,554)\fs34}Voice of Myung Fang Lone\NRica Fukami
+Dialogue: 2,0:01:30.51,0:01:39.02,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 619 l 598 619 l 598 697 l 58 697{\p0}
+Dialogue: 3,0:01:30.51,0:01:39.02,Cap,,0,0,0,,{\pos(328,658)\fs34\c&H0080FFC0&}▷ Meeting Isamu
+Dialogue: 2,0:01:52.00,0:02:00.74,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 619 l 526 619 l 526 697 l 58 697{\p0}
+Dialogue: 3,0:01:52.00,0:02:00.74,Cap,,0,0,0,,{\pos(292,658)\fs34\c&H0080FFC0&}▷ Meeting Myung
+Dialogue: 2,0:02:19.00,0:02:27.54,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 619 l 486 619 l 486 697 l 58 697{\p0}
+Dialogue: 3,0:02:19.00,0:02:27.54,Cap,,0,0,0,,{\pos(272,658)\fs34\c&H0080FFC0&}▷ Isamu's appeal
+Dialogue: 2,0:02:49.99,0:02:58.90,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 619 l 450 619 l 450 697 l 58 697{\p0}
+Dialogue: 3,0:02:49.99,0:02:58.90,Cap,,0,0,0,,{\pos(254,658)\fs34\c&H0080FFC0&}▷ Myung's appeal

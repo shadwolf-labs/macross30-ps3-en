@@ -1,0 +1,21 @@
+[Script Info]
+; Seminar lecture SEMI2_5: English over the Japanese captions burned into the picture (title cards, name plates,
+; info bars, topic captions), each on a black box over the caption. Made by tools/semi_caps_ass.py from
+; script/en/semi_caps.tsv - edit that, not this file.
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: CapBox,Arial,20,&H00000000,&H00000000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Cap,Arial,28,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:01.46,0:00:09.00,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 619 l 678 619 l 678 697 l 58 697{\p0}
+Dialogue: 3,0:00:01.46,0:00:09.00,Cap,,0,0,0,,{\pos(368,658)\fs34\c&H0080FFC0&}▷ Macross Plus highlights
+Dialogue: 2,0:01:25.44,0:01:38.02,CapBox,,0,0,0,,{\pos(0,0)\p1}m 110 183 l 434 183 l 434 313 l 110 313{\p0}
+Dialogue: 3,0:01:25.44,0:01:38.02,Cap,,0,0,0,,{\pos(272,248)\fs34}Next time...\NMacross 7

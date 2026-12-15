@@ -1,0 +1,23 @@
+[Script Info]
+; Seminar lecture SEMI4_5: English over the Japanese captions burned into the picture (title cards, name plates,
+; info bars, topic captions), each on a black box over the caption. Made by tools/semi_caps_ass.py from
+; script/en/semi_caps.tsv - edit that, not this file.
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: CapBox,Arial,20,&H00000000,&H00000000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Cap,Arial,28,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:03.99,0:00:11.37,CapBox,,0,0,0,,{\pos(0,0)\p1}m 42 615 l 690 615 l 690 701 l 42 701{\p0}
+Dialogue: 3,0:00:03.99,0:00:11.37,Cap,,0,0,0,,{\pos(366,658)\fs34\c&H0080FFC0&}▷ Where are Sara and Shin headed?
+Dialogue: 2,0:01:26.98,0:01:35.89,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 486 615 l 486 701 l 58 701{\p0}
+Dialogue: 3,0:01:26.98,0:01:35.89,Cap,,0,0,0,,{\pos(272,658)\fs34\c&H0080FFC0&}▷ What became of Mao
+Dialogue: 2,0:03:24.39,0:03:36.04,CapBox,,0,0,0,,{\pos(0,0)\p1}m 114 179 l 494 179 l 494 313 l 114 313{\p0}
+Dialogue: 3,0:03:24.39,0:03:36.04,Cap,,0,0,0,,{\pos(304,246)\fs34}Next time...\NMacross Frontier

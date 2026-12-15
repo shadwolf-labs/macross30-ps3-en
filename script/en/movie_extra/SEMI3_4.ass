@@ -1,0 +1,21 @@
+[Script Info]
+; Seminar lecture SEMI3_4: English over the Japanese captions burned into the picture (title cards, name plates,
+; info bars, topic captions), each on a black box over the caption. Made by tools/semi_caps_ass.py from
+; script/en/semi_caps.tsv - edit that, not this file.
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: CapBox,Arial,20,&H00000000,&H00000000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Cap,Arial,28,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:01.99,0:00:09.90,CapBox,,0,0,0,,{\pos(0,0)\p1}m 10 615 l 487 615 l 487 701 l 10 701{\p0}
+Dialogue: 3,0:00:01.99,0:00:09.90,Cap,,0,0,0,,{\pos(248,658)\fs34\c&H0080FFC0&}▷ The power of the songs
+Dialogue: 2,0:02:34.01,0:02:42.82,CapBox,,0,0,0,,{\pos(0,0)\p1}m 10 615 l 601 615 l 601 701 l 10 701{\p0}
+Dialogue: 3,0:02:34.01,0:02:42.82,Cap,,0,0,0,,{\pos(306,658)\fs34\c&H0080FFC0&}▷ Where the love triangle goes

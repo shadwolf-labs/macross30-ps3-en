@@ -1,0 +1,37 @@
+[Script Info]
+; Seminar lecture SEMI5_1: English over the Japanese captions burned into the picture (title cards, name plates,
+; info bars, topic captions), each on a black box over the caption. Made by tools/semi_caps_ass.py from
+; script/en/semi_caps.tsv - edit that, not this file.
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: CapBox,Arial,20,&H00000000,&H00000000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Cap,Arial,28,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:02.79,0:00:05.06,CapBox,,0,0,0,,{\pos(0,0)\p1}m 323 523 l 953 523 l 953 597 l 323 597{\p0}
+Dialogue: 3,0:00:02.79,0:00:05.06,Cap,,0,0,0,,{\pos(638,560)\fs34}Macross 30th Anniversary Program
+Dialogue: 2,0:00:05.70,0:00:13.00,CapBox,,0,0,0,,{\pos(0,0)\p1}m 402 127 l 878 127 l 878 205 l 402 205{\p0}
+Dialogue: 3,0:00:05.70,0:00:13.00,Cap,,0,0,0,,{\pos(640,166)\fs34}Special Intensive Course
+Dialogue: 2,0:00:05.70,0:00:13.00,CapBox,,0,0,0,,{\pos(0,0)\p1}m 316 571 l 964 571 l 964 689 l 316 689{\p0}
+Dialogue: 3,0:00:05.70,0:00:13.00,Cap,,0,0,0,,{\pos(640,630)\fs34}Macross Super-Dimension Seminar!!\NLecture 5
+Dialogue: 2,0:00:21.11,0:00:26.35,CapBox,,0,0,0,,{\pos(0,0)\p1}m 558 531 l 1142 531 l 1142 677 l 558 677{\p0}
+Dialogue: 3,0:00:21.11,0:00:26.35,Cap,,0,0,0,,{\pos(850,604)\fs34}Galactic Macross History\NLecturer Sheryl Nome
+Dialogue: 2,0:00:26.85,0:00:33.96,CapBox,,0,0,0,,{\pos(0,0)\p1}m 10 511 l 925 511 l 925 697 l 10 697{\p0}
+Dialogue: 3,0:00:26.85,0:00:33.96,Cap,,0,0,0,,{\pos(467,604)\fs34}TV series: Apr 2008 - Sep 2008, 25 episodes\NMovie: The False Songstress (released Nov 2009)\NMovie: The Wings of Goodbye (released Feb 2011)
+Dialogue: 2,0:01:02.99,0:01:10.73,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 574 615 l 574 701 l 58 701{\p0}
+Dialogue: 3,0:01:02.99,0:01:10.73,Cap,,0,0,0,,{\pos(316,658)\fs34\c&H0080FFC0&}▷ Macross 25th anniversary
+Dialogue: 2,0:02:30.94,0:02:38.38,CapBox,,0,0,0,,{\pos(0,0)\p1}m 48 615 l 678 615 l 678 701 l 48 701{\p0}
+Dialogue: 3,0:02:30.94,0:02:38.38,Cap,,0,0,0,,{\pos(363,658)\fs34\c&H0080FFC0&}▷ What Macross F set out to show
+Dialogue: 2,0:02:44.99,0:02:52.76,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 524 615 l 524 701 l 58 701{\p0}
+Dialogue: 3,0:02:44.99,0:02:52.76,Cap,,0,0,0,,{\pos(291,658)\fs34\c&H0080FFC0&}▷ Two heroines
+Dialogue: 2,0:04:58.92,0:05:06.46,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 528 615 l 528 701 l 58 701{\p0}
+Dialogue: 3,0:04:58.92,0:05:06.46,Cap,,0,0,0,,{\pos(293,658)\fs34\c&H0080FFC0&}▷ Links with reality
+Dialogue: 2,0:06:00.95,0:06:08.49,CapBox,,0,0,0,,{\pos(0,0)\p1}m 34 615 l 664 615 l 664 701 l 34 701{\p0}
+Dialogue: 3,0:06:00.95,0:06:08.49,Cap,,0,0,0,,{\pos(349,658)\fs34\c&H0080FFC0&}▷ Macross history, all connected

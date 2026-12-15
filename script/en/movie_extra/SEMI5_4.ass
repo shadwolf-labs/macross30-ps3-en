@@ -1,0 +1,29 @@
+[Script Info]
+; Seminar lecture SEMI5_4: English over the Japanese captions burned into the picture (title cards, name plates,
+; info bars, topic captions), each on a black box over the caption. Made by tools/semi_caps_ass.py from
+; script/en/semi_caps.tsv - edit that, not this file.
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: CapBox,Arial,20,&H00000000,&H00000000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Cap,Arial,28,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.99,0:00:09.17,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 502 615 l 502 701 l 58 701{\p0}
+Dialogue: 3,0:00:00.99,0:00:09.17,Cap,,0,0,0,,{\pos(280,658)\fs34\c&H0080FFC0&}▷ Klan's appeal
+Dialogue: 2,0:01:00.85,0:01:08.39,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 542 615 l 542 701 l 58 701{\p0}
+Dialogue: 3,0:01:00.85,0:01:08.39,Cap,,0,0,0,,{\pos(300,658)\fs34\c&H0080FFC0&}▷ Grace's appeal
+Dialogue: 2,0:01:46.76,0:01:54.60,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 536 615 l 536 701 l 58 701{\p0}
+Dialogue: 3,0:01:46.76,0:01:54.60,Cap,,0,0,0,,{\pos(297,658)\fs34\c&H0080FFC0&}▷ Grace's sudden change
+Dialogue: 2,0:02:35.35,0:02:42.92,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 826 615 l 826 701 l 58 701{\p0}
+Dialogue: 3,0:02:35.35,0:02:42.92,Cap,,0,0,0,,{\pos(442,658)\fs34\c&H0080FFC0&}▷ Pineapple salad and "Pine Cake"
+Dialogue: 2,0:03:22.73,0:03:30.13,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 504 615 l 504 701 l 58 701{\p0}
+Dialogue: 3,0:03:22.73,0:03:30.13,Cap,,0,0,0,,{\pos(281,658)\fs34\c&H0080FFC0&}▷ Rumors at S.M.S.
+Dialogue: 2,0:04:01.83,0:04:09.31,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 492 615 l 492 701 l 58 701{\p0}
+Dialogue: 3,0:04:01.83,0:04:09.31,Cap,,0,0,0,,{\pos(275,658)\fs34\c&H0080FFC0&}▷ Michel's death

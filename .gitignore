@@ -1,0 +1,26 @@
+# Original disc, test discs and patches: never commit
+*.iso
+*.ISO
+*.xdelta
+/test_*/
+# Anything extracted from the disc, and analysis output (screens, audio, transcripts, Ghidra)
+/work/
+/captures/
+/out/
+/rows.pkl
+*.log
+# Downloaded programs (emulator, firmware, Ghidra): not ours
+/dl/
+/devtools/
+# The game's Japanese script: the spreadsheet, and files holding the game's Japanese lines or code in bulk
+/script/*.xlsx
+/script/en/movies.json
+/script/en/seminar_1.json
+/script/en/seminar_2.json
+/script/en/semi_caps.tsv
+/tools/lua_code.json
+# Python caches
+__pycache__/
+*.pyc
+# Local Claude Code state
+/.claude/

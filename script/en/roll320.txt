@@ -1,0 +1,383 @@
+# Ending movie 320 staff roll, English (one line per text line of the roll, top to bottom).
+# C<tab>text = centred line; K<tab>text = line already in English, kept (no box); T<tab>left<tab>right = two columns (character / role, then name); # = comment.
+# Names given name first; (?) = usual reading, not confirmed.
+C	Macross 30
+C	~Voices across the Galaxy~
+C	[Planning]
+C	Kamon Onishi
+C	[Original Work]
+C	Shoji Kawamori / Studio Nue
+C	[Supervisor]
+C	Shoji Kawamori
+C	[Cast]
+T	Rion Sakaki	Miyu Irino
+T	Aisha Blanchette	Marina Inoue
+T	Mina Forte	Haruka Chisuga
+T	Rod Baltmer	Mamoru Miyano
+T	May Leeron	Ayana Taketatsu
+T	Guinness Mordler	Hiroyuki Yoshino
+T	Ushio Todo	Joji Nakata
+T	Mia Sakaki	Ayana Taketatsu
+T	Havamal Soldier (M)	Shuichiro Otani
+T	Havamal Soldier (F)	Ariyo Sato (?)
+T	Bandit (M) 1	Shigeyuki Susaki
+T	Bandit (M) 2	Yuta Odagaki
+T	Bandit (F) 1	Yurin
+T	Bandit (F) 2	Mina
+C	- Macross Zero -
+T	Shin Kudo	Kenichi Suzumura
+T	Sara Nome	Sanae Kobayashi
+T	Mao Nome	Yuka Nanri
+T	Nora Polyansky	Minami Takayama
+T	D.D. Ivanov	Ryuzaburo Otomo
+C	- Super Dimension Fortress Macross -
+T	Hikaru Ichijyo	Kenji Nojima
+T	Lynn Minmay	Mari Iijima
+T	Misa Hayase	Mika Doi
+T	Quamzin Kravshera	Kosuke Meguro
+C	- Macross Plus -
+T	Isamu Dyson	Takumi Yamazaki
+T	Guld Goa Bowman	Unsho Ishizuka
+T	Myung Fang Lone	Rica Fukami
+T	Sharon Apple	Mako Hyodo
+C	- Macross 7 -
+T	Basara Nekki	Nobutoshi Kanna
+T	Mylene Jenius	Tomo Sakurai
+T	Gamlin Kizaki	Takehito Koyasu
+T	Maximilian Jenius	Sho Hayami
+T	Milia F. Jenius	Eri Takeda
+C	- Macross F -
+T	Alto Saotome	Yuichi Nakamura
+T	Ranka Lee	Megumi Nakajima
+T	Sheryl Nome	Aya Endo
+T	Michael Blanc	Hiroshi Kamiya
+T	Luca Angeloni	Jun Fukuyama
+T	Ozma Lee	Katsuyuki Konishi
+T	Klan Klang	Megumi Toyoguchi
+T	Jeffrey Wilder	Toru Okawa
+T	Brera Sterne	Soichiro Hoshi
+T	Grace O'Connor	Kikuko Inoue
+C	[Opening Theme]
+C	"Planet Cradle"
+C	Lyrics, Music & Arrangement: kz (livetune)
+C	Vocals: Haruka Chisuga
+C	[Ending Theme]
+C	"Wandering"
+C	Lyrics, Music & Arrangement: kz (livetune)
+C	Vocals: Haruka Chisuga
+C	[Music Producer]
+C	Shiro Sasaki
+C	[Music Cooperation]
+C	Masao Ito (?)
+C	Yusuke Suzuki
+C	- Sound Production -
+C	Techno Sound Co., Ltd.
+C	[Sound Director]
+C	Toshihiko Nakajima
+C	[Recording]
+C	Hiromi Yamaguchi (Triscle Studio)
+C	[Production Desk]
+C	Kyoko Shimamura
+C	[Production]
+C	Tomomi Yano
+C	[Recording Studios]
+C	Triscle Studio
+C	Aoi Studio
+C	[Scenario]
+C	Ukyo Kodachi
+C	ARTDINK Corporation
+C	[Logo Design]
+C	Akinobu Chiku (?)
+C	- Game Staff -
+C	ARTDINK Corporation
+C	Studio ARTDINK Inc.
+C	[Development Producer]
+C	Masanori Yagi
+C	[Development Assistant Producer]
+C	Tatsuya Iijima
+C	[Director]
+C	Takenori Iwasaki
+C	[Assistant Director]
+C	Yasuo Omura
+C	[Programming Lead]
+C	Kazuki Ozawa (?)
+C	[Programmers]
+C	Shinichi Senoo
+C	Hiroki Kurihara
+C	Yuichi Ishiguro (Nextop Ltd.)
+C	Yoshikazu Tanaka
+C	Kenichi Hashimoto
+C	Shigeyoshi Ando (?)
+C	Sumiaki Ono (?)
+C	[Programming Support]
+C	Shunichi Ikegami
+C	[Planner]
+C	Masahiko Sano (Magic Pot Ltd.)
+C	[Script Lead]
+C	Hidekazu Kitazume
+C	[Scripting]
+C	Hatsuho Inaba (?)
+C	Sayaka Senoo
+C	Hiroyuki Namiki (E-Smile Co., Ltd.)
+C	[Graphics Lead]
+C	Katsutoshi Yasui
+C	[Art Direction, Enemy Design]
+C	Keita Kanno
+C	[Map Lead]
+C	Kazuto Abe
+C	[Maps]
+C	Frederic Bessy (?)
+C	Nozomi Nakayama (Alpha Omega Co., Ltd.)
+C	Tatsuya Izumi (ORBITALLINK Inc.)
+C	Takuya Nakajima
+C	[Motion]
+C	Hideyuki Takehana (Peace Co., Ltd.)
+C	Yuki Endo (Peace Co., Ltd.) (?)
+C	[Mechanical Modeling]
+C	Kaori Suzuki
+C	Ai Murata
+C	Takahiro Miyachi (ORBITALLINK Inc.) (?)
+C	Takayuki Hirano (ORBITALLINK Inc.)
+C	Kaori Takahashi (ORBITALLINK Inc.)
+C	Satoko Itakura (ORBITALLINK Inc.)
+C	Akira Chodo (ORBITALLINK Inc.) (?)
+C	[Character Illustrations]
+C	Koji Nakayama
+C	[Graphics Support]
+C	Masashi Nakajima
+C	Fumiaki Konno (?)
+C	Sho Matsumoto
+C	Kenji Honma
+C	Mayuko Matsubara
+C	Eri Hanamoto (?)
+C	Yuko Nakano (Alpha Omega Co., Ltd.)
+C	[Sound]
+C	Ryuji Nishida
+C	Shuhei Seki
+C	Tomoya Sato
+C	[Test Play Manager]
+C	Susumu Harada
+C	[Test Play Leader]
+C	Osamu Ono (?)
+C	[Test Play]
+C	Shinnosuke Harada
+C	Shintaro Hori
+C	Shugo Miyamoto
+C	Yosuke Kitazono
+C	Hideo Ozawa
+C	[Development Production]
+C	Ryoichi Yajima
+C	- Animation -
+C	[Executive Producer]
+C	Michiaki Sato
+C	[Director]
+C	Eiichi Sato
+C	[Character Design]
+C	Hiroki Marufuji (?)
+C	[Mechanical Art]
+C	Hidetaka Tenjin
+C	[Design Works]
+C	Yasutake Okawara (?)
+C	[Storyboards]
+C	Eiichi Sato
+C	Yasutake Okawara (?)
+C	Kentaro Sugimoto
+C	Hiroshi Hara
+C	Masatoshi Hakata (Studio Live)
+C	[Episode Directors]
+C	Eiichi Sato
+C	Norio Kashima
+C	Yasutake Okawara (?)
+C	Kentaro Sugimoto
+C	[Animation Director]
+C	Hiroki Marufuji (?)
+C	[Animation Director Support (Todo Awakening Scene)]
+C	Masayori Komine
+C	[Color Design]
+C	Kumiko Nakayama
+C	Haruko Nobori
+C	[Art Director]
+C	Shunichiro Yoshihara
+C	[Director of Photography]
+C	Natsuko Morita
+C	[Editing]
+C	Ryoko Kaneshige
+C	[Sound Director]
+C	Shizuo Kurahashi
+C	[Sound Effects]
+C	Naoto Yamatani (Sound Box)
+C	Sachiko Nishi (Sound Box)
+C	[Sound Studio]
+C	Aoi Studio
+C	[CGI Director]
+C	Hiroyuki Goto
+C	[Key Animation]
+C	Satelight
+C	Masayori Komine
+C	Hisako Sato
+C	Takashi Mamezuka
+C	Jun Hanzawa
+C	Ryu Miura
+C	Eiichi Sato
+C	Naoki Kusumoto (?)
+C	Yasutake Okawara (?)
+C	Kentaro Sugimoto
+C	Hiroki Marufuji (?)
+C	Kenji Ota
+C	Ryoichi Kaida
+C	Manabu Kurihara
+C	Akemi Roppongi
+C	Daisuke Kamei
+C	Miwa Oshima (Studio Live)
+C	Daisuke Yamauchi
+C	Ryotaro Akao
+C	Hiroto Kato
+C	Mamoru Abiko
+C	[Second Key Animation]
+C	Misato Otani
+C	Natsuki Origasa
+C	Noeko Kashiuchi (?)
+C	Mayumi Matsubara
+C	[In-Between Check]
+C	Sachiko Miyamoto
+C	[In-Between Animation]
+K	STUDIO H.S.T
+C	Mari Saito
+K	DENPREECHAR PACHAROEN
+K	CHOTANAN PIPOBWORACHAI
+C	Kaori Okitsu
+C	Akiko Takihara
+C	Yoshie Sato
+K	NARA Animation
+C	[Ink & Paint]
+C	Hiwa (?)
+K	STUDIO H.S.T
+C	Koji Tsuru
+K	SURASUK FEEMUSAN
+K	SUPAPORN KHWANDEE
+K	PONTANAPAK LINK
+K	PAITOON BUAPIMAI
+K	SAMART DAOTHAISONG
+C	Media Crew Japan
+C	Ayako Igarashi
+K	NARA Animation
+C	[Backgrounds]
+C	Bihou
+C	Shinya Mita
+C	Bai Zhiyu (?)
+C	Shuichi Tsuji
+C	Michie Suzuki (?)
+C	Jun Okabe
+K	DINH SANG
+K	VO NGOC
+K	NGUYEN XUAN
+K	VU CHUYEN
+K	LE NGA
+C	- 3DCGI Animation Works -
+C	[CGI Designers]
+K	Satelight,Inc.
+C	Kyohei Yamashita
+C	Toyokazu Hashimoto (?)
+C	Yukio Ikeda
+C	Hirotsugu Ishikawa (?)
+C	Kei Kitahashi (?)
+K	wonderium,Inc.
+C	Yukihiro Horiguchi
+C	Shingo Shinno (?)
+C	Masato Arai
+C	Shigeto Kawata (?)
+K	8bit,Inc.
+C	Masato Takahashi
+C	- 3DCGI Ending Works -
+K	Satelight,Inc.
+C	[Concept Artist]
+C	Kei Kitahashi (?)
+C	[CGI Designers]
+C	Chozo Inoue (?)
+C	Toyokazu Hashimoto (?)
+C	[Monitor Graphics Design]
+C	Hirotsugu Ishikawa (?)
+C	[Actor]
+C	Kiyomi Fukuyama
+K	Mozoo,Inc.
+C	[Motion Director]
+C	Shinji Takehara
+C	[Motion Capture Technical Director]
+C	Sakura Munakata
+C	[Motion Capture Camera Assistant]
+C	Natsuki Haruhara (?)
+C	[Photography]
+C	Satelight
+C	Jun Kubota
+C	Ayako Honma
+C	Momoko Ishizuka
+C	Maki Ueda
+C	[CGI Technical Director]
+C	Hiroshi Yagishita
+C	[Assistant CGI Producer]
+C	Hideaki Hata
+C	[CGI Producer]
+C	Tomisaburo Hashimoto
+C	[Production Producers]
+C	Yoshiki Ito
+C	Yasuhiro Kuramoto (?)
+C	[Animation Producer]
+C	Yuichi Shimamoto
+C	[Production Desk]
+C	Yusuke Sasaki (?)
+C	[Production Assistant]
+C	Kensuke Sano
+C	[Producer]
+C	Shinichi Hirai
+C	[Cooperation]
+C	BIGWEST FRONTIER Co., Ltd.
+C	Tatsuya Miyake
+C	Sayuri Koda
+C	Toshiko Shibuya
+C	[Quality Assurance]
+C	Ryo Sakamoto
+C	Ryuta Sano
+C	Natsuki Koyama
+C	B.B. Studio Co., Ltd.
+C	Digital Hearts Co., Ltd.
+C	[Promotion]
+C	Kazunori Goka
+C	Daiki Yasuko
+C	Tomoko Miyagawa
+C	Marukokenzo Asashige (?)
+C	[Sales]
+C	Kazuhiro Takabayashi
+C	Naoki Kumada
+C	Hideyuki Yamazaki
+C	Keisuke Sakata
+C	Sora Matsuda (?)
+C	[Master Submission Support]
+C	Fuyuki Nishizawa
+C	Momoko Suzuki
+C	Yohei Kikuchi
+C	Yohei Matsuura
+C	[Media]
+C	Kuninori Yoshizaki (?)
+C	Yasushi Ono
+C	[Special Thanks]
+C	Go Kurosawa
+C	Akira Kuwabara
+C	Kotaro Usui
+C	Michi Fukuda (?)
+C	Shunya Takeda
+C	Hitomi Watahiki
+C	[Assistant Producer]
+C	Hidefumi Omino
+C	[Producers]
+C	Hisanori Kunisaki
+C	Kei Hirono
+C	[Chief Producer]
+C	Yoshitaka Goto
+C	[General Producers]
+C	Makoto Asanuma
+C	Hirotaka Reizei
+C	Hirofumi Inagaki
+C	[Executive Producers]
+C	Satoshi Oshita
+C	Shin Unozawa
+C	Fumiya Takeno (?)

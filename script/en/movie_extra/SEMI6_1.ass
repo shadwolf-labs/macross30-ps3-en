@@ -1,0 +1,37 @@
+[Script Info]
+; Seminar lecture SEMI6_1: English over the Japanese captions burned into the picture (title cards, name plates,
+; info bars, topic captions), each on a black box over the caption. Made by tools/semi_caps_ass.py from
+; script/en/semi_caps.tsv - edit that, not this file.
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: CapBox,Arial,20,&H00000000,&H00000000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Cap,Arial,28,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:02.86,0:00:05.06,CapBox,,0,0,0,,{\pos(0,0)\p1}m 323 523 l 953 523 l 953 597 l 323 597{\p0}
+Dialogue: 3,0:00:02.86,0:00:05.06,Cap,,0,0,0,,{\pos(638,560)\fs34}Macross 30th Anniversary Program
+Dialogue: 2,0:00:05.70,0:00:13.04,CapBox,,0,0,0,,{\pos(0,0)\p1}m 402 127 l 878 127 l 878 205 l 402 205{\p0}
+Dialogue: 3,0:00:05.70,0:00:13.04,Cap,,0,0,0,,{\pos(640,166)\fs34}Special Intensive Course
+Dialogue: 2,0:00:05.70,0:00:13.04,CapBox,,0,0,0,,{\pos(0,0)\p1}m 316 571 l 964 571 l 964 689 l 316 689{\p0}
+Dialogue: 3,0:00:05.70,0:00:13.04,Cap,,0,0,0,,{\pos(640,630)\fs34}Macross Super-Dimension Seminar!!\NLecture 6
+Dialogue: 2,0:00:21.18,0:00:26.38,CapBox,,0,0,0,,{\pos(0,0)\p1}m 558 531 l 1142 531 l 1142 677 l 558 677{\p0}
+Dialogue: 3,0:00:21.18,0:00:26.38,Cap,,0,0,0,,{\pos(850,604)\fs34}Galactic Macross History\NLecturer Sheryl Nome
+Dialogue: 2,0:00:27.72,0:00:44.53,CapBox,,0,0,0,,{\pos(0,0)\p1}m 10 487 l 715 487 l 715 665 l 10 665{\p0}
+Dialogue: 3,0:00:27.72,0:00:44.53,Cap,,0,0,0,,{\pos(363,576)\fs34}Macross 30: Voices across the Galaxy
+Dialogue: 2,0:00:47.77,0:00:57.21,CapBox,,0,0,0,,{\pos(0,0)\p1}m 150 451 l 656 451 l 656 655 l 150 655{\p0}
+Dialogue: 3,0:00:47.77,0:00:57.21,Cap,,0,0,0,,{\pos(403,553)\fs34}Voice of Rion Sakaki\NMiyu Irino
+Dialogue: 2,0:00:57.78,0:01:06.22,CapBox,,0,0,0,,{\pos(0,0)\p1}m 110 453 l 698 453 l 698 653 l 110 653{\p0}
+Dialogue: 3,0:00:57.78,0:01:06.22,Cap,,0,0,0,,{\pos(404,553)\fs34}Voice of Aisha Blanchette\NMarina Inoue
+Dialogue: 2,0:01:06.79,0:01:19.70,CapBox,,0,0,0,,{\pos(0,0)\p1}m 150 451 l 678 451 l 678 653 l 150 653{\p0}
+Dialogue: 3,0:01:06.79,0:01:19.70,Cap,,0,0,0,,{\pos(414,552)\fs34}Voice of Mina Forte\NHaruka Chisuga
+Dialogue: 2,0:01:27.98,0:01:36.65,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 454 615 l 454 701 l 58 701{\p0}
+Dialogue: 3,0:01:27.98,0:01:36.65,Cap,,0,0,0,,{\pos(256,658)\fs34\c&H0080FFC0&}▷ Who is Rion?
+Dialogue: 2,0:02:09.79,0:02:17.16,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 504 615 l 504 701 l 58 701{\p0}
+Dialogue: 3,0:02:09.79,0:02:17.16,Cap,,0,0,0,,{\pos(281,658)\fs34\c&H0080FFC0&}▷ Who is Aisha?

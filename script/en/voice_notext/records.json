@@ -1,0 +1,2721 @@
+{
+"_note": "New gop_battletext records for voice clips without text (DECISIONS 17/20): id: [English, clip, eCharacter, eFace]; generated from work/voice_notext/en611.json + new_lines.json",
+"R_BattleTextpa_sin_003070": [
+"Quit playing around, Nora!",
+"003070",
+18,
+0
+],
+"R_BattleTextpa_sin_003080": [
+"Is that all you've got, Ivanov?",
+"003080",
+18,
+0
+],
+"R_BattleTextpa_sin_003100": [
+"Did they get you, Nora?!",
+"003100",
+18,
+0
+],
+"R_BattleTextpa_sin_003110": [
+"Did they get you, Ivanov?!",
+"003110",
+18,
+0
+],
+"R_BattleTextpa_sin_003130": [
+"I hate to admit it, but you're good, Nora.",
+"003130",
+18,
+0
+],
+"R_BattleTextpa_sin_003140": [
+"No wonder you can go toe to toe with Commander Focker, Ivanov.",
+"003140",
+18,
+0
+],
+"R_BattleTextph_nor_003080": [
+"This is why you're just a boy...",
+"003080",
+21,
+0
+],
+"R_BattleTextph_nor_003110": [
+"Useless boy.",
+"003110",
+21,
+0
+],
+"R_BattleTextph_nor_003140": [
+"You're better than I thought, boy.",
+"003140",
+21,
+0
+],
+"R_BattleTextpk_bm1_005210": [
+"You're short on the fee.",
+"005210",
+79,
+1
+],
+"R_BattleTextpk_bm1_005240": [
+"A new record! Come again!",
+"005240",
+79,
+1
+],
+"R_BattleTextpk_bm1_006300": [
+"Wait, are you hunters?!",
+"006300",
+79,
+1
+],
+"R_BattleTextpk_bm1_006310": [
+"Damn! Hunters!",
+"006310",
+79,
+1
+],
+"R_BattleTextpk_bm1_006320": [
+"Crap, they spotted us!",
+"006320",
+79,
+1
+],
+"R_BattleTextpk_bm1_006330": [
+"Hunters, huh... I'll send you packing!",
+"006330",
+79,
+1
+],
+"R_BattleTextpk_bm1_006340": [
+"Like I'd lose to some hunters!",
+"006340",
+79,
+1
+],
+"R_BattleTextpk_bm1_006350": [
+"Hunters? Bring it on!",
+"006350",
+79,
+1
+],
+"R_BattleTextpk_bm1_006360": [
+"Let me go!",
+"006360",
+79,
+1
+],
+"R_BattleTextpk_bm1_006370": [
+"Didn't know there were hunters like this...",
+"006370",
+79,
+1
+],
+"R_BattleTextpk_bm1_006380": [
+"A hunter this good...",
+"006380",
+79,
+1
+],
+"R_BattleTextpk_bm3_005210": [
+"You're short on the fee.",
+"005210",
+81,
+1
+],
+"R_BattleTextpk_bm3_005240": [
+"A new record! Come again!",
+"005240",
+81,
+1
+],
+"R_BattleTextpk_bm3_005250": [
+"We've got a new course.\\nGo give it a spin!",
+"005250",
+81,
+1
+],
+"R_BattleTextpk_bm3_006300": [
+"Wait, are you hunters?!",
+"006300",
+81,
+1
+],
+"R_BattleTextpk_bm3_006310": [
+"Damn! Hunters!",
+"006310",
+81,
+1
+],
+"R_BattleTextpk_bm3_006320": [
+"Crap, they spotted us!",
+"006320",
+81,
+1
+],
+"R_BattleTextpk_bm3_006330": [
+"Hunters, huh... I'll send you packing!",
+"006330",
+81,
+1
+],
+"R_BattleTextpk_bm3_006340": [
+"Like I'd lose to some hunters!",
+"006340",
+81,
+1
+],
+"R_BattleTextpk_bm3_006350": [
+"Hunters? Bring it on!",
+"006350",
+81,
+1
+],
+"R_BattleTextpk_bm3_006360": [
+"Let me go!",
+"006360",
+81,
+1
+],
+"R_BattleTextpk_bm3_006370": [
+"Didn't know there were hunters like this...",
+"006370",
+81,
+1
+],
+"R_BattleTextpk_bm3_006380": [
+"A hunter this good...",
+"006380",
+81,
+1
+],
+"R_BattleTextpk_hhf_000000": [
+"Launching!",
+"000000",
+111,
+0
+],
+"R_BattleTextpk_hhf_000010": [
+"Ready for takeoff. Launching!",
+"000010",
+111,
+0
+],
+"R_BattleTextpk_hhf_000020": [
+"I'll go!",
+"000020",
+111,
+0
+],
+"R_BattleTextpk_hhf_000030": [
+"I won't let you!",
+"000030",
+111,
+0
+],
+"R_BattleTextpk_hhf_000040": [
+"There!",
+"000040",
+111,
+0
+],
+"R_BattleTextpk_hhf_000050": [
+"Don't underestimate me!",
+"000050",
+111,
+0
+],
+"R_BattleTextpk_hhf_000060": [
+"Damn!",
+"000060",
+111,
+0
+],
+"R_BattleTextpk_hhf_000080": [
+"Kyaaaaaaaaah!",
+"000080",
+111,
+0
+],
+"R_BattleTextpk_hhf_000090": [
+"Hah!",
+"000090",
+111,
+0
+],
+"R_BattleTextpk_hhf_000100": [
+"There's more where that came from!",
+"000100",
+111,
+0
+],
+"R_BattleTextpk_hhf_000110": [
+"One more!",
+"000110",
+111,
+0
+],
+"R_BattleTextpk_hhf_000120": [
+"That hurt!",
+"000120",
+111,
+0
+],
+"R_BattleTextpk_hhf_000140": [
+"No way...",
+"000140",
+111,
+0
+],
+"R_BattleTextpk_hhf_000150": [
+"This is nothing!",
+"000150",
+111,
+0
+],
+"R_BattleTextpk_hhf_000160": [
+"Not yet!",
+"000160",
+111,
+0
+],
+"R_BattleTextpk_hhf_000170": [
+"Kuh!",
+"000170",
+111,
+0
+],
+"R_BattleTextpk_hhf_000180": [
+"Right here!",
+"000180",
+111,
+0
+],
+"R_BattleTextpk_hhf_000190": [
+"Take this!",
+"000190",
+111,
+0
+],
+"R_BattleTextpk_hhf_000200": [
+"There!",
+"000200",
+111,
+0
+],
+"R_BattleTextpk_hhf_001070": [
+"You'll regret this!",
+"001070",
+111,
+0
+],
+"R_BattleTextpk_hhf_001080": [
+"I'll end this!",
+"001080",
+111,
+0
+],
+"R_BattleTextpk_hhf_001090": [
+"You won't escape!",
+"001090",
+111,
+0
+],
+"R_BattleTextpk_hhf_001100": [
+"Going down!",
+"001100",
+111,
+0
+],
+"R_BattleTextpk_hhf_001110": [
+"Stubborn!",
+"001110",
+111,
+0
+],
+"R_BattleTextpk_hhf_001120": [
+"Enemy destroyed.",
+"001120",
+111,
+0
+],
+"R_BattleTextpk_hhf_001130": [
+"Got it!",
+"001130",
+111,
+0
+],
+"R_BattleTextpk_hhf_001140": [
+"I did it!",
+"001140",
+111,
+0
+],
+"R_BattleTextpk_hhf_001240": [
+"This much is no problem!",
+"001240",
+111,
+0
+],
+"R_BattleTextpk_hhf_001250": [
+"What?!",
+"001250",
+111,
+0
+],
+"R_BattleTextpk_hhf_001270": [
+"I need to stay calm.",
+"001270",
+111,
+0
+],
+"R_BattleTextpk_hhf_001280": [
+"This is bad.",
+"001280",
+111,
+0
+],
+"R_BattleTextpk_hhf_001290": [
+"This is nothing!",
+"001290",
+111,
+0
+],
+"R_BattleTextpk_hhf_001310": [
+"I won't go down that easily!",
+"001310",
+111,
+0
+],
+"R_BattleTextpk_hhf_001320": [
+"Not yet!",
+"001320",
+111,
+0
+],
+"R_BattleTextpk_hhf_001330": [
+"At this rate...",
+"001330",
+111,
+0
+],
+"R_BattleTextpk_hhf_001350": [
+"How could this happen?!",
+"001350",
+111,
+0
+],
+"R_BattleTextpk_hhf_001360": [
+"Is this the end?",
+"001360",
+111,
+0
+],
+"R_BattleTextpk_hhf_001370": [
+"Kyaaaaaaah!!!",
+"001370",
+111,
+0
+],
+"R_BattleTextpk_hhf_001380": [
+"No way...",
+"001380",
+111,
+0
+],
+"R_BattleTextpk_hhf_001390": [
+"Fall back!",
+"001390",
+111,
+0
+],
+"R_BattleTextpk_hhf_001400": [
+"Leave it to me!",
+"001400",
+111,
+0
+],
+"R_BattleTextpk_hhf_001410": [
+"Are you all right?",
+"001410",
+111,
+0
+],
+"R_BattleTextpk_hhf_001420": [
+"Oh, how awful.",
+"001420",
+111,
+0
+],
+"R_BattleTextpk_hhf_001430": [
+"That can't be.",
+"001430",
+111,
+0
+],
+"R_BattleTextpk_hhf_001440": [
+"If only I were stronger...",
+"001440",
+111,
+0
+],
+"R_BattleTextpk_hhf_001450": [
+"Reinforcements? Now we can do this!",
+"001450",
+111,
+0
+],
+"R_BattleTextpk_hhf_001460": [
+"Yes! Reinforcements!",
+"001460",
+111,
+0
+],
+"R_BattleTextpk_hhf_001470": [
+"Right! Time to strike back.",
+"001470",
+111,
+0
+],
+"R_BattleTextpk_hhf_001480": [
+"No, at this rate...",
+"001480",
+111,
+0
+],
+"R_BattleTextpk_hhf_001490": [
+"How dare you!",
+"001490",
+111,
+0
+],
+"R_BattleTextpk_hhf_001500": [
+"It's destroyed?!",
+"001500",
+111,
+0
+],
+"R_BattleTextpk_hhf_001570": [
+"I can't believe we failed...",
+"001570",
+111,
+0
+],
+"R_BattleTextpk_hhf_001580": [
+"Am I just not good enough...?",
+"001580",
+111,
+0
+],
+"R_BattleTextpk_hhf_001590": [
+"Mission failed... Withdrawing...",
+"001590",
+111,
+0
+],
+"R_BattleTextpk_hhf_001840": [
+"What a lovely song.",
+"001840",
+111,
+0
+],
+"R_BattleTextpk_hhf_001850": [
+"What a wonderful song.",
+"001850",
+111,
+0
+],
+"R_BattleTextpk_hhf_001860": [
+"As a kid, I dreamed of being a singer...",
+"001860",
+111,
+0
+],
+"R_BattleTextpk_hhf_001890": [
+"Thanks for the save. I can still fight.",
+"001890",
+111,
+0
+],
+"R_BattleTextpk_hhf_001900": [
+"It's only just begun!",
+"001900",
+111,
+0
+],
+"R_BattleTextpk_hhf_002000": [
+"Engaging...",
+"002000",
+111,
+0
+],
+"R_BattleTextpk_hhf_002020": [
+"Engaging the enemy, sir!",
+"002020",
+111,
+0
+],
+"R_BattleTextpk_hhf_002090": [
+"Commencing combat...",
+"002090",
+111,
+0
+],
+"R_BattleTextpk_hhf_002100": [
+"Ngh...",
+"002100",
+111,
+0
+],
+"R_BattleTextpk_hhf_002120": [
+"Ugh!",
+"002120",
+111,
+0
+],
+"R_BattleTextpk_hhf_002170": [
+"Thanks for the reinforcements.",
+"002170",
+111,
+0
+],
+"R_BattleTextpk_hhf_002180": [
+"I can handle this much.",
+"002180",
+111,
+0
+],
+"R_BattleTextpk_hhf_002190": [
+"All right!",
+"002190",
+111,
+0
+],
+"R_BattleTextpk_hhf_002200": [
+"Got it!",
+"002200",
+111,
+0
+],
+"R_BattleTextpk_hhf_002210": [
+"Please don't do anything reckless.",
+"002210",
+111,
+0
+],
+"R_BattleTextpk_hhf_002220": [
+"Please eject, quickly!",
+"002220",
+111,
+0
+],
+"R_BattleTextpk_hhf_002230": [
+"Withdrawing!",
+"002230",
+111,
+0
+],
+"R_BattleTextpk_hhf_002240": [
+"Withdrawing from the battle!",
+"002240",
+111,
+0
+],
+"R_BattleTextpk_hhf_002250": [
+"I'm withdrawing from the battle!",
+"002250",
+111,
+0
+],
+"R_BattleTextpk_hhf_002260": [
+"Are you okay?",
+"002260",
+111,
+0
+],
+"R_BattleTextpk_hhf_002270": [
+"Leave the rest to me!",
+"002270",
+111,
+0
+],
+"R_BattleTextpk_hhf_002280": [
+"Are you alright?",
+"002280",
+111,
+0
+],
+"R_BattleTextpk_hhf_002440": [
+"Out of ammo?!",
+"002440",
+111,
+0
+],
+"R_BattleTextpk_hhf_002450": [
+"I need to resupply...",
+"002450",
+111,
+0
+],
+"R_BattleTextpk_hhf_002460": [
+"I fired too many shots.",
+"002460",
+111,
+0
+],
+"R_BattleTextpk_hhf_002470": [
+"They destroyed it?!",
+"002470",
+111,
+0
+],
+"R_BattleTextpk_hhf_002480": [
+"You won't get away with this!",
+"002480",
+111,
+0
+],
+"R_BattleTextpk_hhf_002490": [
+"I can still fight!",
+"002490",
+111,
+0
+],
+"R_BattleTextpk_hhf_002930": [
+"Thank you.",
+"002930",
+111,
+0
+],
+"R_BattleTextpk_hhf_002940": [
+"You saved me.",
+"002940",
+111,
+0
+],
+"R_BattleTextpk_hhf_002950": [
+"Thank you very much.",
+"002950",
+111,
+0
+],
+"R_BattleTextpk_hhf_002960": [
+"Amazing!",
+"002960",
+111,
+0
+],
+"R_BattleTextpk_hhf_002970": [
+"Not bad!",
+"002970",
+111,
+0
+],
+"R_BattleTextpk_hhf_002980": [
+"Impressive!",
+"002980",
+111,
+0
+],
+"R_BattleTextpk_hhf_004000": [
+"You there, what unit are you with? What are you doing?",
+"004000",
+111,
+0
+],
+"R_BattleTextpk_hhf_004010": [
+"Challenging our unit? You've got nerve!",
+"004010",
+111,
+0
+],
+"R_BattleTextpk_hhf_004020": [
+"Come any closer and it won't stop at a warning!",
+"004020",
+111,
+0
+],
+"R_BattleTextpk_hhf_004030": [
+"Anyone who comes near will be shot down!",
+"004030",
+111,
+0
+],
+"R_BattleTextpk_hhf_004040": [
+"Looks like this is as far as we go. Fall back.",
+"004040",
+111,
+0
+],
+"R_BattleTextpk_hhf_004050": [
+"Not bad. Be ready the next time we meet.",
+"004050",
+111,
+0
+],
+"R_BattleTextpk_hhf_004060": [
+"No choice. We pull back for now.",
+"004060",
+111,
+0
+],
+"R_BattleTextpk_hhf_004070": [
+"You got us! Nothing to do but withdraw...",
+"004070",
+111,
+0
+],
+"R_BattleTextpk_hhf_004110": [
+"Against a bunch of thugs like this?!",
+"004110",
+111,
+0
+],
+"R_BattleTextpk_hhf_004120": [
+"Push any further and my comrades won't stand for it!",
+"004120",
+111,
+0
+],
+"R_BattleTextpk_hhf_004130": [
+"Damn, I can't shake them.",
+"004130",
+111,
+0
+],
+"R_BattleTextpk_hhf_004140": [
+"Thanks for the break.",
+"004140",
+111,
+0
+],
+"R_BattleTextpk_hhf_004150": [
+"That was close! You really saved us!",
+"004150",
+111,
+0
+],
+"R_BattleTextpk_hhf_005000": [
+"Welcome!",
+"005000",
+111,
+0
+],
+"R_BattleTextpk_hhm_000000": [
+"Launching!",
+"000000",
+110,
+0
+],
+"R_BattleTextpk_hhm_000010": [
+"Ready for takeoff. Launching!",
+"000010",
+110,
+0
+],
+"R_BattleTextpk_hhm_000020": [
+"I'll handle it!",
+"000020",
+110,
+0
+],
+"R_BattleTextpk_hhm_000030": [
+"Too slow!",
+"000030",
+110,
+0
+],
+"R_BattleTextpk_hhm_000040": [
+"No problem!",
+"000040",
+110,
+0
+],
+"R_BattleTextpk_hhm_000050": [
+"Pointless.",
+"000050",
+110,
+0
+],
+"R_BattleTextpk_hhm_000060": [
+"Damn!",
+"000060",
+110,
+0
+],
+"R_BattleTextpk_hhm_000080": [
+"What?!",
+"000080",
+110,
+0
+],
+"R_BattleTextpk_hhm_000090": [
+"Haaaah!",
+"000090",
+110,
+0
+],
+"R_BattleTextpk_hhm_000100": [
+"Last one!",
+"000100",
+110,
+0
+],
+"R_BattleTextpk_hhm_000110": [
+"It's over!",
+"000110",
+110,
+0
+],
+"R_BattleTextpk_hhm_000120": [
+"What an attack!",
+"000120",
+110,
+0
+],
+"R_BattleTextpk_hhm_000140": [
+"Damn!",
+"000140",
+110,
+0
+],
+"R_BattleTextpk_hhm_000150": [
+"This is nothing!",
+"000150",
+110,
+0
+],
+"R_BattleTextpk_hhm_000160": [
+"Not yet!",
+"000160",
+110,
+0
+],
+"R_BattleTextpk_hhm_000170": [
+"Ngh!",
+"000170",
+110,
+0
+],
+"R_BattleTextpk_hhm_000180": [
+"One more!",
+"000180",
+110,
+0
+],
+"R_BattleTextpk_hhm_000190": [
+"Eat this!",
+"000190",
+110,
+0
+],
+"R_BattleTextpk_hhm_000200": [
+"Haaaah!",
+"000200",
+110,
+0
+],
+"R_BattleTextpk_hhm_001070": [
+"Don't underestimate me!",
+"001070",
+110,
+0
+],
+"R_BattleTextpk_hhm_001080": [
+"This ends it!",
+"001080",
+110,
+0
+],
+"R_BattleTextpk_hhm_001090": [
+"Don't you run!",
+"001090",
+110,
+0
+],
+"R_BattleTextpk_hhm_001100": [
+"This one's going down!",
+"001100",
+110,
+0
+],
+"R_BattleTextpk_hhm_001110": [
+"Stubborn!",
+"001110",
+110,
+0
+],
+"R_BattleTextpk_hhm_001120": [
+"Enemy destroyed!",
+"001120",
+110,
+0
+],
+"R_BattleTextpk_hhm_001130": [
+"Got it!",
+"001130",
+110,
+0
+],
+"R_BattleTextpk_hhm_001140": [
+"How's that!",
+"001140",
+110,
+0
+],
+"R_BattleTextpk_hhm_001240": [
+"This is nothing!",
+"001240",
+110,
+0
+],
+"R_BattleTextpk_hhm_001250": [
+"Not done yet!",
+"001250",
+110,
+0
+],
+"R_BattleTextpk_hhm_001270": [
+"I need to stay calm.",
+"001270",
+110,
+0
+],
+"R_BattleTextpk_hhm_001280": [
+"This is bad.",
+"001280",
+110,
+0
+],
+"R_BattleTextpk_hhm_001290": [
+"What?!",
+"001290",
+110,
+0
+],
+"R_BattleTextpk_hhm_001310": [
+"I won't go down that easy!",
+"001310",
+110,
+0
+],
+"R_BattleTextpk_hhm_001320": [
+"Not yet!",
+"001320",
+110,
+0
+],
+"R_BattleTextpk_hhm_001330": [
+"What is this?!",
+"001330",
+110,
+0
+],
+"R_BattleTextpk_hhm_001350": [
+"N-no way!",
+"001350",
+110,
+0
+],
+"R_BattleTextpk_hhm_001360": [
+"So this is it...",
+"001360",
+110,
+0
+],
+"R_BattleTextpk_hhm_001370": [
+"Damn it!",
+"001370",
+110,
+0
+],
+"R_BattleTextpk_hhm_001380": [
+"Not here...",
+"001380",
+110,
+0
+],
+"R_BattleTextpk_hhm_001390": [
+"Stay back.",
+"001390",
+110,
+0
+],
+"R_BattleTextpk_hhm_001400": [
+"Don't do anything reckless!",
+"001400",
+110,
+0
+],
+"R_BattleTextpk_hhm_001410": [
+"What are you doing?!",
+"001410",
+110,
+0
+],
+"R_BattleTextpk_hhm_001420": [
+"Eject, quickly.",
+"001420",
+110,
+0
+],
+"R_BattleTextpk_hhm_001430": [
+"They got hit?!",
+"001430",
+110,
+0
+],
+"R_BattleTextpk_hhm_001440": [
+"Damn it!",
+"001440",
+110,
+0
+],
+"R_BattleTextpk_hhm_001450": [
+"Reinforcements? Thank goodness.",
+"001450",
+110,
+0
+],
+"R_BattleTextpk_hhm_001460": [
+"Thanks for the backup.",
+"001460",
+110,
+0
+],
+"R_BattleTextpk_hhm_001470": [
+"Right! Time to strike back.",
+"001470",
+110,
+0
+],
+"R_BattleTextpk_hhm_001480": [
+"Damn it! It's destroyed!",
+"001480",
+110,
+0
+],
+"R_BattleTextpk_hhm_001490": [
+"They got me... How could I?",
+"001490",
+110,
+0
+],
+"R_BattleTextpk_hhm_001500": [
+"It's been destroyed?!",
+"001500",
+110,
+0
+],
+"R_BattleTextpk_hhm_001570": [
+"I can't believe we failed...",
+"001570",
+110,
+0
+],
+"R_BattleTextpk_hhm_001580": [
+"No! I can't accept a failure like this!",
+"001580",
+110,
+0
+],
+"R_BattleTextpk_hhm_001590": [
+"Mission failed... Withdrawing...",
+"001590",
+110,
+0
+],
+"R_BattleTextpk_hhm_001840": [
+"What... is this song...?!",
+"001840",
+110,
+0
+],
+"R_BattleTextpk_hhm_001850": [
+"Before this song, fighting is...",
+"001850",
+110,
+0
+],
+"R_BattleTextpk_hhm_001860": [
+"What a wonderful song. What am I doing?",
+"001860",
+110,
+0
+],
+"R_BattleTextpk_hhm_001890": [
+"Thanks. Rejoining the operation.",
+"001890",
+110,
+0
+],
+"R_BattleTextpk_hhm_001900": [
+"It's only just begun!",
+"001900",
+110,
+0
+],
+"R_BattleTextpk_hhm_002000": [
+"Engaging...",
+"002000",
+110,
+0
+],
+"R_BattleTextpk_hhm_002020": [
+"Engaging the enemy, sir!",
+"002020",
+110,
+0
+],
+"R_BattleTextpk_hhm_002090": [
+"Commencing combat...",
+"002090",
+110,
+0
+],
+"R_BattleTextpk_hhm_002100": [
+"Ngh!",
+"002100",
+110,
+0
+],
+"R_BattleTextpk_hhm_002110": [
+"Ugh!",
+"002110",
+110,
+0
+],
+"R_BattleTextpk_hhm_002120": [
+"Aaagh!",
+"002120",
+110,
+0
+],
+"R_BattleTextpk_hhm_002170": [
+"Thanks for the reinforcements.",
+"002170",
+110,
+0
+],
+"R_BattleTextpk_hhm_002180": [
+"Like there was any doubt.",
+"002180",
+110,
+0
+],
+"R_BattleTextpk_hhm_002190": [
+"All right!",
+"002190",
+110,
+0
+],
+"R_BattleTextpk_hhm_002200": [
+"Did I get it?",
+"002200",
+110,
+0
+],
+"R_BattleTextpk_hhm_002210": [
+"Please don't do anything reckless.",
+"002210",
+110,
+0
+],
+"R_BattleTextpk_hhm_002220": [
+"Please eject, quickly!",
+"002220",
+110,
+0
+],
+"R_BattleTextpk_hhm_002230": [
+"Withdrawing!",
+"002230",
+110,
+0
+],
+"R_BattleTextpk_hhm_002240": [
+"Leaving the combat zone!",
+"002240",
+110,
+0
+],
+"R_BattleTextpk_hhm_002250": [
+"Leaving the combat zone, sir!",
+"002250",
+110,
+0
+],
+"R_BattleTextpk_hhm_002260": [
+"You okay?",
+"002260",
+110,
+0
+],
+"R_BattleTextpk_hhm_002270": [
+"Leave the rest to me!",
+"002270",
+110,
+0
+],
+"R_BattleTextpk_hhm_002280": [
+"Are you alright?",
+"002280",
+110,
+0
+],
+"R_BattleTextpk_hhm_002440": [
+"Out of ammo?!",
+"002440",
+110,
+0
+],
+"R_BattleTextpk_hhm_002450": [
+"I have to resupply somehow.",
+"002450",
+110,
+0
+],
+"R_BattleTextpk_hhm_002460": [
+"Did I waste too many shots...?",
+"002460",
+110,
+0
+],
+"R_BattleTextpk_hhm_002470": [
+"I'm still okay!",
+"002470",
+110,
+0
+],
+"R_BattleTextpk_hhm_002480": [
+"No problem!",
+"002480",
+110,
+0
+],
+"R_BattleTextpk_hhm_002490": [
+"Ditching my equipment!",
+"002490",
+110,
+0
+],
+"R_BattleTextpk_hhm_002930": [
+"Sorry.",
+"002930",
+110,
+0
+],
+"R_BattleTextpk_hhm_002940": [
+"You saved me.",
+"002940",
+110,
+0
+],
+"R_BattleTextpk_hhm_002950": [
+"Thank you very much.",
+"002950",
+110,
+0
+],
+"R_BattleTextpk_hhm_002960": [
+"Amazing!",
+"002960",
+110,
+0
+],
+"R_BattleTextpk_hhm_002970": [
+"Not bad!",
+"002970",
+110,
+0
+],
+"R_BattleTextpk_hhm_002980": [
+"Impressive!",
+"002980",
+110,
+0
+],
+"R_BattleTextpk_hhm_004000": [
+"You there, what unit are you with? What are you doing?",
+"004000",
+110,
+0
+],
+"R_BattleTextpk_hhm_004010": [
+"Challenging our unit? You've got nerve!",
+"004010",
+110,
+0
+],
+"R_BattleTextpk_hhm_004020": [
+"Come any closer and it won't stop at a warning!",
+"004020",
+110,
+0
+],
+"R_BattleTextpk_hhm_004030": [
+"I'll shoot down anyone who comes near!",
+"004030",
+110,
+0
+],
+"R_BattleTextpk_hhm_004040": [
+"Damn it! That's it... Retreat!",
+"004040",
+110,
+0
+],
+"R_BattleTextpk_hhm_004050": [
+"Good flying. Next time we meet, be ready!",
+"004050",
+110,
+0
+],
+"R_BattleTextpk_hhm_004060": [
+"No choice. We pull back for now.",
+"004060",
+110,
+0
+],
+"R_BattleTextpk_hhm_004070": [
+"You got us! Nothing to do but withdraw...",
+"004070",
+110,
+0
+],
+"R_BattleTextpk_hhm_004110": [
+"Against a bunch of thugs like this?!",
+"004110",
+110,
+0
+],
+"R_BattleTextpk_hhm_004120": [
+"Push any further and my comrades won't stand for it!",
+"004120",
+110,
+0
+],
+"R_BattleTextpk_hhm_004130": [
+"Damn, can't shake them...",
+"004130",
+110,
+0
+],
+"R_BattleTextpk_hhm_004140": [
+"Thanks for the assist!",
+"004140",
+110,
+0
+],
+"R_BattleTextpk_hhm_004150": [
+"That was close... You saved us!",
+"004150",
+110,
+0
+],
+"R_BattleTextpk_sm1_005190": [
+"Want to enter a race?",
+"005190",
+123,
+0
+],
+"R_BattleTextpk_sm1_005200": [
+"You're in. Good luck.",
+"005200",
+123,
+0
+],
+"R_BattleTextpk_sm1_005220": [
+"Pick a course.",
+"005220",
+123,
+0
+],
+"R_BattleTextpk_sm1_005230": [
+"Come again!",
+"005230",
+123,
+0
+],
+"R_BattleTextpk_sm1_005250": [
+"We've got a new course.\\nGo give it a spin!",
+"005250",
+123,
+0
+],
+"R_BattleTextpk_sm1_005260": [
+"Want to enter the Vanquish Race?\\nOuroboros rules, mind you.",
+"005260",
+123,
+0
+],
+"R_BattleTextpk_sm1_005270": [
+"The rules are simple. Grab or destroy the required number of targets and reach the goal.",
+"005270",
+123,
+0
+],
+"R_BattleTextpk_sw1_005080": [
+"Welcome to the Hunter Guild.\\nHow may I help you?",
+"005080",
+124,
+0
+],
+"R_BattleTextpk_sw1_005090": [
+"Your quest has been accepted.",
+"005090",
+124,
+0
+],
+"R_BattleTextpk_sw1_005100": [
+"Quest completion confirmed!",
+"005100",
+124,
+0
+],
+"R_BattleTextpk_sw1_005110": [
+"Your quest has been cancelled.",
+"005110",
+124,
+0
+],
+"R_BattleTextpk_sw1_005120": [
+"Whenever you need work,\\nplease come to the Hunter Guild.",
+"005120",
+124,
+0
+],
+"R_BattleTextpk_sw1_006390": [
+"This quest, then?\\nWe're counting on you.",
+"006390",
+124,
+0
+],
+"R_BattleTextpk_sw1_006400": [
+"The paperwork is all done.\\nWe look forward to your report.",
+"006400",
+124,
+0
+],
+"R_BattleTextpk_sw1_006410": [
+"All done.\\nGood luck out there!",
+"006410",
+124,
+0
+],
+"R_BattleTextpk_sw1_006420": [
+"Your papers are all in order.\\nPlease be careful.",
+"006420",
+124,
+0
+],
+"R_BattleTextpk_sw1_006430": [
+"Yes, this one.\\nCertainly.",
+"006430",
+124,
+0
+],
+"R_BattleTextpk_sw1_006440": [
+"The quest is complete.\\nWe hope to work with you again.",
+"006440",
+124,
+0
+],
+"R_BattleTextpk_sw1_006450": [
+"Looks like the quest was a success.\\nThank you for your hard work.",
+"006450",
+124,
+0
+],
+"R_BattleTextpk_sw1_006460": [
+"Yes, that's everything.\\nWell done.",
+"006460",
+124,
+0
+],
+"R_BattleTextpk_sw1_006470": [
+"All confirmed.\\nHere is your reward.",
+"006470",
+124,
+0
+],
+"R_BattleTextpk_sw2_005010": [
+"Welcome!\\nTake a look around!",
+"005010",
+125,
+0
+],
+"R_BattleTextpk_sw2_005020": [
+"Thank you for your purchase!",
+"005020",
+125,
+0
+],
+"R_BattleTextpk_sw2_005030": [
+"Thank you as always!",
+"005030",
+125,
+0
+],
+"R_BattleTextpk_sw2_005040": [
+"Thanks for selling to us!",
+"005040",
+125,
+0
+],
+"R_BattleTextpk_sw2_005050": [
+"Please come again!",
+"005050",
+125,
+0
+],
+"R_BattleTextpk_sw2_005060": [
+"Thank you!\\nI'll send it to your storage!",
+"005060",
+125,
+0
+],
+"R_BattleTextpk_sw2_005070": [
+"Thank you!\\nI'll go pick it up from your storage!",
+"005070",
+125,
+0
+],
+"R_BattleTextpo_ais_005460": [
+"Hmph, for me, this is a piece of cake!",
+"005460",
+3,
+0
+],
+"R_BattleTextpo_ais_005470": [
+"Another perfect job! Take good care of it!",
+"005470",
+3,
+0
+],
+"R_BattleTextpo_ais_005480": [
+"Sorry for the wait! I did the tuning just as you asked.",
+"005480",
+3,
+0
+],
+"R_BattleTextpo_ais_005490": [
+"Everything's ready. You can develop a machine any time.",
+"005490",
+3,
+0
+],
+"R_BattleTextpo_ais_005500": [
+"Which machine should I develop?",
+"005500",
+3,
+0
+],
+"R_BattleTextpo_ais_005510": [
+"Which machine shall I build today?",
+"005510",
+3,
+0
+],
+"R_BattleTextpo_ais_005520": [
+"Let's build! I'll build as much as you want!",
+"005520",
+3,
+0
+],
+"R_BattleTextpo_ais_005530": [
+"Any machine is a breeze for me!",
+"005530",
+3,
+0
+],
+"R_BattleTextpo_ais_005540": [
+"Can't develop this machine with the parts we have now.",
+"005540",
+3,
+0
+],
+"R_BattleTextpo_ais_005550": [
+"You don't have enough development points. Choose your parts carefully.",
+"005550",
+3,
+0
+],
+"R_BattleTextpo_ais_005560": [
+"Without the blueprints, I can't upgrade it any further.",
+"005560",
+3,
+0
+],
+"R_BattleTextpo_ais_005570": [
+"Even I can't upgrade it any further than this.",
+"005570",
+3,
+0
+],
+"R_BattleTextpo_ais_005580": [
+"How about something like this?",
+"005580",
+3,
+0
+],
+"R_BattleTextpo_ais_005590": [
+"Easy-peasy!",
+"005590",
+3,
+0
+],
+"R_BattleTextpo_ais_005600": [
+"A bit of this, a bit of that!",
+"005600",
+3,
+0
+],
+"R_BattleTextpo_ais_005610": [
+"Okay, I'll whip it up in no time!",
+"005610",
+3,
+0
+],
+"R_BattleTextpo_ais_005620": [
+"Okay! Leave it all to me!",
+"005620",
+3,
+0
+],
+"R_BattleTextpo_ais_005630": [
+"Ta-daa! Look what I made!",
+"005630",
+3,
+0
+],
+"R_BattleTextpo_ais_005640": [
+"That's me for you! A perfect job!",
+"005640",
+3,
+0
+],
+"R_BattleTextpo_ais_005650": [
+"Looks like you got new blueprints.",
+"005650",
+3,
+0
+],
+"R_BattleTextpo_ais_005660": [
+"Hehe, now we can develop a new machine!",
+"005660",
+3,
+0
+],
+"R_BattleTextpo_ais_005670": [
+"Nice work, Rion! Let's develop it right away!",
+"005670",
+3,
+0
+],
+"R_BattleTextpo_ais_101840": [
+"We're short on time. Complete the mission quickly.",
+"101840",
+3,
+0
+],
+"R_BattleTextpo_ais_101850": [
+"Wrap up the mission soon.",
+"101850",
+3,
+0
+],
+"R_BattleTextpo_ais_101860": [
+"There's plenty of time left for the mission.",
+"101860",
+3,
+0
+],
+"R_BattleTextpo_ais_101870": [
+"Half the mission time has passed.",
+"101870",
+3,
+0
+],
+"R_BattleTextpo_ais_101880": [
+"Time's running low!",
+"101880",
+3,
+0
+],
+"R_BattleTextpo_ais_101890": [
+"Almost out of time.",
+"101890",
+3,
+0
+],
+"R_BattleTextpo_ais_101900": [
+"3 minutes left!",
+"101900",
+3,
+0
+],
+"R_BattleTextpo_ais_101910": [
+"2 minutes left!",
+"101910",
+3,
+0
+],
+"R_BattleTextpo_ais_101920": [
+"1 minute left!",
+"101920",
+3,
+0
+],
+"R_BattleTextpo_ais_101930": [
+"30 seconds left!",
+"101930",
+3,
+0
+],
+"R_BattleTextpo_ais_101940": [
+"10 seconds left!",
+"101940",
+3,
+0
+],
+"R_BattleTextpo_ais_101950": [
+"5!",
+"101950",
+3,
+0
+],
+"R_BattleTextpo_ais_101960": [
+"4!",
+"101960",
+3,
+0
+],
+"R_BattleTextpo_ais_101970": [
+"3!",
+"101970",
+3,
+0
+],
+"R_BattleTextpo_ais_101980": [
+"2!",
+"101980",
+3,
+0
+],
+"R_BattleTextpo_ais_101990": [
+"1!",
+"101990",
+3,
+0
+],
+"R_BattleTextpo_ais_102000": [
+"3 minutes left!",
+"102000",
+3,
+0
+],
+"R_BattleTextpo_ais_102010": [
+"2 minutes left!",
+"102010",
+3,
+0
+],
+"R_BattleTextpo_ais_102020": [
+"1 minute left!",
+"102020",
+3,
+0
+],
+"R_BattleTextpo_ais_102030": [
+"30 seconds left!",
+"102030",
+3,
+0
+],
+"R_BattleTextpo_ais_102040": [
+"10 seconds left!",
+"102040",
+3,
+0
+],
+"R_BattleTextpo_ais_102050": [
+"5!",
+"102050",
+3,
+0
+],
+"R_BattleTextpo_ais_102060": [
+"4!",
+"102060",
+3,
+0
+],
+"R_BattleTextpo_ais_102070": [
+"3!",
+"102070",
+3,
+0
+],
+"R_BattleTextpo_ais_102080": [
+"2!",
+"102080",
+3,
+0
+],
+"R_BattleTextpo_ais_102090": [
+"1!",
+"102090",
+3,
+0
+],
+"R_BattleTextpo_ais_102100": [
+"The time limit has passed.",
+"102100",
+3,
+0
+],
+"R_BattleTextpo_ais_102110": [
+"The enemy is withdrawing.",
+"102110",
+3,
+0
+],
+"R_BattleTextpo_ais_102120": [
+"Mission time's up... We failed?! No way!",
+"102120",
+3,
+0
+],
+"R_BattleTextpo_ais_102130": [
+"Starting the test.",
+"102130",
+3,
+0
+],
+"R_BattleTextpo_ais_102140": [
+"The test lasts 10 minutes.",
+"102140",
+3,
+0
+],
+"R_BattleTextpo_ais_102150": [
+"The test lasts 5 minutes.",
+"102150",
+3,
+0
+],
+"R_BattleTextpo_ais_102160": [
+"The test lasts 3 minutes.",
+"102160",
+3,
+0
+],
+"R_BattleTextpo_ais_102170": [
+"The test lasts 2 minutes.",
+"102170",
+3,
+0
+],
+"R_BattleTextpo_ais_102180": [
+"The test lasts 1 minute.",
+"102180",
+3,
+0
+],
+"R_BattleTextpo_ais_103670": [
+"Quit wandering off, let's get going!",
+"103670",
+3,
+0
+],
+"R_BattleTextpo_ais_103680": [
+"Nothing for us here. Let's head for the destination.",
+"103680",
+3,
+0
+],
+"R_BattleTextpo_ais_103690": [
+"Looks like we can't go in right now.",
+"103690",
+3,
+0
+],
+"R_BattleTextpo_ais_103700": [
+"Looks like we can't go there, unfortunately.",
+"103700",
+3,
+0
+],
+"R_BattleTextpo_ais_104160": [
+"Not a bad time, but I know you can do better!",
+"104160",
+3,
+0
+],
+"R_BattleTextpo_ais_104170": [
+"I'm expecting an even better time next run!",
+"104170",
+3,
+0
+],
+"R_BattleTextpo_ais_104180": [
+"Too bad, time's up.",
+"104180",
+3,
+0
+],
+"R_BattleTextpo_ais_104190": [
+"That's it for this one. Try a little harder next time.",
+"104190",
+3,
+0
+],
+"R_BattleTextpo_ais_104210": [
+"Two!",
+"104210",
+3,
+0
+],
+"R_BattleTextpo_ais_104220": [
+"One!",
+"104220",
+3,
+0
+],
+"R_BattleTextpo_ais_104230": [
+"Go!!",
+"104230",
+3,
+0
+],
+"R_BattleTextpo_min_101840": [
+"Mission time is limited. Please complete the mission quickly.",
+"101840",
+6,
+0
+],
+"R_BattleTextpo_min_101850": [
+"Please wrap up the mission soon.",
+"101850",
+6,
+0
+],
+"R_BattleTextpo_min_101860": [
+"There's plenty of time left for the mission.",
+"101860",
+6,
+0
+],
+"R_BattleTextpo_min_101870": [
+"Half the mission time has passed.",
+"101870",
+6,
+0
+],
+"R_BattleTextpo_min_101880": [
+"Time is running low.",
+"101880",
+6,
+0
+],
+"R_BattleTextpo_min_101890": [
+"We're almost out of time.",
+"101890",
+6,
+0
+],
+"R_BattleTextpo_min_101900": [
+"3 minutes left.",
+"101900",
+6,
+0
+],
+"R_BattleTextpo_min_101910": [
+"2 minutes left.",
+"101910",
+6,
+0
+],
+"R_BattleTextpo_min_101920": [
+"1 minute left.",
+"101920",
+6,
+0
+],
+"R_BattleTextpo_min_101930": [
+"30 seconds left.",
+"101930",
+6,
+0
+],
+"R_BattleTextpo_min_101940": [
+"10 seconds left.",
+"101940",
+6,
+0
+],
+"R_BattleTextpo_min_101950": [
+"5!",
+"101950",
+6,
+0
+],
+"R_BattleTextpo_min_101960": [
+"4!",
+"101960",
+6,
+0
+],
+"R_BattleTextpo_min_101970": [
+"3!",
+"101970",
+6,
+0
+],
+"R_BattleTextpo_min_101980": [
+"2!",
+"101980",
+6,
+0
+],
+"R_BattleTextpo_min_101990": [
+"1!",
+"101990",
+6,
+0
+],
+"R_BattleTextpo_min_102000": [
+"3 minutes left.",
+"102000",
+6,
+0
+],
+"R_BattleTextpo_min_102010": [
+"2 minutes left.",
+"102010",
+6,
+0
+],
+"R_BattleTextpo_min_102020": [
+"1 minute left.",
+"102020",
+6,
+0
+],
+"R_BattleTextpo_min_102030": [
+"30 seconds left.",
+"102030",
+6,
+0
+],
+"R_BattleTextpo_min_102040": [
+"10 seconds left.",
+"102040",
+6,
+0
+],
+"R_BattleTextpo_min_102050": [
+"5!",
+"102050",
+6,
+0
+],
+"R_BattleTextpo_min_102060": [
+"4!",
+"102060",
+6,
+0
+],
+"R_BattleTextpo_min_102070": [
+"3!",
+"102070",
+6,
+0
+],
+"R_BattleTextpo_min_102080": [
+"2!",
+"102080",
+6,
+0
+],
+"R_BattleTextpo_min_102090": [
+"1!",
+"102090",
+6,
+0
+],
+"R_BattleTextpo_min_102100": [
+"The time limit has passed.",
+"102100",
+6,
+0
+],
+"R_BattleTextpo_min_102110": [
+"The enemy is withdrawing.",
+"102110",
+6,
+0
+],
+"R_BattleTextpo_min_102120": [
+"Mission time is over. I'm sorry.",
+"102120",
+6,
+0
+],
+"R_BattleTextpo_min_102130": [
+"Starting the test.",
+"102130",
+6,
+0
+],
+"R_BattleTextpo_min_102140": [
+"The test lasts 10 minutes.",
+"102140",
+6,
+0
+],
+"R_BattleTextpo_min_102150": [
+"The test lasts 5 minutes.",
+"102150",
+6,
+0
+],
+"R_BattleTextpo_min_102160": [
+"The test lasts 3 minutes.",
+"102160",
+6,
+0
+],
+"R_BattleTextpo_min_102170": [
+"The test lasts 2 minutes.",
+"102170",
+6,
+0
+],
+"R_BattleTextpo_min_102180": [
+"The test lasts 1 minute.",
+"102180",
+6,
+0
+],
+"R_BattleTextpo_min_104160": [
+"Not a new record, but that was a good time!",
+"104160",
+6,
+0
+],
+"R_BattleTextpo_min_104170": [
+"Almost there! You'll get a better time next run!",
+"104170",
+6,
+0
+],
+"R_BattleTextpo_min_104180": [
+"Looks like time's up, I'm afraid.",
+"104180",
+6,
+0
+],
+"R_BattleTextpo_min_104190": [
+"Time's up. Let's try harder next time!",
+"104190",
+6,
+0
+],
+"R_BattleTextpo_min_104210": [
+"Two!",
+"104210",
+6,
+0
+],
+"R_BattleTextpo_min_104220": [
+"One!",
+"104220",
+6,
+0
+],
+"R_BattleTextpo_min_104230": [
+"Go!!",
+"104230",
+6,
+0
+],
+"R_BattleTextpo_rio_006420": [
+"No time for detours.",
+"006420",
+0,
+0
+],
+"R_BattleTextpo_rio_006430": [
+"Nothing for me here. Gotta get to the destination!",
+"006430",
+0,
+0
+],
+"R_BattleTextpo_rio_006440": [
+"Looks like I can't get in right now.",
+"006440",
+0,
+0
+],
+"R_BattleTextpo_rio_006450": [
+"Too bad, looks like I can't go there.",
+"006450",
+0,
+0
+],
+"R_BattleTextps_mis_101840": [
+"Mission time is limited. Complete the mission quickly!",
+"101840",
+27,
+2
+],
+"R_BattleTextps_mis_101850": [
+"Finish the mission soon!",
+"101850",
+27,
+2
+],
+"R_BattleTextps_mis_101860": [
+"There's plenty of time left for the mission.",
+"101860",
+27,
+2
+],
+"R_BattleTextps_mis_101870": [
+"Half the mission time has passed.",
+"101870",
+27,
+2
+],
+"R_BattleTextps_mis_101880": [
+"Time is running low.",
+"101880",
+27,
+2
+],
+"R_BattleTextps_mis_101890": [
+"We're almost out of time.",
+"101890",
+27,
+2
+],
+"R_BattleTextps_mis_101900": [
+"3 minutes left!",
+"101900",
+27,
+2
+],
+"R_BattleTextps_mis_101910": [
+"2 minutes left.",
+"101910",
+27,
+2
+],
+"R_BattleTextps_mis_101920": [
+"1 minute left!",
+"101920",
+27,
+2
+],
+"R_BattleTextps_mis_101930": [
+"30 seconds left!",
+"101930",
+27,
+2
+],
+"R_BattleTextps_mis_101940": [
+"10 seconds left.",
+"101940",
+27,
+2
+],
+"R_BattleTextps_mis_101950": [
+"5!",
+"101950",
+27,
+2
+],
+"R_BattleTextps_mis_101960": [
+"4!",
+"101960",
+27,
+2
+],
+"R_BattleTextps_mis_101970": [
+"3!",
+"101970",
+27,
+2
+],
+"R_BattleTextps_mis_101980": [
+"2!",
+"101980",
+27,
+2
+],
+"R_BattleTextps_mis_101990": [
+"1!",
+"101990",
+27,
+2
+],
+"R_BattleTextps_mis_102000": [
+"3 minutes left!",
+"102000",
+27,
+2
+],
+"R_BattleTextps_mis_102010": [
+"2 minutes left.",
+"102010",
+27,
+2
+],
+"R_BattleTextps_mis_102020": [
+"1 minute left!",
+"102020",
+27,
+2
+],
+"R_BattleTextps_mis_102030": [
+"30 seconds left!",
+"102030",
+27,
+2
+],
+"R_BattleTextps_mis_102040": [
+"10 seconds left!",
+"102040",
+27,
+2
+],
+"R_BattleTextps_mis_102050": [
+"5!",
+"102050",
+27,
+2
+],
+"R_BattleTextps_mis_102060": [
+"4!",
+"102060",
+27,
+2
+],
+"R_BattleTextps_mis_102070": [
+"3!",
+"102070",
+27,
+2
+],
+"R_BattleTextps_mis_102080": [
+"2!",
+"102080",
+27,
+2
+],
+"R_BattleTextps_mis_102090": [
+"1!",
+"102090",
+27,
+2
+],
+"R_BattleTextps_mis_102100": [
+"The time limit has passed.",
+"102100",
+27,
+2
+],
+"R_BattleTextps_mis_102110": [
+"The enemy is withdrawing!",
+"102110",
+27,
+2
+],
+"R_BattleTextps_mis_102120": [
+"Mission time... is over... How could this...",
+"102120",
+27,
+2
+],
+"R_BattleTextps_mis_102130": [
+"Starting the test.",
+"102130",
+27,
+2
+],
+"R_BattleTextps_mis_102140": [
+"The test lasts 10 minutes.",
+"102140",
+27,
+2
+],
+"R_BattleTextps_mis_102150": [
+"The test lasts 5 minutes.",
+"102150",
+27,
+2
+],
+"R_BattleTextps_mis_102160": [
+"The test lasts 3 minutes.",
+"102160",
+27,
+2
+],
+"R_BattleTextps_mis_102170": [
+"The test lasts 2 minutes.",
+"102170",
+27,
+2
+],
+"R_BattleTextps_mis_102180": [
+"The test lasts 1 minute.",
+"102180",
+27,
+2
+],
+"R_BattleTextpy_gra_000030": [
+"Useless.",
+"000030",
+69,
+0
+],
+"R_BattleTextpy_gra_000040": [
+"Is that an attack?",
+"000040",
+69,
+0
+],
+"R_BattleTextpy_gra_000050": [
+"Are you serious?",
+"000050",
+69,
+0
+],
+"R_BattleTextpy_gra_000060": [
+"How terrible!",
+"000060",
+69,
+0
+],
+"R_BattleTextpy_gra_000080": [
+"Don't get carried away.",
+"000080",
+69,
+0
+],
+"R_BattleTextpy_gra_000090": [
+"Heh heh.",
+"000090",
+69,
+0
+],
+"R_BattleTextpy_gra_000100": [
+"Finished.",
+"000100",
+69,
+0
+],
+"R_BattleTextpy_gra_000110": [
+"Where are you?",
+"000110",
+69,
+0
+],
+"R_BattleTextpy_gra_000120": [
+"Not bad!",
+"000120",
+69,
+0
+],
+"R_BattleTextpy_gra_000140": [
+"Damn it!",
+"000140",
+69,
+0
+],
+"R_BattleTextpy_gra_000150": [
+"How impudent.",
+"000150",
+69,
+0
+],
+"R_BattleTextpy_gra_000160": [
+"Hm?",
+"000160",
+69,
+0
+],
+"R_BattleTextpy_gra_000170": [
+"Hah!",
+"000170",
+69,
+0
+],
+"R_BattleTextpy_gra_000180": [
+"It's over for you.",
+"000180",
+69,
+0
+],
+"R_BattleTextpy_gra_000190": [
+"You're going to die.",
+"000190",
+69,
+0
+],
+"R_BattleTextpy_gra_000200": [
+"How pathetic.",
+"000200",
+69,
+0
+],
+"R_BattleTextpy_gra_001090": [
+"What a stubborn insect.",
+"001090",
+69,
+0
+],
+"R_BattleTextpy_gra_001100": [
+"How weak. Or perhaps I'm just too strong.",
+"001100",
+69,
+0
+],
+"R_BattleTextpy_gra_001110": [
+"So you're still alive.",
+"001110",
+69,
+0
+],
+"R_BattleTextpy_gra_001120": [
+"Everything proceeds according to my plan. That is an unshakable fact.",
+"001120",
+69,
+0
+],
+"R_BattleTextpy_gra_001130": [
+"Before us, any power is powerless.",
+"001130",
+69,
+0
+],
+"R_BattleTextpy_gra_001140": [
+"Heh... hehehe...",
+"001140",
+69,
+0
+],
+"R_BattleTextpy_gra_001210": [
+"Shield damaged. No effect on the mission.",
+"001210",
+69,
+0
+],
+"R_BattleTextpy_gra_001220": [
+"I can't believe my shield was broken.",
+"001220",
+69,
+0
+],
+"R_BattleTextpy_gra_001230": [
+"Insects, doing something so pointless...",
+"001230",
+69,
+0
+],
+"R_BattleTextpy_gra_001240": [
+"Not bad at all.",
+"001240",
+69,
+0
+],
+"R_BattleTextpy_gra_001250": [
+"What a foolish child, to defy me.",
+"001250",
+69,
+0
+],
+"R_BattleTextpy_gra_001270": [
+"Futile struggling...",
+"001270",
+69,
+0
+],
+"R_BattleTextpy_gra_001280": [
+"You're more capable than I thought.",
+"001280",
+69,
+0
+],
+"R_BattleTextpy_gra_001290": [
+"It seems you're strong enough to amuse me.",
+"001290",
+69,
+0
+],
+"R_BattleTextpy_gra_001310": [
+"I didn't think you'd get this far.",
+"001310",
+69,
+0
+],
+"R_BattleTextpy_gra_001320": [
+"You dare defy me?",
+"001320",
+69,
+0
+],
+"R_BattleTextpy_gra_001330": [
+"A lower life form, after all.",
+"001330",
+69,
+0
+],
+"R_BattleTextpy_gra_001350": [
+"Why can't you understand? This is the ultimate form of human evolution.",
+"001350",
+69,
+0
+],
+"R_BattleTextpy_gra_001360": [
+"No... my... our dream...",
+"001360",
+69,
+0
+],
+"R_BattleTextpy_gra_001370": [
+"Am I really being beaten? By insects like these?",
+"001370",
+69,
+0
+],
+"R_BattleTextpy_gra_001380": [
+"It was supposed to be the power to rule the whole universe. And yet... why?",
+"001380",
+69,
+0
+],
+"R_BattleTextpy_gra_001840": [
+"So this is the power of song?",
+"001840",
+69,
+0
+],
+"R_BattleTextpy_gra_001850": [
+"No... Our dream... Our dream, beaten by a mere song...",
+"001850",
+69,
+0
+],
+"R_BattleTextpy_gra_001860": [
+"Impossible. Our plans, thwarted by a mere song?",
+"001860",
+69,
+0
+]
+}

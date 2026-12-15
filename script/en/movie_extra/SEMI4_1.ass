@@ -1,0 +1,35 @@
+[Script Info]
+; Seminar lecture SEMI4_1: English over the Japanese captions burned into the picture (title cards, name plates,
+; info bars, topic captions), each on a black box over the caption. Made by tools/semi_caps_ass.py from
+; script/en/semi_caps.tsv - edit that, not this file.
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: CapBox,Arial,20,&H00000000,&H00000000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Cap,Arial,28,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:02.83,0:00:05.06,CapBox,,0,0,0,,{\pos(0,0)\p1}m 326 523 l 956 523 l 956 605 l 326 605{\p0}
+Dialogue: 3,0:00:02.83,0:00:05.06,Cap,,0,0,0,,{\pos(641,564)\fs34}Macross 30th Anniversary Program
+Dialogue: 2,0:00:05.70,0:00:13.00,CapBox,,0,0,0,,{\pos(0,0)\p1}m 402 127 l 878 127 l 878 205 l 402 205{\p0}
+Dialogue: 3,0:00:05.70,0:00:13.00,Cap,,0,0,0,,{\pos(640,166)\fs34}Special Intensive Course
+Dialogue: 2,0:00:05.70,0:00:13.00,CapBox,,0,0,0,,{\pos(0,0)\p1}m 316 571 l 964 571 l 964 689 l 316 689{\p0}
+Dialogue: 3,0:00:05.70,0:00:13.00,Cap,,0,0,0,,{\pos(640,630)\fs34}Macross Super-Dimension Seminar!!\NLecture 4
+Dialogue: 2,0:00:21.14,0:00:26.35,CapBox,,0,0,0,,{\pos(0,0)\p1}m 566 543 l 1134 543 l 1134 677 l 566 677{\p0}
+Dialogue: 3,0:00:21.14,0:00:26.35,Cap,,0,0,0,,{\pos(850,610)\fs34}Galactic Macross History\NLecturer Sheryl Nome
+Dialogue: 2,0:00:26.82,0:00:34.69,CapBox,,0,0,0,,{\pos(0,0)\p1}m 54 603 l 890 603 l 890 685 l 54 685{\p0}
+Dialogue: 3,0:00:26.82,0:00:34.69,Cap,,0,0,0,,{\pos(472,644)\fs34}OVA: Dec 2002 - Oct 2004, 5 volumes
+Dialogue: 2,0:00:35.99,0:00:41.13,CapBox,,0,0,0,,{\pos(0,0)\p1}m 10 233 l 792 233 l 792 329 l 10 329{\p0}
+Dialogue: 3,0:00:35.99,0:00:41.13,Cap,,0,0,0,,{\pos(401,281)\fs34}July 1999\NA giant alien spaceship crashes on Earth
+Dialogue: 2,0:01:24.34,0:01:31.88,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 718 615 l 718 701 l 58 701{\p0}
+Dialogue: 3,0:01:24.34,0:01:31.88,Cap,,0,0,0,,{\pos(388,658)\fs34\c&H0080FFC0&}▷ How Macross Zero came to be
+Dialogue: 2,0:01:58.51,0:02:06.02,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 630 615 l 630 701 l 58 701{\p0}
+Dialogue: 3,0:01:58.51,0:02:06.02,Cap,,0,0,0,,{\pos(344,658)\fs34\c&H0080FFC0&}▷ The setting of Macross Zero
+Dialogue: 2,0:03:20.46,0:03:28.03,CapBox,,0,0,0,,{\pos(0,0)\p1}m 16 615 l 684 615 l 684 701 l 16 701{\p0}
+Dialogue: 3,0:03:20.46,0:03:28.03,Cap,,0,0,0,,{\pos(350,658)\fs34\c&H0080FFC0&}▷ What happened scouting locations

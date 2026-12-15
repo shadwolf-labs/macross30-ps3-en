@@ -1,0 +1,29 @@
+[Script Info]
+; Seminar lecture SEMI4_3: English over the Japanese captions burned into the picture (title cards, name plates,
+; info bars, topic captions), each on a black box over the caption. Made by tools/semi_caps_ass.py from
+; script/en/semi_caps.tsv - edit that, not this file.
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: CapBox,Arial,20,&H00000000,&H00000000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Cap,Arial,28,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:05.60,0:00:13.00,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 538 615 l 538 701 l 58 701{\p0}
+Dialogue: 3,0:00:05.60,0:00:13.00,Cap,,0,0,0,,{\pos(298,658)\fs34\c&H0080FFC0&}▷ Meeting Shin
+Dialogue: 2,0:00:36.19,0:00:44.03,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 526 615 l 526 701 l 58 701{\p0}
+Dialogue: 3,0:00:36.19,0:00:44.03,Cap,,0,0,0,,{\pos(292,658)\fs34\c&H0080FFC0&}▷ Meeting Sara
+Dialogue: 2,0:01:08.59,0:01:17.43,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 526 615 l 526 701 l 58 701{\p0}
+Dialogue: 3,0:01:08.59,0:01:17.43,Cap,,0,0,0,,{\pos(292,658)\fs34\c&H0080FFC0&}▷ Meeting Mao
+Dialogue: 2,0:02:13.62,0:02:21.06,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 498 615 l 498 701 l 58 701{\p0}
+Dialogue: 3,0:02:13.62,0:02:21.06,Cap,,0,0,0,,{\pos(278,658)\fs34\c&H0080FFC0&}▷ Shin as a character
+Dialogue: 2,0:02:41.99,0:02:50.76,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 494 615 l 494 701 l 58 701{\p0}
+Dialogue: 3,0:02:41.99,0:02:50.76,Cap,,0,0,0,,{\pos(276,658)\fs34\c&H0080FFC0&}▷ Sara as a character
+Dialogue: 2,0:03:07.98,0:03:16.85,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 494 615 l 494 701 l 58 701{\p0}
+Dialogue: 3,0:03:07.98,0:03:16.85,Cap,,0,0,0,,{\pos(276,658)\fs34\c&H0080FFC0&}▷ Mao as a character

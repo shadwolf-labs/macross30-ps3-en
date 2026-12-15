@@ -1,0 +1,43 @@
+[Script Info]
+; Seminar lecture SEMI5_2: English over the Japanese captions burned into the picture (title cards, name plates,
+; info bars, topic captions), each on a black box over the caption. Made by tools/semi_caps_ass.py from
+; script/en/semi_caps.tsv - edit that, not this file.
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: CapBox,Arial,20,&H00000000,&H00000000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Cap,Arial,28,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:05.83,0:00:15.24,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 391 l 286 391 l 286 461 l 58 461{\p0}
+Dialogue: 3,0:00:05.83,0:00:15.24,Cap,,0,0,0,,{\pos(172,426)\fs34}Ranka Lee
+Dialogue: 2,0:00:16.14,0:00:20.24,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 389 l 314 389 l 314 467 l 58 467{\p0}
+Dialogue: 3,0:00:16.14,0:00:20.24,Cap,,0,0,0,,{\pos(186,428)\fs34}Alto Saotome
+Dialogue: 2,0:00:20.24,0:00:25.02,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 391 l 370 391 l 370 467 l 58 467{\p0}
+Dialogue: 3,0:00:20.24,0:00:25.02,Cap,,0,0,0,,{\pos(214,429)\fs34}Sheryl Nome
+Dialogue: 2,0:00:38.40,0:00:42.87,CapBox,,0,0,0,,{\pos(0,0)\p1}m 158 453 l 638 453 l 638 655 l 158 655{\p0}
+Dialogue: 3,0:00:38.40,0:00:42.87,Cap,,0,0,0,,{\pos(398,554)\fs34}Voice of Alto Saotome\NYuichi Nakamura
+Dialogue: 2,0:00:43.37,0:00:47.87,CapBox,,0,0,0,,{\pos(0,0)\p1}m 156 453 l 680 453 l 680 653 l 156 653{\p0}
+Dialogue: 3,0:00:43.37,0:00:47.87,Cap,,0,0,0,,{\pos(418,553)\fs34}Voice of Sheryl Nome\NAya Endo
+Dialogue: 2,0:00:48.51,0:00:52.88,CapBox,,0,0,0,,{\pos(0,0)\p1}m 158 453 l 610 453 l 610 653 l 158 653{\p0}
+Dialogue: 3,0:00:48.51,0:00:52.88,Cap,,0,0,0,,{\pos(384,553)\fs34}Voice of Ranka Lee\NMegumi Nakajima
+Dialogue: 2,0:00:53.44,0:00:57.88,CapBox,,0,0,0,,{\pos(0,0)\p1}m 158 453 l 656 453 l 656 653 l 158 653{\p0}
+Dialogue: 3,0:00:53.44,0:00:57.88,Cap,,0,0,0,,{\pos(407,553)\fs34}Voice of Ozma Lee\NKatsuyuki Konishi
+Dialogue: 2,0:00:58.42,0:01:02.89,CapBox,,0,0,0,,{\pos(0,0)\p1}m 120 453 l 694 453 l 694 653 l 120 653{\p0}
+Dialogue: 3,0:00:58.42,0:01:02.89,Cap,,0,0,0,,{\pos(407,553)\fs34}Voice of Klan Klang\NMegumi Toyoguchi
+Dialogue: 2,0:01:06.26,0:01:10.99,CapBox,,0,0,0,,{\pos(0,0)\p1}m 112 453 l 688 453 l 688 653 l 112 653{\p0}
+Dialogue: 3,0:01:06.26,0:01:10.99,Cap,,0,0,0,,{\pos(400,553)\fs34}Voice of Grace O'Connor\NKikuko Inoue
+Dialogue: 2,0:01:24.77,0:01:32.18,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 580 615 l 580 701 l 58 701{\p0}
+Dialogue: 3,0:01:24.77,0:01:32.18,Cap,,0,0,0,,{\pos(319,658)\fs34\c&H0080FFC0&}▷ Meeting Alto
+Dialogue: 2,0:02:14.99,0:02:24.80,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 620 615 l 620 701 l 58 701{\p0}
+Dialogue: 3,0:02:14.99,0:02:24.80,Cap,,0,0,0,,{\pos(339,658)\fs34\c&H0080FFC0&}▷ Meeting Sheryl
+Dialogue: 2,0:03:19.99,0:03:28.90,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 586 615 l 586 701 l 58 701{\p0}
+Dialogue: 3,0:03:19.99,0:03:28.90,Cap,,0,0,0,,{\pos(322,658)\fs34\c&H0080FFC0&}▷ Meeting Ranka
+Dialogue: 2,0:05:05.70,0:05:13.10,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 592 615 l 592 701 l 58 701{\p0}
+Dialogue: 3,0:05:05.70,0:05:13.10,Cap,,0,0,0,,{\pos(325,658)\fs34\c&H0080FFC0&}▷ Meeting Ozma

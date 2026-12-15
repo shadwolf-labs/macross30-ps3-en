@@ -1,0 +1,35 @@
+[Script Info]
+; Seminar lecture SEMI2_1: English over the Japanese captions burned into the picture (title cards, name plates,
+; info bars, topic captions), each on a black box over the caption. Made by tools/semi_caps_ass.py from
+; script/en/semi_caps.tsv - edit that, not this file.
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: CapBox,Arial,20,&H00000000,&H00000000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Cap,Arial,28,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:02.83,0:00:05.06,CapBox,,0,0,0,,{\pos(0,0)\p1}m 323 523 l 953 523 l 953 597 l 323 597{\p0}
+Dialogue: 3,0:00:02.83,0:00:05.06,Cap,,0,0,0,,{\pos(638,560)\fs34}Macross 30th Anniversary Program
+Dialogue: 2,0:00:05.70,0:00:13.00,CapBox,,0,0,0,,{\pos(0,0)\p1}m 402 127 l 878 127 l 878 205 l 402 205{\p0}
+Dialogue: 3,0:00:05.70,0:00:13.00,Cap,,0,0,0,,{\pos(640,166)\fs34}Special Intensive Course
+Dialogue: 2,0:00:05.70,0:00:13.00,CapBox,,0,0,0,,{\pos(0,0)\p1}m 316 571 l 964 571 l 964 689 l 316 689{\p0}
+Dialogue: 3,0:00:05.70,0:00:13.00,Cap,,0,0,0,,{\pos(640,630)\fs34}Macross Super-Dimension Seminar!!\NLecture 2
+Dialogue: 2,0:00:21.14,0:00:26.35,CapBox,,0,0,0,,{\pos(0,0)\p1}m 558 531 l 1142 531 l 1142 677 l 558 677{\p0}
+Dialogue: 3,0:00:21.14,0:00:26.35,Cap,,0,0,0,,{\pos(850,604)\fs34}Galactic Macross History\NLecturer Sheryl Nome
+Dialogue: 2,0:00:33.46,0:00:46.94,CapBox,,0,0,0,,{\pos(0,0)\p1}m 46 527 l 826 527 l 826 685 l 46 685{\p0}
+Dialogue: 3,0:00:33.46,0:00:46.94,Cap,,0,0,0,,{\pos(436,606)\fs34}OVA: Aug 1994 - Jun 1995, 4 volumes\NMovie Edition: released Oct 1995
+Dialogue: 2,0:01:01.99,0:01:05.86,CapBox,,0,0,0,,{\pos(0,0)\p1}m 12 491 l 812 491 l 812 621 l 12 621{\p0}
+Dialogue: 3,0:01:01.99,0:01:05.86,Cap,,0,0,0,,{\pos(412,556)\fs34}Galactic Macross History: Special Advisor\NGalactic Visionary Creator Shoji Kawamori
+Dialogue: 2,0:01:09.89,0:01:17.37,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 619 l 778 619 l 778 697 l 58 697{\p0}
+Dialogue: 3,0:01:09.89,0:01:17.37,Cap,,0,0,0,,{\pos(418,658)\fs34\c&H0080FFC0&}▷ How Macross Plus came about
+Dialogue: 2,0:02:14.59,0:02:22.13,CapBox,,0,0,0,,{\pos(0,0)\p1}m 52 619 l 796 619 l 796 697 l 52 697{\p0}
+Dialogue: 3,0:02:14.59,0:02:22.13,Cap,,0,0,0,,{\pos(424,658)\fs34\c&H0080FFC0&}▷ Culture shock, experienced firsthand
+Dialogue: 2,0:02:36.85,0:02:44.72,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 619 l 414 619 l 414 697 l 58 697{\p0}
+Dialogue: 3,0:02:36.85,0:02:44.72,Cap,,0,0,0,,{\pos(236,658)\fs34\c&H0080FFC0&}▷ Mass hypnosis
