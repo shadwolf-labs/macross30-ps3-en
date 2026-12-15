@@ -6,8 +6,11 @@ Findings from the first look (2026-12-12); checked on the disc unless marked "gu
 - `Macross 30 - Ginga o Tsunagu Utagoe (Japan).iso`: 16,317,612,032 bytes (7,967,584 sectors of 2048), BD-50.
   Decrypted copy: CRC32 d4308b4e, MD5 89e8e3665b598b92faeb47da65ab8a63, SHA-1 85c3b4df3a9121ebf2cf2d1461273bdd2758e535.
 - **Already decrypted** (files in the "encrypted" region read as plain SELF / PAMF / PIDX0 / RIFF), as Megazone's.
-  Redump check NOT done yet: redump.org refused connections on 2026-12-12. Needed: the Redump entry's disc key
-  -> `python -X utf8 tools/ps3/disccrypt.py hash IMAGE.iso KEY` must give Redump's CRC32/MD5/SHA-1.
+  **Redump match confirmed 2026-12-15** (redump.org answers on plain http only): disc 98430 (box serial BLJS 10182,
+  "30 Shuunen Kinen Chou Gingabako" edition, internal serial BLJS-10184, BD-25 per Redump), disc key
+  0f2763c6799f47f6ed67ccf57637447b. `python -X utf8 -I tools/ps3/disccrypt.py hash ORIGINAL.iso KEY` (about 2 min,
+  reads only) gives Redump's CRC32 eec076f4, MD5 ddbc772d6a245aa2be6463000fd9f1e0,
+  SHA-1 399dd7cdfa1d17c984716fb993f8c26874d8b151 exactly.
 - PS3 region table (sector 0): plain 0-2015, "encrypted" 2016-7836480, plain 7836481-7967583.
   Sector 1: "PlayStation3", BLJS-10184.
 

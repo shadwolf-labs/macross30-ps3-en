@@ -496,3 +496,13 @@ one at a time):
   translation v1.0". Old test discs test_t30, test_live1 deleted (test_v1.0 kept).
 - Next: nothing pending; later fixes from player reports -> v1.0.x. Redump checksums to add when redump.org answers.
 
+## 2026-12-15 (2) - Redump check done
+**Finished**
+- redump.org answers on plain http (the user's tip; https was what failed). Entry: disc 98430 (box serial
+  BLJS 10182, "30 Shuunen Kinen Chou Gingabako", internal BLJS-10184); disc key downloaded.
+- Our original re-encrypted with that key (tools/ps3/disccrypt.py hash, read-only) gives Redump's CRC32 EEC076F4,
+  MD5 ddbc772d..., SHA-1 399dd7cd... exactly: the original image is a perfect Redump dump, so the patch fits
+  anyone's Redump-matching disc.
+- README.md, tools/release.py and the release's README.txt now give the Redump checksums and disc key.
+
+**Next**: nothing pending; fixes from player reports -> v1.0.x.

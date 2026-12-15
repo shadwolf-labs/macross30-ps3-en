@@ -80,8 +80,10 @@ def main(argv):
     open(os.path.join(out, "README.txt"), "w", encoding="utf-8", newline="\r\n").write(
         "Macross 30: Voices across the Galaxy (PS3) - English translation %s by shadwolf-labs\n"
         "(original title: Macross 30: Ginga o Tsunagu Utagoe, Bandai Namco Games / ARTDINK 2013, BLJS-10184)\n\n"
-        "1. Decrypt your disc image (BLJS-10184, 16,317,612,032 bytes) with its disc key (redump.org), e.g. with\n"
-        "   PS3Dec. The decrypted image must be:\n   %s\n"
+        "1. Start from the Redump dump (redump.org disc 98430; BLJS-10184, 16,317,612,032 bytes,\n"
+        "   CRC32 EEC076F4, MD5 ddbc772d6a245aa2be6463000fd9f1e0, SHA-1 399dd7cdfa1d17c984716fb993f8c26874d8b151).\n"
+        "   Decrypt it with its disc key 0F2763C6799F47F6ED67CCF57637447B, e.g. with PS3Dec.\n"
+        "   The decrypted image must be:\n   %s\n"
         "2. Apply \"%s\" with Delta Patcher or another xdelta patcher to the decrypted image.\n\n"
         "Patched (decrypted) image:\n  %s\n" % (version, ss, pname, k))
     print("->", out)

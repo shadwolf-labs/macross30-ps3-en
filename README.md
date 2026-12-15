@@ -34,8 +34,14 @@ Ranka Lee, Sheryl Nome ...); the hero is Rion Sakaki. Song lyrics are not subtit
 
 The patch applies to the **decrypted** disc image (BLJS-10184, 16,317,612,032 bytes).
 
-1. Decrypt your `.iso` with its disc key (from [redump.org](http://redump.org/), for example with PS3Dec).
-   Decrypted, it must be:
+1. Your `.iso` should be the Redump dump ([redump.org disc 98430](http://redump.org/disc/98430/)):
+
+   | CRC32 | MD5 | SHA-1 |
+   |---|---|---|
+   | EEC076F4 | ddbc772d6a245aa2be6463000fd9f1e0 | 399dd7cdfa1d17c984716fb993f8c26874d8b151 |
+
+   Decrypt it with its disc key (`0F2763C6799F47F6ED67CCF57637447B`, from the Redump page), for example with
+   PS3Dec. Decrypted, it must be:
 
    | CRC32 | MD5 | SHA-1 |
    |---|---|---|

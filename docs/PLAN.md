@@ -2,7 +2,7 @@
 
 | # | Milestone | State |
 |---|---|---|
-| 0 | A good disc image (Redump match) | decrypted copy, hashed; Redump check waits for the disc key (site unreachable 2026-12-12) |
+| 0 | A good disc image (Redump match) | decrypted copy = Redump disc 98430 re-encrypted with its key (checked 2026-12-15) |
 | 1 | Tools set up: RPCS3 private copy + firmware, EBOOT decrypted + Ghidra, archive tools | RPCS3 copied; PIDX0 extractor (tools/pidx.py); EBOOT/Ghidra next |
 | 2 | First English on screen (proof) | |
 | 3 | Test-build builder: packs rebuilt (in place where possible), image rebuilt | |
