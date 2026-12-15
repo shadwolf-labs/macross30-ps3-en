@@ -491,4 +491,8 @@ one at a time):
 - Redump cross-check still not possible (redump.org refused connections again 2026-12-15): the README gives the
   decrypted image's checksums; the Redump disc key/encrypted checksums can be added later.
 - Not tested: a real PS3 (fake-signed program, live subtitles' speed) - asked for in the README.
+- Published: https://github.com/shadwolf-labs/macross30-ps3-en/releases/tag/v1.0 (Macross.30.English.v1.0.xdelta
+  110.0 MB + README.txt; patch checked by applying it to the original). Repo main = commit "Macross 30 English
+  translation v1.0". Old test discs test_t30, test_live1 deleted (test_v1.0 kept).
+- Next: nothing pending; later fixes from player reports -> v1.0.x. Redump checksums to add when redump.org answers.
 
