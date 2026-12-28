@@ -59,8 +59,18 @@ Play the patched image the usual way on a PlayStation 3 with custom firmware or 
 data files and its program (text, and the movie subtitles) change; the movies and the disc layout stay the
 original's. The changed program is fake-signed, as patched games usually are.
 
+## Before you play: game data and official updates
+
+- **Delete any Macross 30 game data already on the console** (XMB: Game > Game Data Utility; not your saves). On
+  first boot the game copies about 4.8 GB from the disc to the hard drive and reads that copy from then on. If the
+  Japanese disc was played first, the old Japanese copy keeps being used after patching.
+- **Do not install the official 1.01 / 1.02 updates with this version of the patch.** An update runs from the hard
+  drive in place of files on the disc, so it overrides parts of the translation. If one is already installed,
+  delete it in the same place. Support for the updates is being looked into.
+
 ## Known limitations
 
+- Not compatible with the official 1.01 / 1.02 updates yet (see above).
 - Tested in RPCS3. Not yet tested on a real PlayStation 3: reports are very welcome.
 - Logos, kanji emblems painted on the mecha, and signs drawn in the 3D world stay as drawn.
 - Song lyrics are not subtitled (by design).
