@@ -85,6 +85,12 @@ def main(argv):
         "   Decrypt it with its disc key 0F2763C6799F47F6ED67CCF57637447B, e.g. with PS3Dec.\n"
         "   The decrypted image must be:\n   %s\n"
         "2. Apply \"%s\" with Delta Patcher or another xdelta patcher to the decrypted image.\n\n"
+        "Before you play:\n"
+        "- Delete any Macross 30 game data already on the console (XMB: Game > Game Data Utility; not your saves).\n"
+        "  The game copies its data to the hard drive on first boot and keeps using that copy, so an old Japanese\n"
+        "  copy would still be used after patching.\n"
+        "- Do not install the official 1.01 / 1.02 updates with this version: they override parts of the\n"
+        "  translation. If one is already installed, delete it in the same place.\n\n"
         "Patched (decrypted) image:\n  %s\n" % (version, ss, pname, k))
     print("->", out)
     return 0

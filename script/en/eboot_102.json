@@ -1,0 +1,15 @@
+{
+ "_note": "Lines that only the official 1.02 program has (Japanese -> English; tools/update_build.py). They replace item text of the disc: new damage values, VF-19E instead of VF-19A.",
+ "VF-19E アイシャ機設計図Ⅱ": "Aisha's VF-19E Blueprint II",
+ "VF-19E アイシャ機設計図Ⅲ": "Aisha's VF-19E Blueprint III",
+ "ハンドグレネードを投擲する。\n（攻撃力1500）": "Throws a hand grenade.\n(Attack 1500)",
+ "ハンドグレネードを投擲する。\n（攻撃力3000）": "Throws a hand grenade.\n(Attack 3000)",
+ "ハンドグレネードを投擲する。\n（攻撃力4500）": "Throws a hand grenade.\n(Attack 4500)",
+ "ハンドグレネードを投擲する。\n（攻撃力6000）": "Throws a hand grenade.\n(Attack 6000)",
+ "ハンドグレネードを投擲する。\n（攻撃力7500）": "Throws a hand grenade.\n(Attack 7500)",
+ "敵が近づくと爆発する爆弾を設置する。\n（攻撃力1500）": "Places a bomb that explodes when enemies come near.\n(Attack 1500)",
+ "敵が近づくと爆発する爆弾を設置する。\n（攻撃力3000）": "Places a bomb that explodes when enemies come near.\n(Attack 3000)",
+ "敵が近づくと爆発する爆弾を設置する。\n（攻撃力4500）": "Places a bomb that explodes when enemies come near.\n(Attack 4500)",
+ "敵が近づくと爆発する爆弾を設置する。\n（攻撃力6000）": "Places a bomb that explodes when enemies come near.\n(Attack 6000)",
+ "敵が近づくと爆発する爆弾を設置する。\n（攻撃力7500）": "Places a bomb that explodes when enemies come near.\n(Attack 7500)"
+}

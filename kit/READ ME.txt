@@ -1,0 +1,67 @@
+Macross 30: Voices across the Galaxy (PS3) - English translation v1.1 by shadwolf-labs
+(original title: Macross 30: Ginga o Tsunagu Utagoe, Bandai Namco Games / ARTDINK 2013, BLJS-10184)
+
+v1.1 has the official updates 1.01 and 1.02 built in. Your PC puts the English disc image together from your own
+copy of the game and the official update files. This download holds only the translation.
+
+
+WHAT YOU NEED
+  - Your Macross 30 disc image (redump.org disc 98430), DECRYPTED:
+      16,317,612,032 bytes, CRC32 D4308B4E, MD5 89e8e3665b598b92faeb47da65ab8a63
+    Still encrypted? Decrypt it with PS3Dec and the disc key 0F2763C6799F47F6ED67CCF57637447B.
+  - The two official updates (free, from Sony's server):
+      http://b0.ww.np.dl.playstation.net/tppkg/np/BLJS10184/BLJS10184_T1/5e55f368dbbc7151/JP0700-BLJS10184_00-MACROSS30PATCH01-A0101-V0100-PE.pkg
+      http://b0.ww.np.dl.playstation.net/tppkg/np/BLJS10184/BLJS10184_T1/5e55f368dbbc7151/JP0700-BLJS10184_00-MACROSS30PATCH02-A0102-V0100-PE.pkg
+  - RPCS3 (free, rpcs3.net) on a Windows PC, and 16.4 GB of free space on an NTFS or exFAT drive.
+
+
+ON YOUR PC
+  1. In RPCS3 choose File > Install Packages. Install PATCH01, then PATCH02.
+  2. In RPCS3 choose Utilities > Decrypt PS3 Binaries and pick this file in your RPCS3 folder:
+       dev_hdd0\game\BLJS10184\USRDIR\EBOOT.BIN
+     This makes a file named EBOOT.elf.
+  3. Copy the whole BLJS10184 folder (it is in dev_hdd0\game) into this folder, next to the .bat file. If EBOOT.elf was
+     saved somewhere else, copy it here too.
+  4. Drag your disc image onto "Build Macross 30 English.bat". It takes several minutes and makes
+     "Macross 30 English v1.1.iso". Your own image is not changed.
+
+
+ON YOUR PS3 (custom firmware or HEN)
+  1. In Game > Game Data Utility delete the Macross 30 entries: installed updates, and game data from the Japanese disc.
+     Do not touch your saves (Saved Data Utility).
+  2. Copy the new image to the PS3 and play it as you play other images.
+  Do NOT install the official updates on the PS3. They are already in the image, and installing them would bring parts of
+  the Japanese text back. Do not use this image to update a console's system software.
+
+IN RPCS3
+  Remove the installed update first (dev_hdd0\game\BLJS10184, and BLJS10184_INSTALL if the Japanese disc was played),
+  then open the new image.
+
+
+IF A LINK NO LONGER WORKS
+  Nothing is downloaded by the .bat file itself: once you have the files below, it works without the internet.
+  It does not matter where a file comes from or which program made it, as long as it is exactly the right one. The .bat
+  file checks this and refuses anything else.
+
+  Official updates: search the web for the file name and compare the size and checksum before you use it.
+    JP0700-BLJS10184_00-MACROSS30PATCH01-A0101-V0100-PE.pkg
+      87,236,576 bytes, MD5 e6cbf89571286ade16dc5f4bf4526cca
+      SHA-1 2265ce182d254b4b5415696a56467a9b0b40dbb2
+    JP0700-BLJS10184_00-MACROSS30PATCH02-A0102-V0100-PE.pkg
+      12,157,664 bytes, MD5 f6b14d3e89ef5e30920eb4ed70be2075
+      SHA-1 539bdd81f2ad87f892045b1167e8d5edc7ee0f5d
+
+  RPCS3 is only used to unpack the updates and decrypt the program. Any other PS3 tool that does this is fine, and so is
+  an older RPCS3. The .bat file needs these four files, anywhere in this folder (names as shown):
+    EBOOT.elf        12,100,904 bytes, MD5 46347a48e41359733b628a8ef8b09078  (1.02's EBOOT.BIN, decrypted)
+    data_patch.dat   70,383,616 bytes, MD5 4a7bdc0af754464c92e786746cf7771c  (from 1.01)
+    pack_patch.idx        2,865 bytes, MD5 57a340123aaf6a5036110dc6facdd0f0  (from 1.01)
+    sound_patch.dat   4,692,240 bytes, MD5 e806bf62872cd33da5fff5388a84d245  (from 1.01)
+
+  PS3Dec: any tool that decrypts a Redump PS3 image with its disc key gives the same result. The key is above.
+
+  Tip: keep the two update files and the finished image. Then you never need the links again.
+
+
+If something goes wrong, the window says what to do. If the .bat file does not work on your PC, get the
+"manual" download from the same page: it does the same job with one command and Delta Patcher, without the script. Reports: github.com/shadwolf-labs/macross30-ps3-en

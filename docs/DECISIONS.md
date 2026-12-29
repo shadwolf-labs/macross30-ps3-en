@@ -199,3 +199,29 @@ The user asked for "Rion" (リオン; also fits the game's own "R.S. CUSTOM", wh
 - Build: LIVESUB=1 NO_MOVIES=1 python -X utf8 tools/build.py NAME.
 - To reverse: build without LIVESUB and NO_MOVIES (the burned movies from work/movies are used again).
 
+
+## 28. English for the official update 1.02 as an add-on (2026-12-28, unattended)
+The disc patch v1.0 stays as it is; players install 1.01 and 1.02, then replace the update's EBOOT.BIN with ours. The
+patch is made against the DECRYPTED 1.02 program (90 KB). Against the encrypted one it would have to carry the whole
+program, i.e. the game's own data. 1.01's data packs hold nothing we translated, so they stay official.
+The 12 lines new in 1.02 (script/en/eboot_102.json) use the wording of the same items in item_*.json. Reverse: put the
+official EBOOT.BIN back (reinstall 1.02).
+
+## 29. Official update 1.02 built into the disc image (2026-12-28)
+Replaces the add-on of DECISIONS 28 (a real PS3 rejects a fake-signed update program, 80029534; the signing tool set off
+the user's antivirus). tools/update_disc.py puts the English 1.02 program (disc-type, signed like v1.0's) and 1.01's three
+pack files into the image, in the end of PS3UPDAT.PUP: 66 MB of padding plus its last 20 MB of data; its listed size is
+shortened. Image size unchanged. ISO9660, Joliet and UDF listings all updated; APP_VER 01.02. Reverse: use v1.0.
+Release rule: never ship the finished image or Bandai's / Sony's files; the player's PC adds the official update files.
+
+## 30. v1.1 is built on the player's PC (2026-12-29)
+Kit in work/update/kit11/player (zip: kit11/Macross.30.English.v1.1.zip, 37 MB): files/build.ps1 (PowerShell + a small VCDIFF
+reader, no other programs), english.dat, program.dat (tools/release11.py). The player adds their decrypted original image and the
+BLJS10184 folder of RPCS3 with updates 1.01 + 1.02 installed and EBOOT.BIN decrypted. No Sony / Bandai program or update file
+is in the kit; the old program's place on the disc (sectors 3798-9675, unused in v1.1) keeps the original's bytes, which
+also drops the whole program that the v1.0 patch carried. The script checks the result: MD5 of the 64 MB pieces' MD5s.
+
+## 31. Manual version of v1.1 without a script (2026-12-29, user's request)
+tools/release11_manual.py -> kit11/manual: one standard xdelta patch. The player joins game.iso, EBOOT.elf and 1.01's three
+files with copy /b (or cat) and patches that file. Second download beside the .bat version, same result, same rule (no
+program or update data inside).

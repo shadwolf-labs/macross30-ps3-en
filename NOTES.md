@@ -61,7 +61,7 @@ Findings from the first look (2026-12-12); checked on the disc unless marked "gu
   dev_hdd0/game/BLJS10184_INSTALL (4.8 GB; not LUA.DAT or SOUND.DAT) and reads them from there afterwards. A
   changed disc is NOT re-installed: the old (Japanese) copy keeps being used. tools/run.py deletes our private
   copy's install before each boot. Players who ran the original disc must delete the game data
-  (XMB Game > Game Data Utility) before playing the patched disc: README. Whether the game can be made to
+  (XMB Game > Game Data Utility) before playing the patched disc: README (added 2026-12-28). Whether the game can be made to
   re-install by itself (version check in the program) is not known yet.
 
 ## Text: data/gop/gop_*.gop tables in DATA.DAT (extracted to work/gop; tools/gop.py reads/rebuilds, all 109
