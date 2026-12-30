@@ -24,3 +24,5 @@ __pycache__/
 *.pyc
 # Local Claude Code state
 /.claude/
+# Official Sony update files: never commit
+*.pkg
