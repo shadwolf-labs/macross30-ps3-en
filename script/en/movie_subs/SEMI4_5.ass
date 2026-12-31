@@ -1,0 +1,48 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,36,1
+
+Style: CapBox,Arial,20,&H00000000,&H00000000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Cap,Arial,28,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.24,0:00:11.16,Sub,,0,0,115,,What can I say about that ending? It's sad.
+Dialogue: 0,0:00:15.28,0:00:25.74,Sub,,0,0,0,,At the end, there's Mao's line, "He\Nbecame a bird." That really moved me.
+Dialogue: 0,0:00:30.94,0:00:35.80,Sub,,0,0,0,,A sad ending, I'd say.\NFor me, he just flew away.
+Dialogue: 0,0:00:36.78,0:00:41.24,Sub,,0,0,0,,Where did he go? I asked the director once.
+Dialogue: 0,0:00:41.44,0:00:46.04,Sub,,0,0,0,,"Mr. Kawamori, where did he\Ngo?" He said, "Where indeed?"
+Dialogue: 0,0:00:49.66,0:00:54.10,Sub,,0,0,0,,"Is he alive?" He said,\N"I think he's alive."
+Dialogue: 0,0:00:55.60,0:01:23.46,Sub,,0,0,0,,He wouldn't say. That sparkle could mean\Ndeath, or a heart set free. I hope he lives.
+Dialogue: 0,0:01:25.20,0:01:42.26,Sub,,0,0,115,,In the game I've time-traveled to the future\Nand get called "Granny." "I'm no granny!"
+Dialogue: 0,0:01:43.02,0:01:53.91,Sub,,0,0,0,,And she's properly placed as\Nsomeone who reaches granny age,
+Dialogue: 0,0:01:53.96,0:01:57.04,Sub,,0,0,0,,with Mao appearing that way.
+Dialogue: 0,0:01:58.44,0:02:05.94,Sub,,0,0,0,,When the staff told me it\Nall connects like that,
+Dialogue: 0,0:02:07.26,0:02:10.38,Sub,,0,0,0,,I was really surprised.
+Dialogue: 0,0:02:11.30,0:02:16.94,Sub,,0,0,0,,I thought she might take\Nover from her sister,
+Dialogue: 0,0:02:18.06,0:02:22.36,Sub,,0,0,0,,but with her brains and quick wit,
+Dialogue: 0,0:02:24.70,0:02:35.92,Sub,,0,0,0,,and her strong will, becoming\Na scholar made sense to me.
+Dialogue: 0,0:02:40.58,0:02:44.54,Sub,,0,0,0,,It was like hearing my granny's\Nvoice in person. I'm touched!
+Dialogue: 0,0:02:44.74,0:02:47.48,Sub,,0,0,0,,Now, no time for nostalgia.\NOn with the lecture.
+Dialogue: 0,0:02:50.16,0:02:52.02,Sub,,0,0,0,,What lay asleep on Mayan Island
+Dialogue: 0,0:02:52.34,0:02:55.34,Sub,,0,0,0,,was OverTechnology left\Nbehind by the Protoculture.
+Dialogue: 0,0:02:56.58,0:03:02.98,Sub,,0,0,0,,Seeing humanity's folly in fighting itself,\Nthe Bird Human of legend finally awoke.
+Dialogue: 0,0:03:04.28,0:03:10.00,Sub,,0,0,0,,This incident was a grave Protoculture\Nsecret, kept sealed for a long time.
+Dialogue: 0,0:03:11.66,0:03:16.08,Sub,,0,0,0,,In our time it's been made public,\Nand even made into a movie.
+Dialogue: 0,0:03:17.72,0:03:20.20,Sub,,0,0,0,,Look into that one yourselves.
+Dialogue: 0,0:03:22.70,0:03:24.32,Sub,,0,0,0,,Oh, looks like we're out of time.
+Dialogue: 0,0:03:25.20,0:03:28.36,Sub,,0,0,0,,Next time, the Galactic\NFairy finally descends!
+Dialogue: 0,0:03:29.86,0:03:33.70,Sub,,0,0,0,,Watch the Super-Dimension\NSeminar next time too!
+Dialogue: 2,0:00:03.99,0:00:11.37,CapBox,,0,0,0,,{\pos(0,0)\p1}m 42 615 l 690 615 l 690 701 l 42 701{\p0}
+Dialogue: 3,0:00:03.99,0:00:11.37,Cap,,0,0,0,,{\pos(366,658)\fs34\c&H0080FFC0&}▷ Where are Sara and Shin headed?
+Dialogue: 2,0:01:26.98,0:01:35.89,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 486 615 l 486 701 l 58 701{\p0}
+Dialogue: 3,0:01:26.98,0:01:35.89,Cap,,0,0,0,,{\pos(272,658)\fs34\c&H0080FFC0&}▷ What became of Mao
+Dialogue: 2,0:03:24.39,0:03:36.04,CapBox,,0,0,0,,{\pos(0,0)\p1}m 114 179 l 494 179 l 494 313 l 114 313{\p0}
+Dialogue: 3,0:03:24.39,0:03:36.04,Cap,,0,0,0,,{\pos(304,246)\fs34}Next time...\NMacross Frontier

@@ -1,0 +1,47 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,36,1
+
+Style: CapBox,Arial,20,&H00000000,&H00000000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Cap,Arial,28,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.10,0:00:22.06,Sub,,0,0,115,,I won the 30th anniversary Miss Macross\Nsinging division: the theme song and Mina!
+Dialogue: 0,0:00:23.24,0:00:31.30,Sub,,0,0,0,,In high school, Macross meant songs,\Nso at karaoke I'd sing Macross songs.
+Dialogue: 0,0:00:33.44,0:00:52.01,Sub,,0,0,0,,Even now, I sing Macross at karaoke with\Nfriends. Being part of it doesn't feel real.
+Dialogue: 0,0:00:52.06,0:00:57.80,Sub,,0,0,0,,Yeah. So it still doesn't feel\Nreal. It's a strange feeling.
+Dialogue: 0,0:00:58.72,0:01:07.66,Sub,,0,0,0,,To me, Macross means Frontier, with\Nsongs front and center: Sheryl and Ranka.
+Dialogue: 0,0:01:08.28,0:01:15.46,Sub,,0,0,115,,The image of the series' two heroines,\Nmore than the lead, was really strong.
+Dialogue: 0,0:01:15.94,0:01:25.00,Sub,,0,0,115,,And Rion too gets overwhelmed and\Ndragged around by the two heroines.
+Dialogue: 0,0:01:26.36,0:01:33.64,Sub,,0,0,0,,She's an archaeology geek, a ruins\Nmaniac. She has a strong geeky side,
+Dialogue: 0,0:01:34.14,0:01:42.72,Sub,,0,0,0,,and how absorbed she gets in what\Nshe loves, how she runs wild...
+Dialogue: 0,0:01:42.86,0:01:45.41,Sub,,0,0,0,,even just reading the\Nscript, you could tell.
+Dialogue: 0,0:01:45.46,0:01:52.08,Sub,,0,0,0,,It was so funny. In those scenes, Aisha\Nruns wild without listening to anyone,
+Dialogue: 0,0:01:52.16,0:02:00.00,Sub,,0,0,0,,and lots of scenes have the others going\N"Hold on!" Those parts are fun, I think.
+Dialogue: 0,0:02:01.02,0:02:05.86,Sub,,0,0,0,,Rion, Aisha and everyone\Nget what's going on,
+Dialogue: 0,0:02:06.44,0:02:12.80,Sub,,0,0,0,,but Mina doesn't quite get it. Her\Nairheadedness shows in lots of scenes,
+Dialogue: 0,0:02:13.28,0:02:15.34,Sub,,0,0,0,,and I thought, "Mina's so cute,"
+Dialogue: 0,0:02:15.46,0:02:16.66,Sub,,0,0,0,,while playing her.
+Dialogue: 0,0:02:16.88,0:02:19.66,Sub,,0,0,0,,The two main women are really strong,
+Dialogue: 0,0:02:20.86,0:02:25.68,Sub,,0,0,0,,and Rion Sakaki can't stand up\Nto them. I keep that in mind.
+Dialogue: 0,0:02:26.84,0:02:30.12,Sub,,0,0,0,,It's written as a love triangle,
+Dialogue: 0,0:02:30.38,0:02:36.14,Sub,,0,0,0,,but it's less "me, me!" fighting over a boy
+Dialogue: 0,0:02:36.52,0:02:44.36,Sub,,0,0,0,,and more a cozy, "let's all go\Nforward together" kind of story.
+Dialogue: 0,0:02:45.08,0:02:51.60,Sub,,0,0,0,,Romance-wise, viewers will\Nwonder who he ends up with,
+Dialogue: 0,0:02:52.98,0:02:55.36,Sub,,0,0,0,,and I'd watch thinking either one works,
+Dialogue: 0,0:02:55.86,0:03:00.93,Sub,,0,0,0,,but setting that aside,\Nthe three becoming friends,
+Dialogue: 0,0:03:00.98,0:03:05.72,Sub,,0,0,0,,their bond deepening, is fun to watch too.
+Dialogue: 0,0:03:07.24,0:03:13.57,Sub,,0,0,0,,Who he ends up with, the romance side, and\Nthe friendship of the three, both sides...
+Dialogue: 0,0:03:13.62,0:03:27.22,Sub,,0,0,0,,are appealing. Aisha adores Mina, so it's\Noften less the hero, more "Mina, Mina!"
+Dialogue: 2,0:00:02.69,0:00:10.13,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 780 615 l 780 701 l 58 701{\p0}
+Dialogue: 3,0:00:02.69,0:00:10.13,Cap,,0,0,0,,{\pos(419,658)\fs34\c&H0080FFC0&}▷ The Miss Macross 30 contest
+Dialogue: 2,0:01:09.36,0:01:16.83,CapBox,,0,0,0,,{\pos(0,0)\p1}m 32 615 l 756 615 l 756 701 l 32 701{\p0}
+Dialogue: 3,0:01:09.36,0:01:16.83,Cap,,0,0,0,,{\pos(394,658)\fs34\c&H0080FFC0&}▷ The hero and heroine's relationship

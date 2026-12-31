@@ -1,0 +1,42 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,36,1
+
+Style: CapBox,Arial,20,&H00000000,&H00000000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Cap,Arial,28,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:04.88,Sub,,0,0,111,,So I tried not to think\Ntoo hard about the romance.
+Dialogue: 0,0:00:07.84,0:00:09.46,Sub,,0,0,111,,Well, Isamu is a bit of a goof.
+Dialogue: 0,0:00:12.16,0:00:16.78,Sub,,0,0,0,,That's why only the movie\Nversion has a slightly sexy scene
+Dialogue: 0,0:00:17.40,0:00:22.32,Sub,,0,0,0,,for Isamu. The OVA didn't have\Nthat kind of glamorous scene.
+Dialogue: 0,0:00:22.64,0:00:25.20,Sub,,0,0,0,,But I love the part where\Nhe's hitting on her.
+Dialogue: 0,0:00:26.70,0:00:31.10,Sub,,0,0,0,,On the pier, he makes his\Nusual plane with his hand,
+Dialogue: 0,0:00:32.08,0:00:37.90,Sub,,0,0,0,,goes "Whoosh!", and in the end I'm\Nlooking at the sky, not at her.
+Dialogue: 0,0:00:39.76,0:00:43.42,Sub,,0,0,0,,But it kind of looks like Myung\Nis toying with them, doesn't it?
+Dialogue: 0,0:00:45.18,0:00:50.16,Sub,,0,0,0,,Because both of them matter to her.
+Dialogue: 0,0:00:51.32,0:00:55.13,Sub,,0,0,0,,As a girl, she does love Isamu, I suppose.
+Dialogue: 0,0:00:55.18,0:01:00.26,Sub,,0,0,0,,But a more sensible\Nwoman would choose Guld.
+Dialogue: 0,0:01:00.50,0:01:06.74,Sub,,0,0,0,,Still, part of her keeps wavering.
+Dialogue: 0,0:01:07.30,0:01:17.28,Sub,,0,0,0,,Emotionally, very deep feelings:\Nonce all the commotion is over
+Dialogue: 0,0:01:17.44,0:01:25.10,Sub,,0,0,0,,and things have settled, I\Nreally enjoyed expressing that.
+Dialogue: 0,0:01:25.52,0:01:37.42,Sub,,0,0,0,,I acted with people of grown-up sensibility,\Nlike Unsho Ishizuka and Takumi Yamazaki.
+Dialogue: 0,0:01:39.42,0:01:48.88,Sub,,0,0,0,,In supporting roles, I ask the lead how he\Nwants to play it, and I move to fit him.
+Dialogue: 0,0:01:50.18,0:02:02.20,Sub,,0,0,0,,No clashing, making the hero shine while\Ndoing my part. I'm the one who adapts.
+Dialogue: 0,0:02:02.30,0:02:15.38,Sub,,0,0,0,,But as the lead, I could do it my way. "I'll\Ndo this, follow me" to Unsho and everyone.
+Dialogue: 0,0:02:15.54,0:02:18.83,Sub,,0,0,0,,"This is how I want to\Ndo it, so match me."
+Dialogue: 0,0:02:18.88,0:02:21.56,Sub,,0,0,0,,Going in with that stance\Nmade it really easy.
+Dialogue: 0,0:02:22.10,0:02:33.92,Sub,,0,0,0,,We all got along, but we three were no\Nromance. More like a family reunion.
+Dialogue: 0,0:02:34.98,0:02:42.46,Sub,,0,0,0,,I could play the dirty parts\Ndirty, and they took it on board.
+Dialogue: 0,0:02:43.96,0:02:56.30,Sub,,0,0,0,,My trademark "Yamazaki style" delivery began\Nwith Isamu and grew through many roles.
+Dialogue: 0,0:02:56.46,0:03:05.58,Sub,,0,0,0,,So the origin of the "Yamazaki style"... is\N"origin" right? It's really Isamu, I feel.
+Dialogue: 2,0:00:01.76,0:00:09.20,CapBox,,0,0,0,,{\pos(0,0)\p1}m 10 619 l 620 619 l 620 697 l 10 697{\p0}
+Dialogue: 3,0:00:01.76,0:00:09.20,Cap,,0,0,0,,{\pos(315,658)\fs34\c&H0080FFC0&}▷ Romance and the love triangle

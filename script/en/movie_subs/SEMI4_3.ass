@@ -1,0 +1,54 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,36,1
+
+Style: CapBox,Arial,20,&H00000000,&H00000000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Cap,Arial,28,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.50,0:00:29.95,Sub,,0,0,115,,I got the news I'd passed while playing\Non a beach. I heard it in my swimsuit!
+Dialogue: 0,0:00:30.00,0:00:31.20,Sub,,0,0,0,,That brings back memories.
+Dialogue: 0,0:00:31.96,0:00:51.84,Sub,,0,0,115,,I auditioned for Sara Nome only\Nabout two years into voice acting,
+Dialogue: 0,0:00:52.00,0:00:57.46,Sub,,0,0,0,,and I heard I'd won the\Nheroine of this big title,
+Dialogue: 0,0:00:58.58,0:00:59.92,Sub,,0,0,0,,so, well, I was really...
+Dialogue: 0,0:01:00.00,0:01:01.20,Sub,,0,0,0,,surprised.
+Dialogue: 0,0:01:01.46,0:01:03.96,Sub,,0,0,0,,Yes, it was a big deal for me.
+Dialogue: 0,0:01:04.84,0:01:15.02,Sub,,0,0,115,,At the audition, I was actually\Ntrying out for Sara at first.
+Dialogue: 0,0:01:15.38,0:01:22.02,Sub,,0,0,115,,I read the lines trying hard\Nto sound like a big sister,
+Dialogue: 0,0:01:23.42,0:01:28.49,Sub,,0,0,0,,but they said, "Your voice\Nis young. Try reading Mao,"
+Dialogue: 0,0:01:28.54,0:01:38.80,Sub,,0,0,0,,so I read Mao. And for Sara's very first\Nline, the script's stage direction said
+Dialogue: 0,0:01:39.28,0:01:46.20,Sub,,0,0,0,,something like "in a mystical voice."\NI remember thinking, that's a high bar.
+Dialogue: 0,0:01:46.78,0:01:53.74,Sub,,0,0,0,,When I got Mao and read the script, I\Nthought, "I could never have done Sara!"
+Dialogue: 0,0:01:57.74,0:02:04.94,Sub,,0,0,0,,Playing Mao was so much fun, so lively,
+Dialogue: 0,0:02:05.44,0:02:09.02,Sub,,0,0,0,,but I did wonder why I'd tried out for Sara.
+Dialogue: 0,0:02:11.64,0:02:17.72,Sub,,0,0,115,,He carried too much, and as a result,
+Dialogue: 0,0:02:19.14,0:02:25.04,Sub,,0,0,115,,he grew into someone terrible\Nat dealing with people.
+Dialogue: 0,0:02:25.44,0:02:27.19,Sub,,0,0,0,,Being betrayed, and all sorts of...
+Dialogue: 0,0:02:27.24,0:02:40.24,Sub,,0,0,0,,problems with people, so he went to\Nthe extreme: just shut everyone out.
+Dialogue: 0,0:02:40.54,0:02:57.08,Sub,,0,0,115,,Mayan Island's priestess, guide of the wind.\NOnly 16, with a strong sense of justice.
+Dialogue: 0,0:02:57.24,0:03:06.54,Sub,,0,0,0,,Her profile said 16, but\Nshe felt older to me.
+Dialogue: 0,0:03:07.02,0:03:21.92,Sub,,0,0,115,,So free and full of energy, maybe a bit\Ntoo mischievous, but really kind at heart.
+Dialogue: 0,0:03:22.58,0:03:27.19,Sub,,0,0,0,,The relationships in Macross Zero...
+Dialogue: 0,0:03:27.24,0:03:47.84,Sub,,0,0,0,,With Sara and Shin there, Mao got to be\Nthe cute girl who does as she pleases.
+Dialogue: 0,0:03:49.82,0:03:57.19,Sub,,0,0,0,,The Macross series is about communication\Nacross cultures and between people.
+Dialogue: 0,0:03:57.24,0:04:20.08,Sub,,0,0,0,,Before the aliens, Zero swapped that for\Nplain human contact. So Shin was key.
+Dialogue: 2,0:00:05.60,0:00:13.00,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 538 615 l 538 701 l 58 701{\p0}
+Dialogue: 3,0:00:05.60,0:00:13.00,Cap,,0,0,0,,{\pos(298,658)\fs34\c&H0080FFC0&}▷ Meeting Shin
+Dialogue: 2,0:00:36.19,0:00:44.03,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 526 615 l 526 701 l 58 701{\p0}
+Dialogue: 3,0:00:36.19,0:00:44.03,Cap,,0,0,0,,{\pos(292,658)\fs34\c&H0080FFC0&}▷ Meeting Sara
+Dialogue: 2,0:01:08.59,0:01:17.43,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 526 615 l 526 701 l 58 701{\p0}
+Dialogue: 3,0:01:08.59,0:01:17.43,Cap,,0,0,0,,{\pos(292,658)\fs34\c&H0080FFC0&}▷ Meeting Mao
+Dialogue: 2,0:02:13.62,0:02:21.06,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 498 615 l 498 701 l 58 701{\p0}
+Dialogue: 3,0:02:13.62,0:02:21.06,Cap,,0,0,0,,{\pos(278,658)\fs34\c&H0080FFC0&}▷ Shin as a character
+Dialogue: 2,0:02:41.99,0:02:50.76,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 494 615 l 494 701 l 58 701{\p0}
+Dialogue: 3,0:02:41.99,0:02:50.76,Cap,,0,0,0,,{\pos(276,658)\fs34\c&H0080FFC0&}▷ Sara as a character
+Dialogue: 2,0:03:07.98,0:03:16.85,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 494 615 l 494 701 l 58 701{\p0}
+Dialogue: 3,0:03:07.98,0:03:16.85,Cap,,0,0,0,,{\pos(276,658)\fs34\c&H0080FFC0&}▷ Mao as a character

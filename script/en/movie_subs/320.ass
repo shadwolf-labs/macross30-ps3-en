@@ -1,0 +1,19 @@
+[Script Info]
+; Ending movie 320: the closing card "Produced by 株式会社バンダイナムコゲームス" (frames 8184-8302, fades with the
+; card) in English on a black box, worded as the in-game credits (title_credit06). The staff roll before it is a
+; scrolling picture (tools/roll320.py), laid over by tools/movies.py.
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Box,Arial,20,&H00000000,&H00000000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Card,Verdana,22,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:04:33.07,0:04:37.01,Box,,0,0,0,,{\pos(0,0)\fad(870,800)\p1}m 318 338 l 962 338 l 962 380 l 318 380{\p0}
+Dialogue: 1,0:04:33.07,0:04:37.01,Card,,0,0,0,,{\pos(640,359)\fad(870,800)}Produced by NAMCO BANDAI Games Inc.

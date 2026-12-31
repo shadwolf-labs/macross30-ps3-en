@@ -1,0 +1,98 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,36,1
+
+Style: CapBox,Arial,20,&H00000000,&H00000000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Cap,Arial,28,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.90,0:00:03.26,Sub,,0,0,0,,I see. So that's why.
+Dialogue: 0,0:00:04.30,0:00:06.04,Sub,,0,0,0,,Then, back to the lecture.
+Dialogue: 0,0:00:07.42,0:00:10.80,Sub,,0,0,0,,Behind the Vajra invasion\Nlay a fateful meeting.
+Dialogue: 0,0:00:12.14,0:00:16.04,Sub,,0,0,0,,Ranka Lee, a girl who adored the\NGalactic Fairy and dreamed of singing.
+Dialogue: 0,0:00:17.38,0:00:18.98,Sub,,0,0,0,,Alto Saotome, a pilot.
+Dialogue: 0,0:00:20.92,0:00:22.58,Sub,,0,0,0,,And me, Sheryl Nome.
+Dialogue: 0,0:00:24.70,0:00:28.74,Sub,,0,0,0,,The meeting of these three\Nwould mean a lot in this war.
+Dialogue: 0,0:00:31.36,0:00:36.16,Sub,,0,0,0,,Oh, a transmission already?\NWe've barely started the lecture!
+Dialogue: 0,0:00:38.32,0:00:40.92,Sub,,0,0,277,,Hi, everyone. I'm Yuichi Nakamura,\Nthe voice of Alto Saotome.
+Dialogue: 0,0:00:42.94,0:00:45.28,Sub,,0,0,277,,I'm Aya Endo, the voice of Sheryl Nome.
+Dialogue: 0,0:00:48.40,0:00:51.70,Sub,,0,0,277,,From Macross Frontier, I'm\NMegumi Nakajima, Ranka Lee.
+Dialogue: 0,0:00:52.96,0:00:56.10,Sub,,0,0,277,,Hello, everyone. I'm\NKatsuyuki Konishi, Ozma Lee.
+Dialogue: 0,0:00:58.02,0:00:59.98,Sub,,0,0,277,,I'm Megumi Toyoguchi, Klan Klang.
+Dialogue: 0,0:01:02.48,0:01:09.42,Sub,,0,0,277,,Hello, Macross fans! I played Grace\NO'Connor. Kikuko Inoue, age 17!
+Dialogue: 0,0:01:09.56,0:01:10.76,Sub,,0,0,277,,Oh, come on!
+Dialogue: 0,0:01:13.08,0:01:19.48,Sub,,0,0,0,,My, in the other world, I guess this is an\Nall-star cast. Hard to keep up with notes!
+Dialogue: 0,0:01:22.44,0:01:26.90,Sub,,0,0,115,,It was a long time ago\Nnow. I auditioned for it,
+Dialogue: 0,0:01:27.44,0:01:28.64,Sub,,0,0,115,,and...
+Dialogue: 0,0:01:28.72,0:01:39.96,Sub,,0,0,115,,in the first materials they gave me,\Nthey asked me to try out for Alto,
+Dialogue: 0,0:01:40.14,0:01:49.92,Sub,,0,0,0,,but his art looked like a woman, so I\Nsaid, "I don't think this one's me."
+Dialogue: 0,0:01:50.20,0:01:54.81,Sub,,0,0,0,,When they showed me the other characters,
+Dialogue: 0,0:01:54.86,0:02:02.54,Sub,,0,0,0,,I said something like, "Alto's\Nfriend Michel looks more manly."
+Dialogue: 0,0:02:03.18,0:02:13.30,Sub,,0,0,0,,I auditioned thinking, "This'll be\Ntough." So it really stayed with me.
+Dialogue: 0,0:02:14.58,0:02:21.42,Sub,,0,0,115,,At the audition they said, "It's a singing\Nrole, but someone else does the singing."
+Dialogue: 0,0:02:22.36,0:02:24.84,Sub,,0,0,115,,And I thought, "Oh! Like in Macross 7!"
+Dialogue: 0,0:02:25.30,0:02:29.34,Sub,,0,0,0,,That really stuck with me.
+Dialogue: 0,0:02:29.84,0:02:33.64,Sub,,0,0,0,,I never expected them to ask\Nme to try out for Sheryl,
+Dialogue: 0,0:02:34.20,0:02:40.96,Sub,,0,0,0,,so I said I'd kind of like Ranka, and\Nthey said, "That's already decided."
+Dialogue: 0,0:02:43.04,0:02:46.68,Sub,,0,0,0,,I'd never played such a haughty role before.
+Dialogue: 0,0:02:47.32,0:02:50.78,Sub,,0,0,0,,Before Macross Frontier,\NI mostly played calm,
+Dialogue: 0,0:02:51.92,0:02:54.70,Sub,,0,0,0,,soft, gentle roles,
+Dialogue: 0,0:02:54.90,0:03:02.60,Sub,,0,0,0,,so I was surprised I could\Nplay someone so domineering.
+Dialogue: 0,0:03:05.08,0:03:06.98,Sub,,0,0,0,,More than happy to get it...
+Dialogue: 0,0:03:08.74,0:03:16.32,Sub,,0,0,0,,When I heard I'd passed the\Naudition, I said, "Seriously?"
+Dialogue: 0,0:03:18.86,0:03:20.73,Sub,,0,0,115,,I was a high school senior then.
+Dialogue: 0,0:03:20.78,0:03:30.28,Sub,,0,0,115,,A senior, dreaming of doing\Nvoice work and singing,
+Dialogue: 0,0:03:31.26,0:03:37.58,Sub,,0,0,0,,and I'd decided the Macross\NFrontier audition would be my last.
+Dialogue: 0,0:03:38.34,0:03:44.80,Sub,,0,0,0,,If I didn't pass, I'd\Nthink about another path.
+Dialogue: 0,0:03:46.86,0:03:48.92,Sub,,0,0,0,,But I passed.
+Dialogue: 0,0:03:49.34,0:03:50.73,Sub,,0,0,0,,I can still remember it.
+Dialogue: 0,0:03:50.78,0:03:54.26,Sub,,0,0,0,,Even remembering it now,\NI couldn't believe it.
+Dialogue: 0,0:03:56.84,0:04:06.36,Sub,,0,0,0,,At first I just studied the scripts\Nover and over and played it as I felt.
+Dialogue: 0,0:04:07.10,0:04:16.46,Sub,,0,0,0,,Later, Director Kawamori told me, "Your\Neveryday life will show up in Ranka Lee."
+Dialogue: 0,0:04:16.94,0:04:17.25,Sub,,0,0,0,,So,
+Dialogue: 0,0:04:17.30,0:04:22.54,Sub,,0,0,0,,so if I felt I'd changed in some way,
+Dialogue: 0,0:04:23.36,0:04:29.52,Sub,,0,0,0,,he said I could bring that into Ranka.
+Dialogue: 0,0:04:30.68,0:04:36.92,Sub,,0,0,0,,At first there was a girl called Ranka,\Nand there was me, Megumi Nakajima,
+Dialogue: 0,0:04:38.08,0:04:41.08,Sub,,0,0,0,,and I wondered, "Is it okay to link us?"
+Dialogue: 0,0:04:41.30,0:04:45.45,Sub,,0,0,0,,But that was exactly Frontier's...
+Dialogue: 0,0:04:45.50,0:05:02.70,Sub,,0,0,0,,Ranka Lee equals Megumi Nakajima. Once I\Nsaw that, I put my daily life into Ranka.
+Dialogue: 0,0:05:03.58,0:05:13.25,Sub,,0,0,115,,I first heard about the new Macross\Nafter the auditions were already over.
+Dialogue: 0,0:05:13.30,0:05:21.84,Sub,,0,0,0,,"Aw, I love Macross! I wish I'd\Nauditioned." I was kind of down, and then
+Dialogue: 0,0:05:22.54,0:05:32.08,Sub,,0,0,0,,my agency said, "The new Macross Frontier\Nwants you for Ozma." I said, "I'm in!"
+Dialogue: 0,0:05:32.62,0:05:37.82,Sub,,0,0,0,,Most guys probably want to pilot a\NGundam, but I always wanted a Valkyrie.
+Dialogue: 0,0:05:38.76,0:05:41.64,Sub,,0,0,0,,So I thought, "I get to fly\Na Valkyrie!" I was thrilled.
+Dialogue: 0,0:05:42.20,0:05:59.28,Sub,,0,0,0,,The rehearsal videos had temp songs. At\Nhome I got so hyped: "This is Macross!"
+Dialogue: 2,0:00:05.83,0:00:15.24,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 391 l 286 391 l 286 461 l 58 461{\p0}
+Dialogue: 3,0:00:05.83,0:00:15.24,Cap,,0,0,0,,{\pos(172,426)\fs34}Ranka Lee
+Dialogue: 2,0:00:16.14,0:00:20.24,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 389 l 314 389 l 314 467 l 58 467{\p0}
+Dialogue: 3,0:00:16.14,0:00:20.24,Cap,,0,0,0,,{\pos(186,428)\fs34}Alto Saotome
+Dialogue: 2,0:00:20.24,0:00:25.02,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 391 l 370 391 l 370 467 l 58 467{\p0}
+Dialogue: 3,0:00:20.24,0:00:25.02,Cap,,0,0,0,,{\pos(214,429)\fs34}Sheryl Nome
+Dialogue: 2,0:00:38.40,0:00:42.87,CapBox,,0,0,0,,{\pos(0,0)\p1}m 158 453 l 638 453 l 638 655 l 158 655{\p0}
+Dialogue: 3,0:00:38.40,0:00:42.87,Cap,,0,0,0,,{\pos(398,554)\fs34}Voice of Alto Saotome\NYuichi Nakamura
+Dialogue: 2,0:00:43.37,0:00:47.87,CapBox,,0,0,0,,{\pos(0,0)\p1}m 156 453 l 680 453 l 680 653 l 156 653{\p0}
+Dialogue: 3,0:00:43.37,0:00:47.87,Cap,,0,0,0,,{\pos(418,553)\fs34}Voice of Sheryl Nome\NAya Endo
+Dialogue: 2,0:00:48.51,0:00:52.88,CapBox,,0,0,0,,{\pos(0,0)\p1}m 158 453 l 610 453 l 610 653 l 158 653{\p0}
+Dialogue: 3,0:00:48.51,0:00:52.88,Cap,,0,0,0,,{\pos(384,553)\fs34}Voice of Ranka Lee\NMegumi Nakajima
+Dialogue: 2,0:00:53.44,0:00:57.88,CapBox,,0,0,0,,{\pos(0,0)\p1}m 158 453 l 656 453 l 656 653 l 158 653{\p0}
+Dialogue: 3,0:00:53.44,0:00:57.88,Cap,,0,0,0,,{\pos(407,553)\fs34}Voice of Ozma Lee\NKatsuyuki Konishi
+Dialogue: 2,0:00:58.42,0:01:02.89,CapBox,,0,0,0,,{\pos(0,0)\p1}m 120 453 l 694 453 l 694 653 l 120 653{\p0}
+Dialogue: 3,0:00:58.42,0:01:02.89,Cap,,0,0,0,,{\pos(407,553)\fs34}Voice of Klan Klang\NMegumi Toyoguchi
+Dialogue: 2,0:01:06.26,0:01:10.99,CapBox,,0,0,0,,{\pos(0,0)\p1}m 112 453 l 688 453 l 688 653 l 112 653{\p0}
+Dialogue: 3,0:01:06.26,0:01:10.99,Cap,,0,0,0,,{\pos(400,553)\fs34}Voice of Grace O'Connor\NKikuko Inoue
+Dialogue: 2,0:01:24.77,0:01:32.18,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 580 615 l 580 701 l 58 701{\p0}
+Dialogue: 3,0:01:24.77,0:01:32.18,Cap,,0,0,0,,{\pos(319,658)\fs34\c&H0080FFC0&}▷ Meeting Alto
+Dialogue: 2,0:02:14.99,0:02:24.80,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 620 615 l 620 701 l 58 701{\p0}
+Dialogue: 3,0:02:14.99,0:02:24.80,Cap,,0,0,0,,{\pos(339,658)\fs34\c&H0080FFC0&}▷ Meeting Sheryl
+Dialogue: 2,0:03:19.99,0:03:28.90,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 586 615 l 586 701 l 58 701{\p0}
+Dialogue: 3,0:03:19.99,0:03:28.90,Cap,,0,0,0,,{\pos(322,658)\fs34\c&H0080FFC0&}▷ Meeting Ranka
+Dialogue: 2,0:05:05.70,0:05:13.10,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 592 615 l 592 701 l 58 701{\p0}
+Dialogue: 3,0:05:05.70,0:05:13.10,Cap,,0,0,0,,{\pos(325,658)\fs34\c&H0080FFC0&}▷ Meeting Ozma

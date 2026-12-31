@@ -1,0 +1,22 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,36,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:05.94,0:00:09.78,Sub,,0,0,0,,Sharon Apple's song energy...\NI never thought it'd be this strong!
+Dialogue: 0,0:00:10.22,0:00:16.98,Sub,,0,0,0,,Damn! It's endless unless we stop her\Nsong! Can't anything cancel it out?!
+Dialogue: 0,0:00:18.46,0:00:24.22,Sub,,0,0,0,,I won't lose! I'll never lose to\Npeople who use songs for evil!
+Dialogue: 0,0:00:25.98,0:00:29.86,Sub,,0,0,0,,Heh! That's a pretty hot\Nsong you're singing, Mylene!
+Dialogue: 0,0:00:30.04,0:00:31.24,Sub,,0,0,0,,It's you!
+Dialogue: 0,0:00:31.40,0:00:35.48,Sub,,0,0,0,,Basara! Where have you\Nbeen all this time?!
+Dialogue: 0,0:00:36.32,0:00:37.52,Sub,,0,0,0,,You're late, Basara!
+Dialogue: 0,0:00:38.34,0:00:43.84,Sub,,0,0,0,,A song is about slamming down a burning\Nheart! My song'll set your souls on fire!
+Dialogue: 0,0:00:44.76,0:00:47.38,Sub,,0,0,0,,Listen to my song! Bomber!

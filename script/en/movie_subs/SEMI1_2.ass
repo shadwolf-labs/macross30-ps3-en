@@ -1,0 +1,51 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,36,1
+
+Style: CapBox,Arial,20,&H00000000,&H00000000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Cap,Arial,28,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.54,0:00:15.88,Sub,,0,0,0,,Back then all we cared about was firsts:\Nthings no genre at all had ever done.
+Dialogue: 0,0:00:17.74,0:00:24.70,Sub,,0,0,111,,Like a city inside a spaceship or a\Ngiant robot. Surely no one had done that.
+Dialogue: 0,0:00:25.08,0:00:35.32,Sub,,0,0,111,,A city meant ordinary people, even a Chinese\Ndiner. That's how the world took shape.
+Dialogue: 0,0:00:36.38,0:00:45.28,Sub,,0,0,111,,With a city inside, Mikimoto drew our\Nheroine working at a Chinese diner,
+Dialogue: 0,0:00:45.88,0:00:53.12,Sub,,0,0,111,,singing because she was the poster\Ngirl. I thought, "This could work."
+Dialogue: 0,0:00:53.60,0:01:00.14,Sub,,0,0,0,,An ordinary girl, yet not ordinary,\Ngradually becoming a singer.
+Dialogue: 0,0:01:00.92,0:01:04.68,Sub,,0,0,0,,Go that far, and there'd be nothing\Nelse quite like it. That was one idea.
+Dialogue: 0,0:01:05.38,0:01:12.04,Sub,,0,0,111,,The enemy were giants. With that much\Nfighting power, how could we win?
+Dialogue: 0,0:01:12.72,0:01:18.58,Sub,,0,0,111,,Played straight, we'd lose. So we\Nhandicapped the enemy: made them clueless.
+Dialogue: 0,0:01:19.78,0:01:23.05,Sub,,0,0,0,,Aliens who can fight, but\Nknow nothing except fighting.
+Dialogue: 0,0:01:23.10,0:01:27.34,Sub,,0,0,0,,With that setup, we could tell\Na fun culture-shock story.
+Dialogue: 0,0:01:27.62,0:01:33.30,Sub,,0,0,0,,Then a singer could shock them just by\Nbeing there. That's how we built it.
+Dialogue: 0,0:01:36.08,0:01:45.82,Sub,,0,0,0,,Minmay was a singer, the enemy got culture\Nshock, I had Max and Milia's wedding...
+Dialogue: 0,0:01:46.72,0:01:52.92,Sub,,0,0,0,,If we then won by brute force, we'd\Nbe no different from Gundam, Yamato,
+Dialogue: 0,0:01:53.10,0:01:55.78,Sub,,0,0,0,,Star Wars or Star Trek.
+Dialogue: 0,0:01:56.74,0:02:03.54,Sub,,0,0,111,,If a song could shock them, couldn't a\Nsong end the war itself? That was my idea.
+Dialogue: 0,0:02:04.06,0:02:11.46,Sub,,0,0,111,,I pitched it and got lots of pushback:\N"Impossible! No one will buy that!"
+Dialogue: 0,0:02:12.40,0:02:14.84,Sub,,0,0,0,,But if people objected that\Nmuch, it had to be something new.
+Dialogue: 0,0:02:15.76,0:02:23.05,Sub,,0,0,0,,Pretty early on, we said with Minmay,\Nyou'd want to go out with her,
+Dialogue: 0,0:02:23.10,0:02:26.70,Sub,,0,0,0,,and it'd be fun on a date,\Nbut tough in the long run.
+Dialogue: 0,0:02:28.46,0:02:31.46,Sub,,0,0,111,,And rather than Misa being the\Nheroine, double heroines...
+Dialogue: 0,0:02:32.04,0:02:36.44,Sub,,0,0,111,,That wasn't really done back then,\Nso we went with two heroines.
+Dialogue: 0,0:02:37.94,0:02:44.46,Sub,,0,0,0,,Misa was older, the "old lady" at first.\NWe'd start there and build it slowly.
+Dialogue: 0,0:02:46.88,0:02:53.00,Sub,,0,0,0,,Partway through, the number three\Nreally became a keyword for us.
+Dialogue: 0,0:02:53.10,0:03:10.42,Sub,,0,0,0,,Song, battle, love triangles. Humans,\NZentradi, Meltrandi. Valkyries: three modes!
+Dialogue: 2,0:00:21.91,0:00:29.39,CapBox,,0,0,0,,{\pos(0,0)\p1}m 10 619 l 639 619 l 639 697 l 10 697{\p0}
+Dialogue: 3,0:00:21.91,0:00:29.39,Cap,,0,0,0,,{\pos(325,658)\fs34\c&H0080FFC0&}▷ Battleship robots and the city
+Dialogue: 2,0:00:44.37,0:00:51.91,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 619 l 614 619 l 614 697 l 58 697{\p0}
+Dialogue: 3,0:00:44.37,0:00:51.91,Cap,,0,0,0,,{\pos(336,658)\fs34\c&H0080FFC0&}▷ The birth of Lynn Minmay
+Dialogue: 2,0:01:11.36,0:01:19.30,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 619 l 814 619 l 814 697 l 58 697{\p0}
+Dialogue: 3,0:01:11.36,0:01:19.30,Cap,,0,0,0,,{\pos(436,658)\fs34\c&H0080FFC0&}▷ Alien cultures and culture shock
+Dialogue: 2,0:01:57.97,0:02:05.52,CapBox,,0,0,0,,{\pos(0,0)\p1}m 16 619 l 532 619 l 532 697 l 16 697{\p0}
+Dialogue: 3,0:01:57.97,0:02:05.52,Cap,,0,0,0,,{\pos(274,658)\fs34\c&H0080FFC0&}▷ Songs and ending the war
+Dialogue: 2,0:02:30.01,0:02:37.68,CapBox,,0,0,0,,{\pos(0,0)\p1}m 43 619 l 425 619 l 425 697 l 43 697{\p0}
+Dialogue: 3,0:02:30.01,0:02:37.68,Cap,,0,0,0,,{\pos(234,658)\fs34\c&H0080FFC0&}▷ The love triangle

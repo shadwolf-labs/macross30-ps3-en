@@ -124,9 +124,22 @@ The tools in [`tools/`](tools/) rebuild the translation from your own copy of th
 numpy, openpyxl; ffmpeg for the movie work). No game data is included in this repository, and the files that
 hold the game's Japanese lines (movie and lecture transcripts) are not included either. Put the decrypted
 `.iso` in the project folder and extract it into `work/` as described in [`NOTES.md`](NOTES.md);
-`LIVESUB=1 NO_MOVIES=1 python -X utf8 tools/build.py NAME` builds `test_NAME/M30_NAME.iso`, that is
+`python -X utf8 tools/mkluacode.py` makes `tools/lua_code.json` from your own copy of the game's scripts, and the finished
+movie subtitles are in [`script/en/movie_subs/`](script/en/movie_subs/) (copy them to `work/movies/subs/`, then run
+`tools/livesub.py`). `LIVESUB=1 NO_MOVIES=1 python -X utf8 tools/build.py NAME` builds `test_NAME/M30_NAME.iso`, that is
 version 1.0. `tools/update_build.py`, `update_disc.py`, `release11.py` and `release11_manual.py` add the official updates and
 make the 1.1 downloads (docs/DECISIONS.md, 28-31); the script players run is in [`kit/`](kit/).
+
+## Reusing this project
+
+Translating the game into another language? You are welcome to use this project, as long as it is not for money.
+
+- **The code we wrote** (`tools/`, `kit/`): use it, change it and share it for any non-commercial purpose, keeping the notice in
+  the licence ([PolyForm Noncommercial 1.0.0](LICENSE.md)).
+- **Our English text** (`script/`): use it as the basis for other free fan translations, with credit to shadwolf-labs.
+
+Selling any of it, or anything made with it, is not allowed. None of this covers the game itself, which belongs to its
+owners: please don't share its files.
 
 ## Credits
 

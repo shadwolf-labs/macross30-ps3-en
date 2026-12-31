@@ -1,0 +1,76 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,36,1
+
+Style: CapBox,Arial,20,&H00000000,&H00000000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Cap,Arial,28,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:11.68,Sub,,0,0,115,,I think the audition lines had her\Nboth as a Micronian and as a Zentradi.
+Dialogue: 0,0:00:12.86,0:00:17.90,Sub,,0,0,0,,After the audition, I went\Nhome thinking I'd blown it.
+Dialogue: 0,0:00:19.54,0:00:25.15,Sub,,0,0,0,,Practicing at home, I felt I'd\Ndone it just the way I wanted,
+Dialogue: 0,0:00:25.20,0:00:37.82,Sub,,0,0,0,,but at the audition I couldn't. I went\Nhome thinking I'd blown it, but I passed.
+Dialogue: 0,0:00:38.04,0:00:43.16,Sub,,0,0,0,,I've always loved Macross,\Nso I was simply happy.
+Dialogue: 0,0:00:45.12,0:00:49.54,Sub,,0,0,0,,And Frontier itself was the\N25th anniversary work, I think.
+Dialogue: 0,0:00:51.28,0:00:55.18,Sub,,0,0,0,,Getting into an anniversary work like that
+Dialogue: 0,0:00:56.06,0:00:58.94,Sub,,0,0,0,,made me even happier.
+Dialogue: 0,0:01:01.14,0:01:07.92,Sub,,0,0,115,,No audition. I was lucky enough\Nto just be called to the studio,
+Dialogue: 0,0:01:08.50,0:01:16.08,Sub,,0,0,115,,and at first I thought, "Oh, she's a\Ngentle manager. Sheryl's sweet manager."
+Dialogue: 0,0:01:16.62,0:01:20.68,Sub,,0,0,0,,I went to the studio all cheerful.
+Dialogue: 0,0:01:21.68,0:01:25.10,Sub,,0,0,0,,Someone I thought was a gentle manager
+Dialogue: 0,0:01:26.28,0:01:35.94,Sub,,0,0,0,,changing so much is a real joy for an actor.
+Dialogue: 0,0:01:36.72,0:01:41.12,Sub,,0,0,0,,Kind mothers and big sisters,\NI love those roles too,
+Dialogue: 0,0:01:41.32,0:01:52.84,Sub,,0,0,0,,but you rarely get a character\Nwho transforms like Grace does,
+Dialogue: 0,0:01:53.44,0:01:59.56,Sub,,0,0,0,,and the more evil she got,\Nthe more excited I was.
+Dialogue: 0,0:02:01.48,0:02:08.84,Sub,,0,0,115,,I think his charm is his clumsy\Nkindness that never comes out straight.
+Dialogue: 0,0:02:08.90,0:02:21.30,Sub,,0,0,115,,And his feelings are very straightforward.\NI think that's his charm in the story.
+Dialogue: 0,0:02:23.12,0:02:26.22,Sub,,0,0,0,,Thinking about it, and it was\Nin the audition script too,
+Dialogue: 0,0:02:26.74,0:02:33.96,Sub,,0,0,0,,he has a complex about playing\Nwomen's roles as an onnagata,
+Dialogue: 0,0:02:36.00,0:02:43.10,Sub,,0,0,0,,so deep down he wants to look manly,
+Dialogue: 0,0:02:43.66,0:02:46.90,Sub,,0,0,0,,and puts on a tough front, I figured.
+Dialogue: 0,0:02:47.28,0:02:48.90,Sub,,0,0,0,,So thinking about it,
+Dialogue: 0,0:02:49.56,0:02:52.62,Sub,,0,0,0,,if I used a voice to match his looks,
+Dialogue: 0,0:02:52.84,0:02:57.46,Sub,,0,0,0,,it'd suit the art, but not his background.
+Dialogue: 0,0:02:58.12,0:03:05.56,Sub,,0,0,0,,It might not fit what\NAlto himself wants to be.
+Dialogue: 0,0:03:06.20,0:03:13.08,Sub,,0,0,0,,So I thought if I didn't force it and\Njust did it my way, it might click.
+Dialogue: 0,0:03:13.20,0:03:14.74,Sub,,0,0,0,,Not that I gave up, but...
+Dialogue: 0,0:03:14.92,0:03:18.27,Sub,,0,0,0,,after reading the scenario,\NI felt more at ease.
+Dialogue: 0,0:03:18.32,0:03:21.34,Sub,,0,0,0,,I could do it without\Nworrying about the art.
+Dialogue: 0,0:03:22.84,0:03:52.40,Sub,,0,0,115,,I thought she'd go "hmph," but she falls,\Nblushes, frets, laughs like a kid. So human.
+Dialogue: 0,0:03:53.04,0:04:04.74,Sub,,0,0,0,,Around the panties scene she started to\Ncrack. I first saw her make faces like that.
+Dialogue: 0,0:04:06.28,0:04:19.08,Sub,,0,0,0,,She's so strong when singing, but outside\Nof that she has nothing. Not that it's sad.
+Dialogue: 0,0:04:19.96,0:04:38.34,Sub,,0,0,0,,That's why she burns for singing. That's\NSheryl, but as a woman she felt fragile.
+Dialogue: 0,0:04:39.46,0:04:46.82,Sub,,0,0,115,,Her character sheet said "an\Ninnocent, cheerful high school girl,"
+Dialogue: 0,0:04:47.28,0:04:47.59,Sub,,0,0,115,,and
+Dialogue: 0,0:04:47.64,0:04:56.20,Sub,,0,0,115,,my first art of Ranka had wild\Nexpressions, laughing hard, crying hard, so
+Dialogue: 0,0:04:56.38,0:05:11.34,Sub,,0,0,0,,I thought she'd be very emotional, but\Nshe steps back and watches over everyone,
+Dialogue: 0,0:05:11.86,0:05:13.06,Sub,,0,0,0,,kind of...
+Dialogue: 0,0:05:13.44,0:05:15.76,Sub,,0,0,0,,She wasn't just a girl who charges ahead,
+Dialogue: 0,0:05:15.96,0:05:17.62,Sub,,0,0,0,,so she was different from what I'd imagined.
+Dialogue: 0,0:05:18.42,0:05:34.62,Sub,,0,0,0,,Ranka slowly stepping into the spotlight\Nsynced almost perfectly with my own life.
+Dialogue: 0,0:05:35.18,0:05:47.62,Sub,,0,0,0,,First stage, first talks with seniors, with\NSheryl... I put those feelings into Ranka.
+Dialogue: 0,0:05:48.50,0:06:00.22,Sub,,0,0,0,,Such a fun experience, each episode full of\Nfresh surprises. Especially the TV series.
+Dialogue: 0,0:06:01.26,0:06:14.59,Sub,,0,0,115,,His manliness. He doesn't pose. He even\Nsays he's not a grown-up, just a kid.
+Dialogue: 0,0:06:14.64,0:06:21.92,Sub,,0,0,0,,At his core he says, "I'm a man."\NAnd a real man's man at that.
+Dialogue: 0,0:06:22.90,0:06:27.74,Sub,,0,0,0,,Saying things like that probably\Nmeans he's still a kid at heart.
+Dialogue: 0,0:06:28.54,0:06:40.36,Sub,,0,0,0,,So I decided not to overreach either,\Nand didn't overthink the acting.
+Dialogue: 2,0:00:01.66,0:00:09.63,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 592 615 l 592 701 l 58 701{\p0}
+Dialogue: 3,0:00:01.66,0:00:09.63,Cap,,0,0,0,,{\pos(325,658)\fs34\c&H0080FFC0&}▷ Meeting Klan
+Dialogue: 2,0:01:02.62,0:01:10.46,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 632 615 l 632 701 l 58 701{\p0}
+Dialogue: 3,0:01:02.62,0:01:10.46,Cap,,0,0,0,,{\pos(345,658)\fs34\c&H0080FFC0&}▷ Meeting Grace
+Dialogue: 2,0:02:04.61,0:02:12.06,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 506 615 l 506 701 l 58 701{\p0}
+Dialogue: 3,0:02:04.61,0:02:12.06,Cap,,0,0,0,,{\pos(282,658)\fs34\c&H0080FFC0&}▷ Alto's appeal
+Dialogue: 2,0:03:23.99,0:03:32.04,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 540 615 l 540 701 l 58 701{\p0}
+Dialogue: 3,0:03:23.99,0:03:32.04,Cap,,0,0,0,,{\pos(299,658)\fs34\c&H0080FFC0&}▷ Sheryl's appeal
+Dialogue: 2,0:04:41.74,0:04:49.71,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 506 615 l 506 701 l 58 701{\p0}
+Dialogue: 3,0:04:41.74,0:04:49.71,Cap,,0,0,0,,{\pos(282,658)\fs34\c&H0080FFC0&}▷ Ranka's appeal
+Dialogue: 2,0:06:01.98,0:06:09.83,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 506 615 l 506 701 l 58 701{\p0}
+Dialogue: 3,0:06:01.98,0:06:09.83,Cap,,0,0,0,,{\pos(282,658)\fs34\c&H0080FFC0&}▷ Ozma's appeal

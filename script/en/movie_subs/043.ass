@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,36,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.40,0:00:03.96,Sub,,0,0,0,,There should still be spare\NValkyries in the hangar further in!
+Dialogue: 0,0:00:04.08,0:00:08.54,Sub,,0,0,0,,Area B15 can't have made it.\NGoing there is pointless!
+Dialogue: 0,0:00:08.98,0:00:17.90,Sub,,0,0,0,,That's all you ever say! Maybe it's\Npointless, but someone may need help!
+Dialogue: 0,0:00:19.16,0:00:23.23,Sub,,0,0,0,,No! Don't go! Please, don't go! Mia!
+Dialogue: 0,0:00:23.28,0:00:29.78,Sub,,0,0,0,,Huh... where am I...?
+Dialogue: 0,0:00:32.18,0:00:36.22,Sub,,0,0,0,,No complaints, right?\NThen I'd like the payment sent soon.
+Dialogue: 0,0:00:36.78,0:00:37.98,Sub,,0,0,0,,Then we're fine.
+Dialogue: 0,0:00:38.82,0:00:44.42,Sub,,0,0,0,,And the parts I bought haven't arrived.\NLean on that old man for me, okay?
+Dialogue: 0,0:00:44.74,0:00:47.14,Sub,,0,0,0,,What? Well, that's a little...
+Dialogue: 0,0:00:48.82,0:00:51.38,Sub,,0,0,0,,Oh? Looks like you're awake.
+Dialogue: 0,0:00:52.32,0:00:53.23,Sub,,0,0,0,,How are we feeling...
+Dialogue: 0,0:00:53.28,0:00:55.80,Sub,,0,0,0,,...Mr. Rion Sakaki?

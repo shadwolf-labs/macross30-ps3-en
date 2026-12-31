@@ -1,0 +1,76 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,36,1
+
+Style: CapBox,Arial,20,&H00000000,&H00000000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Cap,Arial,28,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:17.48,Sub,,0,0,115,,It's the songs. In this anime the songs are\Nkey, carrying on from Mari Iijima's days.
+Dialogue: 0,0:00:18.90,0:00:32.54,Sub,,0,0,0,,Even his pushy line, "Listen to my song!"\NWhen you think about it, it's "Listen."
+Dialogue: 0,0:00:36.56,0:00:43.46,Sub,,0,0,0,,Not "please listen." Sometimes he says\Nthat, but it's "Listen!" One step further.
+Dialogue: 0,0:00:44.30,0:00:47.36,Sub,,0,0,0,,"I'm going to sing, so listen."
+Dialogue: 0,0:00:47.48,0:00:48.68,Sub,,0,0,0,,Just listen.
+Dialogue: 0,0:00:49.40,0:00:59.50,Sub,,0,0,0,,If Basara suddenly fired his missile pods,\Nsomething inside him must have broken.
+Dialogue: 0,0:01:00.72,0:01:09.20,Sub,,0,0,0,,Basara has an unshakable core,\Nso I was sure he'd never shoot.
+Dialogue: 0,0:01:10.18,0:01:12.38,Sub,,0,0,0,,The power of music, I suppose,
+Dialogue: 0,0:01:12.68,0:01:16.46,Sub,,0,0,0,,really flows through the story.
+Dialogue: 0,0:01:17.34,0:01:42.06,Sub,,0,0,0,,Beyond fighting with music, 7's music was\Nso fresh! 7 and the first were years ahead.
+Dialogue: 0,0:01:42.92,0:01:44.88,Sub,,0,0,0,,Not physical force,
+Dialogue: 0,0:01:46.30,0:01:47.96,Sub,,0,0,0,,but spiritual energy.
+Dialogue: 0,0:01:48.88,0:01:53.64,Sub,,0,0,0,,Accepting the enemy, not resisting.
+Dialogue: 0,0:01:55.48,0:01:59.92,Sub,,0,0,0,,That attitude was way\Ntoo far out for its time.
+Dialogue: 0,0:02:01.06,0:02:10.54,Sub,,0,0,0,,So no one got it at first. But\Ntoday, with the 30th anniversary too,
+Dialogue: 0,0:02:11.16,0:02:14.40,Sub,,0,0,0,,why is Macross 7 talked about again?
+Dialogue: 0,0:02:15.36,0:02:23.38,Sub,,0,0,0,,I think the times have finally caught\Nup with Macross 7's way of thinking.
+Dialogue: 0,0:02:24.76,0:02:30.82,Sub,,0,0,0,,I really feel that's why\Nit's having a revival now.
+Dialogue: 0,0:02:32.74,0:02:36.50,Sub,,0,0,115,,To me, Mylene loves Basara.
+Dialogue: 0,0:02:37.92,0:02:40.20,Sub,,0,0,115,,But she only half realizes it.
+Dialogue: 0,0:02:42.38,0:02:43.82,Sub,,0,0,115,,But I think she was in love.
+Dialogue: 0,0:02:44.66,0:02:49.46,Sub,,0,0,0,,Who's in the love triangle in 7?
+Dialogue: 0,0:02:49.68,0:02:55.18,Sub,,0,0,0,,Usually you'd think\NBasara, Mylene and Gamlin.
+Dialogue: 0,0:02:57.42,0:02:59.98,Sub,,0,0,0,,And there are others with\Na crush on Basara, too.
+Dialogue: 0,0:03:01.68,0:03:06.32,Sub,,0,0,0,,But it's not a triangle.\NIt's a love polygon!
+Dialogue: 0,0:03:06.60,0:03:08.65,Sub,,0,0,0,,A love polygon, huh...
+Dialogue: 0,0:03:08.70,0:03:10.13,Sub,,0,0,0,,People whose love is one-way,
+Dialogue: 0,0:03:10.18,0:03:12.18,Sub,,0,0,0,,a few. Sivil, too.
+Dialogue: 0,0:03:12.24,0:03:14.04,Sub,,0,0,0,,But Sivil's isn't one-way.
+Dialogue: 0,0:03:14.54,0:03:17.40,Sub,,0,0,0,,There's Gigil on her side.
+Dialogue: 0,0:03:18.52,0:03:21.60,Sub,,0,0,0,,It's a really complicated love polygon.
+Dialogue: 0,0:03:22.80,0:03:26.34,Sub,,0,0,0,,If I, Tomo Sakurai, had\Nto choose, Gamlin, maybe.
+Dialogue: 0,0:03:29.58,0:03:36.44,Sub,,0,0,0,,He's so earnest and kind.\NHe'd always be by my side.
+Dialogue: 0,0:03:37.24,0:03:39.45,Sub,,0,0,0,,When Basara goes off somewhere,
+Dialogue: 0,0:03:39.50,0:03:40.70,Sub,,0,0,0,,he doesn't come back, does he?
+Dialogue: 0,0:03:41.78,0:03:44.68,Sub,,0,0,0,,He has so much passion, but
+Dialogue: 0,0:03:45.16,0:03:48.10,Sub,,0,0,0,,I'd always be worried\Nabout what he's up to.
+Dialogue: 0,0:03:48.52,0:03:51.82,Sub,,0,0,0,,As her father, I don't want\Nher marrying either of them.
+Dialogue: 0,0:03:51.98,0:03:54.50,Sub,,0,0,0,,I don't think it'd work\Nout with either one.
+Dialogue: 0,0:03:56.48,0:04:01.88,Sub,,0,0,0,,Maybe she should find a\Nnew love, not those two.
+Dialogue: 0,0:04:02.60,0:04:04.78,Sub,,0,0,0,,Or maybe she doesn't need love at all.
+Dialogue: 0,0:04:05.52,0:04:07.14,Sub,,0,0,0,,Speaking as her dad, that is.
+Dialogue: 0,0:04:07.26,0:04:08.46,Sub,,0,0,0,,Mm.
+Dialogue: 0,0:04:08.52,0:04:14.80,Sub,,0,0,0,,He's chosen song, naturally.\NBasara won't choose anyone.
+Dialogue: 0,0:04:15.56,0:04:19.24,Sub,,0,0,0,,I think so too. Basara won't choose.
+Dialogue: 0,0:04:19.38,0:04:29.12,Sub,,0,0,0,,For Mylene, Gamlin is lovely\Ntoo, but it's Basara after all.
+Dialogue: 0,0:04:30.90,0:04:33.30,Sub,,0,0,0,,There was no doubt about that.
+Dialogue: 0,0:04:34.46,0:04:40.00,Sub,,0,0,0,,He probably has no idea\Nof separate roles at all.
+Dialogue: 0,0:04:40.40,0:04:51.28,Sub,,0,0,0,,It's all one. One. Song is part of love,\Ntoo. Energy can only be made of love.
+Dialogue: 0,0:04:51.62,0:04:56.94,Sub,,0,0,0,,With negative energy, I guess\Nall sorts of things get mixed in.
+Dialogue: 0,0:04:58.18,0:05:03.08,Sub,,0,0,0,,But the energy Basara gives\Noff is nothing but love.
+Dialogue: 0,0:05:04.10,0:05:09.24,Sub,,0,0,0,,All he wants is to become one.
+Dialogue: 0,0:05:10.70,0:05:14.88,Sub,,0,0,0,,That's love. And maybe\Nthat's the universe.
+Dialogue: 0,0:05:15.70,0:05:18.76,Sub,,0,0,0,,I'm not quite sure what I'm saying myself.
+Dialogue: 0,0:05:19.52,0:05:23.06,Sub,,0,0,0,,But people who get it will get it.
+Dialogue: 0,0:05:25.08,0:05:27.24,Sub,,0,0,0,,So it's fine if the\Nones who get it, get it.
+Dialogue: 2,0:00:01.99,0:00:09.90,CapBox,,0,0,0,,{\pos(0,0)\p1}m 10 615 l 487 615 l 487 701 l 10 701{\p0}
+Dialogue: 3,0:00:01.99,0:00:09.90,Cap,,0,0,0,,{\pos(248,658)\fs34\c&H0080FFC0&}▷ The power of the songs
+Dialogue: 2,0:02:34.01,0:02:42.82,CapBox,,0,0,0,,{\pos(0,0)\p1}m 10 615 l 601 615 l 601 701 l 10 701{\p0}
+Dialogue: 3,0:02:34.01,0:02:42.82,Cap,,0,0,0,,{\pos(306,658)\fs34\c&H0080FFC0&}▷ Where the love triangle goes

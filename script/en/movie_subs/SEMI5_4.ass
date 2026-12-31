@@ -1,0 +1,72 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,36,1
+
+Style: CapBox,Arial,20,&H00000000,&H00000000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Cap,Arial,28,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:10.78,Sub,,0,0,115,,She has two sides. One heart, but\Nshe gets big and small, she has both,
+Dialogue: 0,0:00:11.30,0:00:19.70,Sub,,0,0,0,,and she's so devoted and cute.\NI think that's her appeal.
+Dialogue: 0,0:00:19.90,0:00:28.77,Sub,,0,0,0,,I got to do cute and cool. Like\Ngetting the best of both. So fun.
+Dialogue: 0,0:00:28.82,0:00:41.48,Sub,,0,0,0,,When I was young I played cute, high-voiced\Nroles, then adult roles with age,
+Dialogue: 0,0:00:42.44,0:00:50.26,Sub,,0,0,0,,and then came Klan, a role\NI got when I could do both,
+Dialogue: 0,0:00:50.52,0:00:56.36,Sub,,0,0,0,,so in a way, she was the culmination\Nof everything I was back then.
+Dialogue: 0,0:00:56.98,0:00:57.99,Sub,,0,0,0,,Yes.
+Dialogue: 0,0:00:58.04,0:01:12.86,Sub,,0,0,115,,She has such a range: kindness, something\Nmotherly, and a very scary side too.
+Dialogue: 0,0:01:16.30,0:01:27.14,Sub,,0,0,0,,A complex personality, a character\Nyou just can't sum up in a word.
+Dialogue: 0,0:01:27.38,0:01:29.96,Sub,,0,0,0,,It's so much fun.
+Dialogue: 0,0:01:31.02,0:01:39.08,Sub,,0,0,0,,Lines you'd never say in real\Nlife. "Wow, I get to say this?"
+Dialogue: 0,0:01:40.22,0:01:43.60,Sub,,0,0,0,,It was fun. And I'll never forget this:
+Dialogue: 0,0:01:45.84,0:01:55.58,Sub,,0,0,115,,in the corridor at the studio, cast\Nmembers who aren't on go out and sit down
+Dialogue: 0,0:01:55.66,0:01:57.30,Sub,,0,0,0,,to relax,
+Dialogue: 0,0:01:57.38,0:02:09.56,Sub,,0,0,0,,and someone on staff casually said, "Grace\Nis in for a rough ride." I went, "Huh?"
+Dialogue: 0,0:02:11.00,0:02:25.44,Sub,,0,0,0,,"Grace gets much more intense." Hearing that\Nearly, I thought, "There's more coming?!"
+Dialogue: 0,0:02:26.52,0:02:34.75,Sub,,0,0,0,,Outside the studio, the scriptwriter\Nsaid there'd be a "Pine Salad"...
+Dialogue: 0,0:02:34.80,0:02:37.26,Sub,,0,0,115,,Was it Pine Salad then, or Pine Cake?
+Dialogue: 0,0:02:37.56,0:02:42.31,Sub,,0,0,115,,"An episode titled 'Pine-something.'"
+Dialogue: 0,0:02:42.36,0:02:44.26,Sub,,0,0,115,,I said, "Then he dies!"
+Dialogue: 0,0:02:44.80,0:02:50.40,Sub,,0,0,0,,It was "Pine Cake," an homage\Nto Roy Focker's pineapple salad,
+Dialogue: 0,0:02:51.82,0:02:53.04,Sub,,0,0,0,,and exactly the same...
+Dialogue: 0,0:02:54.32,0:03:03.32,Sub,,0,0,0,,He's not performing, but\Nwatching his sister's concert,
+Dialogue: 0,0:03:04.18,0:03:12.66,Sub,,0,0,0,,and the cockpit's covered in blood, and he\Ncollapses. I thought, "Oh no, he's dead."
+Dialogue: 0,0:03:13.42,0:03:18.16,Sub,,0,0,0,,Only once I got the script did\NI find out, "Phew, he's alive."
+Dialogue: 0,0:03:19.96,0:03:25.68,Sub,,0,0,115,,We always said, following the old Macross,
+Dialogue: 0,0:03:27.04,0:03:33.32,Sub,,0,0,115,,Luca has the Kakizaki slot, so\N"When does Luca go down?" Me or
+Dialogue: 0,0:03:33.98,0:03:39.02,Sub,,0,0,0,,Konishi, one of us goes down.\NI said that to Fukuyama a lot.
+Dialogue: 0,0:03:40.36,0:03:43.94,Sub,,0,0,0,,"Could be me, maybe me!"\NAnd then, "Yay! It's me!"
+Dialogue: 0,0:03:44.24,0:03:47.55,Sub,,0,0,0,,Of course. Anyone on the front line
+Dialogue: 0,0:03:47.60,0:03:49.28,Sub,,0,0,0,,probably thought so.
+Dialogue: 0,0:03:50.26,0:03:57.36,Sub,,0,0,0,,We said Ozma looks doomed, Luca looks\Ndoomed, but it went the other way.
+Dialogue: 0,0:03:58.04,0:04:07.14,Sub,,0,0,115,,I was shocked. Rumors had started that\Nsomeone dies in the twenty-somethings.
+Dialogue: 0,0:04:08.56,0:04:15.96,Sub,,0,0,115,,I thought, "Maybe it's me," but\Nit was the last one I'd expected.
+Dialogue: 0,0:04:16.76,0:04:34.08,Sub,,0,0,0,,I cried every time I watched. I cried it\Nall out at home, or I'd cry while recording.
+Dialogue: 0,0:04:34.76,0:04:44.09,Sub,,0,0,0,,I'd heard rumors about the big events, so\Nthose were decided in advance, I think.
+Dialogue: 0,0:04:44.14,0:05:00.54,Sub,,0,0,0,,But the direction, the final shots...\Nit must've been so hard on the staff.
+Dialogue: 0,0:05:01.06,0:05:10.02,Sub,,0,0,0,,Things changed a week before. Mr.\NKawamori changes things when inspired.
+Dialogue: 0,0:05:11.58,0:05:14.09,Sub,,0,0,0,,So you notice how tough things are
+Dialogue: 0,0:05:14.14,0:05:21.62,Sub,,0,0,0,,during recording. We had no idea what\Nwas going on. The result was impressive.
+Dialogue: 0,0:05:22.22,0:05:36.58,Sub,,0,0,0,,Changing next week's direction based on\Nlast week's recording? You rarely see that.
+Dialogue: 0,0:05:36.70,0:05:42.68,Sub,,0,0,0,,Looking back, it was rewarding, for us\Nand the staff. Maybe not at the time.
+Dialogue: 0,0:05:43.46,0:05:50.76,Sub,,0,0,0,,They were probably groaning back then,\Nbut now I bet they feel it paid off.
+Dialogue: 0,0:05:50.86,0:05:52.06,Sub,,0,0,0,,Hmm.
+Dialogue: 2,0:00:00.99,0:00:09.17,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 502 615 l 502 701 l 58 701{\p0}
+Dialogue: 3,0:00:00.99,0:00:09.17,Cap,,0,0,0,,{\pos(280,658)\fs34\c&H0080FFC0&}▷ Klan's appeal
+Dialogue: 2,0:01:00.85,0:01:08.39,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 542 615 l 542 701 l 58 701{\p0}
+Dialogue: 3,0:01:00.85,0:01:08.39,Cap,,0,0,0,,{\pos(300,658)\fs34\c&H0080FFC0&}▷ Grace's appeal
+Dialogue: 2,0:01:46.76,0:01:54.60,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 536 615 l 536 701 l 58 701{\p0}
+Dialogue: 3,0:01:46.76,0:01:54.60,Cap,,0,0,0,,{\pos(297,658)\fs34\c&H0080FFC0&}▷ Grace's sudden change
+Dialogue: 2,0:02:35.35,0:02:42.92,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 826 615 l 826 701 l 58 701{\p0}
+Dialogue: 3,0:02:35.35,0:02:42.92,Cap,,0,0,0,,{\pos(442,658)\fs34\c&H0080FFC0&}▷ Pineapple salad and "Pine Cake"
+Dialogue: 2,0:03:22.73,0:03:30.13,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 504 615 l 504 701 l 58 701{\p0}
+Dialogue: 3,0:03:22.73,0:03:30.13,Cap,,0,0,0,,{\pos(281,658)\fs34\c&H0080FFC0&}▷ Rumors at S.M.S.
+Dialogue: 2,0:04:01.83,0:04:09.31,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 492 615 l 492 701 l 58 701{\p0}
+Dialogue: 3,0:04:01.83,0:04:09.31,Cap,,0,0,0,,{\pos(275,658)\fs34\c&H0080FFC0&}▷ Michel's death

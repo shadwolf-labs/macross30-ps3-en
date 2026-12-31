@@ -1,0 +1,67 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,36,1
+
+Style: CapBox,Arial,20,&H00000000,&H00000000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Cap,Arial,28,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.60,0:00:05.10,Sub,,0,0,115,,The heroes we grow up with\Nalways defeat evil, right?
+Dialogue: 0,0:00:05.42,0:00:12.10,Sub,,0,0,115,,Teaming up with everyone,\Nusing super-powerful weapons,
+Dialogue: 0,0:00:12.82,0:00:17.08,Sub,,0,0,0,,stumbling, failing, somehow fighting evil
+Dialogue: 0,0:00:19.12,0:00:23.18,Sub,,0,0,0,,and winning: that's the\Nclassic story. But here,
+Dialogue: 0,0:00:25.70,0:00:28.26,Sub,,0,0,0,,it's not a weapon, it's a song.
+Dialogue: 0,0:00:28.98,0:00:34.96,Sub,,0,0,0,,Going out on the battlefield to\Nsing gradually became normal,
+Dialogue: 0,0:00:37.14,0:00:39.92,Sub,,0,0,0,,and enemy characters\Ninevitably appear in the story,
+Dialogue: 0,0:00:40.00,0:00:44.90,Sub,,0,0,0,,but I never thought of\Nthem as "enemies" either.
+Dialogue: 0,0:00:47.52,0:00:49.40,Sub,,0,0,0,,If not enemies, then what?
+Dialogue: 0,0:00:50.40,0:00:54.96,Sub,,0,0,0,,Basically, not meeting force with force,
+Dialogue: 0,0:00:55.40,0:00:56.60,Sub,,0,0,0,,Well...
+Dialogue: 0,0:00:56.72,0:00:57.92,Sub,,0,0,0,,Hmm...
+Dialogue: 0,0:00:58.46,0:01:01.08,Sub,,0,0,0,,but soul, or heart...
+Dialogue: 0,0:01:01.88,0:01:10.22,Sub,,0,0,0,,Not defeating them, but\Nbecoming one with them.
+Dialogue: 0,0:01:11.08,0:01:15.60,Sub,,0,0,0,,"Let's move a mountain with\Nsong," "move an island with song."
+Dialogue: 0,0:01:15.76,0:01:19.36,Sub,,0,0,0,,He lives holding only his own soul,
+Dialogue: 0,0:01:19.48,0:01:28.22,Sub,,0,0,0,,the very deepest root\Nof everything, purely.
+Dialogue: 0,0:01:29.00,0:01:36.10,Sub,,0,0,0,,That kind of person. If\Nanything, he's spiritual.
+Dialogue: 0,0:01:36.76,0:01:42.72,Sub,,0,0,115,,Well, she's always\Ncheerful, lively and bubbly,
+Dialogue: 0,0:01:43.16,0:01:46.74,Sub,,0,0,115,,though I wondered why she\Nwas always getting mad.
+Dialogue: 0,0:01:46.80,0:01:52.92,Sub,,0,0,115,,But she's always honest, able\Nto say just what she feels,
+Dialogue: 0,0:01:53.02,0:01:57.20,Sub,,0,0,0,,and I thought that was great.
+Dialogue: 0,0:01:57.58,0:02:02.32,Sub,,0,0,0,,Maybe it's because she's a kid that\Nshe can say whatever she wants.
+Dialogue: 0,0:02:02.72,0:02:09.28,Sub,,0,0,0,,As you grow up, there are things\Nyou think but don't say, right?
+Dialogue: 0,0:02:09.94,0:02:13.70,Sub,,0,0,0,,So I always thought it\Nwas nice and childlike.
+Dialogue: 0,0:02:15.62,0:02:20.08,Sub,,0,0,115,,In the first Macross, I played Max,
+Dialogue: 0,0:02:20.62,0:02:24.78,Sub,,0,0,115,,looking up at Focker and the others.
+Dialogue: 0,0:02:25.54,0:02:27.80,Sub,,0,0,115,,Now Max had arrived there, or rather,
+Dialogue: 0,0:02:27.86,0:02:31.48,Sub,,0,0,0,,he was a captain too, but\Ncompared with the captain
+Dialogue: 0,0:02:32.28,0:02:35.91,Sub,,0,0,0,,Hazama played, a bit younger,
+Dialogue: 0,0:02:35.96,0:02:40.36,Sub,,0,0,0,,more in Focker's position, I guess.
+Dialogue: 0,0:02:41.26,0:02:44.46,Sub,,0,0,0,,I'd come to that place myself,
+Dialogue: 0,0:02:45.02,0:02:50.95,Sub,,0,0,0,,so I played Max chasing\NKamiya's shadow in my head.
+Dialogue: 0,0:02:51.00,0:02:52.64,Sub,,0,0,0,,That's how it felt at first.
+Dialogue: 0,0:02:52.76,0:02:53.83,Sub,,0,0,0,,Yes.
+Dialogue: 0,0:02:53.88,0:02:59.67,Sub,,0,0,0,,Ultimately, Basara and Mylene,
+Dialogue: 0,0:02:59.72,0:03:02.10,Sub,,0,0,0,,the power of youth
+Dialogue: 0,0:03:03.82,0:03:07.32,Sub,,0,0,0,,saving the day: it was\Na coming-of-age story,
+Dialogue: 0,0:03:07.66,0:03:11.52,Sub,,0,0,0,,so Max and Milia lend all their strength,
+Dialogue: 0,0:03:12.20,0:03:15.86,Sub,,0,0,0,,but they knew they'd\Nprobably hit their limits.
+Dialogue: 0,0:03:15.98,0:03:17.46,Sub,,0,0,0,,That's how the two of them were, I'm told.
+Dialogue: 0,0:03:17.82,0:03:22.29,Sub,,0,0,0,,Both Max and Milia were\Ngeniuses, so from here on,
+Dialogue: 0,0:03:22.34,0:03:25.80,Sub,,0,0,0,,they entrusted the future to the young.
+Dialogue: 0,0:03:26.44,0:03:33.98,Sub,,0,0,0,,They watched with stern yet\Nwarm eyes, full of hope.
+Dialogue: 0,0:03:34.26,0:03:35.46,Sub,,0,0,0,,Mm-hm.
+Dialogue: 2,0:00:02.56,0:00:10.30,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 490 615 l 490 701 l 58 701{\p0}
+Dialogue: 3,0:00:02.56,0:00:10.30,Cap,,0,0,0,,{\pos(274,658)\fs34\c&H0080FFC0&}▷ Basara's appeal
+Dialogue: 2,0:01:39.39,0:01:47.96,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 490 615 l 490 701 l 58 701{\p0}
+Dialogue: 3,0:01:39.39,0:01:47.96,Cap,,0,0,0,,{\pos(274,658)\fs34\c&H0080FFC0&}▷ Mylene's appeal
+Dialogue: 2,0:02:15.99,0:02:25.94,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 478 615 l 478 701 l 58 701{\p0}
+Dialogue: 3,0:02:15.99,0:02:25.94,Cap,,0,0,0,,{\pos(268,658)\fs34\c&H0080FFC0&}▷ Max once more

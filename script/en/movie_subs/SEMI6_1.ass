@@ -1,0 +1,60 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,36,1
+
+Style: CapBox,Arial,20,&H00000000,&H00000000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Cap,Arial,28,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.66,0:00:08.00,Sub,,0,0,207,,If you want to learn Macross history,\Nit's the Macross Super-Dimension Seminar!!
+Dialogue: 0,0:00:14.84,0:00:16.72,Sub,,0,0,0,,Listen to my lecture!
+Dialogue: 0,0:00:19.46,0:00:25.18,Sub,,0,0,199,,Hi there! I'm Sheryl Nome, your proud\Nlecturer in Galactic Macross History!
+Dialogue: 0,0:00:26.98,0:00:30.46,Sub,,0,0,243,,Today, it's the newest\Npage added to history.
+Dialogue: 0,0:00:33.02,0:00:37.34,Sub,,0,0,243,,In the other world's time, it's\Napparently the 30th anniversary.
+Dialogue: 0,0:00:38.42,0:00:42.66,Sub,,0,0,243,,And to celebrate, they\Nmade this, Macross 30.
+Dialogue: 0,0:00:44.30,0:00:46.64,Sub,,0,0,243,,The line's connected like it's routine now.
+Dialogue: 0,0:00:48.24,0:00:54.98,Sub,,0,0,279,,For this 30th anniversary work, I\Nplayed Rion Sakaki. I'm Miyu Irino.
+Dialogue: 0,0:00:57.56,0:01:00.02,Sub,,0,0,277,,I'm Marina Inoue, the\Nvoice of Aisha Blanchette.
+Dialogue: 0,0:01:00.48,0:01:04.16,Sub,,0,0,277,,Thank you very much for buying the game.
+Dialogue: 0,0:01:07.58,0:01:09.86,Sub,,0,0,279,,Hello! I'm Haruka Chisuga,\Nthe voice of Mina Forte.
+Dialogue: 0,0:01:10.78,0:01:19.62,Sub,,0,0,279,,This game features the songstresses of\Nall 30 years of Macross. It's packed!
+Dialogue: 0,0:01:21.60,0:01:24.36,Sub,,0,0,0,,They're all part of the new\NGalactic Macross History.
+Dialogue: 0,0:01:25.18,0:01:26.38,Sub,,0,0,0,,What kind of man is Rion?
+Dialogue: 0,0:01:27.22,0:01:37.52,Sub,,0,0,115,,He loves flying, loves the sky. A\Npretty simple guy, personality-wise.
+Dialogue: 0,0:01:37.96,0:01:46.50,Sub,,0,0,0,,If anything, he feels like\Na classic hero, a real lead.
+Dialogue: 0,0:01:46.82,0:01:52.49,Sub,,0,0,0,,But though he's such a straight arrow,
+Dialogue: 0,0:01:52.54,0:02:03.94,Sub,,0,0,0,,his sister went missing, so he has a\Nheavy past. I keep that contrast in mind.
+Dialogue: 0,0:02:05.92,0:02:07.24,Sub,,0,0,0,,I thought, "She's got a big chest."
+Dialogue: 0,0:02:08.24,0:02:21.35,Sub,,0,0,115,,She's chief of a company's Ouroboros\NBranch, a girl of just 18 or 19.
+Dialogue: 0,0:02:21.40,0:02:33.56,Sub,,0,0,0,,A branch chief at her age! Hugely capable,\Na big-sister type, her profile said,
+Dialogue: 0,0:02:34.78,0:02:42.28,Sub,,0,0,0,,so Aisha came to me without much struggle.
+Dialogue: 0,0:02:43.46,0:02:51.35,Sub,,0,0,0,,You know that girl in class who looks\Nafter everyone, like a big sister?
+Dialogue: 0,0:02:51.40,0:02:52.74,Sub,,0,0,0,,That was my impression of her.
+Dialogue: 2,0:00:02.86,0:00:05.06,CapBox,,0,0,0,,{\pos(0,0)\p1}m 323 523 l 953 523 l 953 597 l 323 597{\p0}
+Dialogue: 3,0:00:02.86,0:00:05.06,Cap,,0,0,0,,{\pos(638,560)\fs34}Macross 30th Anniversary Program
+Dialogue: 2,0:00:05.70,0:00:13.04,CapBox,,0,0,0,,{\pos(0,0)\p1}m 402 127 l 878 127 l 878 205 l 402 205{\p0}
+Dialogue: 3,0:00:05.70,0:00:13.04,Cap,,0,0,0,,{\pos(640,166)\fs34}Special Intensive Course
+Dialogue: 2,0:00:05.70,0:00:13.04,CapBox,,0,0,0,,{\pos(0,0)\p1}m 316 571 l 964 571 l 964 689 l 316 689{\p0}
+Dialogue: 3,0:00:05.70,0:00:13.04,Cap,,0,0,0,,{\pos(640,630)\fs34}Macross Super-Dimension Seminar!!\NLecture 6
+Dialogue: 2,0:00:21.18,0:00:26.38,CapBox,,0,0,0,,{\pos(0,0)\p1}m 558 531 l 1142 531 l 1142 677 l 558 677{\p0}
+Dialogue: 3,0:00:21.18,0:00:26.38,Cap,,0,0,0,,{\pos(850,604)\fs34}Galactic Macross History\NLecturer Sheryl Nome
+Dialogue: 2,0:00:27.72,0:00:44.53,CapBox,,0,0,0,,{\pos(0,0)\p1}m 10 487 l 715 487 l 715 665 l 10 665{\p0}
+Dialogue: 3,0:00:27.72,0:00:44.53,Cap,,0,0,0,,{\pos(363,576)\fs34}Macross 30: Voices across the Galaxy
+Dialogue: 2,0:00:47.77,0:00:57.21,CapBox,,0,0,0,,{\pos(0,0)\p1}m 150 451 l 656 451 l 656 655 l 150 655{\p0}
+Dialogue: 3,0:00:47.77,0:00:57.21,Cap,,0,0,0,,{\pos(403,553)\fs34}Voice of Rion Sakaki\NMiyu Irino
+Dialogue: 2,0:00:57.78,0:01:06.22,CapBox,,0,0,0,,{\pos(0,0)\p1}m 110 453 l 698 453 l 698 653 l 110 653{\p0}
+Dialogue: 3,0:00:57.78,0:01:06.22,Cap,,0,0,0,,{\pos(404,553)\fs34}Voice of Aisha Blanchette\NMarina Inoue
+Dialogue: 2,0:01:06.79,0:01:19.70,CapBox,,0,0,0,,{\pos(0,0)\p1}m 150 451 l 678 451 l 678 653 l 150 653{\p0}
+Dialogue: 3,0:01:06.79,0:01:19.70,Cap,,0,0,0,,{\pos(414,552)\fs34}Voice of Mina Forte\NHaruka Chisuga
+Dialogue: 2,0:01:27.98,0:01:36.65,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 454 615 l 454 701 l 58 701{\p0}
+Dialogue: 3,0:01:27.98,0:01:36.65,Cap,,0,0,0,,{\pos(256,658)\fs34\c&H0080FFC0&}▷ Who is Rion?
+Dialogue: 2,0:02:09.79,0:02:17.16,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 504 615 l 504 701 l 58 701{\p0}
+Dialogue: 3,0:02:09.79,0:02:17.16,Cap,,0,0,0,,{\pos(281,658)\fs34\c&H0080FFC0&}▷ Who is Aisha?

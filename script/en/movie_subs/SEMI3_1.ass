@@ -1,0 +1,63 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,3,1,2,60,60,36,1
+
+Style: CapBox,Arial,20,&H00000000,&H00000000,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Cap,Arial,28,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.64,0:00:07.96,Sub,,0,0,207,,To learn Macross history, it's the\NMacross Super-Dimension Seminar!
+Dialogue: 0,0:00:15.04,0:00:16.66,Sub,,0,0,0,,Listen to my lecture!
+Dialogue: 0,0:00:19.50,0:00:24.78,Sub,,0,0,187,,Hi there! Sheryl Nome, proud\Nlecturer in galactic Macross history!
+Dialogue: 0,0:00:26.68,0:00:29.58,Sub,,0,0,223,,This time, let's study the Varauta War.
+Dialogue: 0,0:00:32.24,0:00:43.04,Sub,,0,0,223,,By 2030, the 2012 emigration project had New\NMacross-class fleets of ten million people.
+Dialogue: 0,0:00:45.04,0:00:53.84,Sub,,0,0,0,,In 2045, an unknown enemy attacked the\Nseventh fleet, Macross 7, and war broke out.
+Dialogue: 0,0:00:56.12,0:00:59.68,Sub,,0,0,0,,And aboard Macross 7\Nwas a certain rock band.
+Dialogue: 0,0:01:01.24,0:01:02.94,Sub,,0,0,0,,They were FIRE BOMBER!
+Dialogue: 0,0:01:04.26,0:01:09.64,Sub,,0,0,0,,Their vocalist, Basara Nekki, flew into\Nbattle unarmed and just made them listen.
+Dialogue: 0,0:01:10.84,0:01:13.12,Sub,,0,0,0,,"Listen to my song!" That's the one.
+Dialogue: 0,0:01:14.94,0:01:18.40,Sub,,0,0,0,,Oh, that must be him. Please, go ahead.
+Dialogue: 0,0:01:20.44,0:01:26.64,Sub,,0,0,0,,In Do You Remember Love? they fired. I\Nregret ending on shooting to fit two hours.
+Dialogue: 0,0:01:28.62,0:01:40.78,Sub,,0,0,0,,Macross was a first, but transforming-jet\Nand idol anime spread. So, "never again":
+Dialogue: 0,0:01:41.16,0:01:49.60,Sub,,0,0,0,,something no one would dare copy: first and\Nlast. So I came up with a singing pilot.
+Dialogue: 0,0:01:50.08,0:01:56.32,Sub,,0,0,115,,A pilot who sings and fights, maybe. But\Nsings and won't fight? Nobody would do that.
+Dialogue: 0,0:01:57.00,0:02:06.58,Sub,,0,0,115,,To keep the energy up and break from\NMinmay, one singer was weak, so: a band!
+Dialogue: 0,0:02:09.32,0:02:16.58,Sub,,0,0,0,,Honestly, I'm amazed that\Nidea ever got approved.
+Dialogue: 0,0:02:17.28,0:02:21.70,Sub,,0,0,0,,7 was the worst: "First, let's make\Nsomething the mecha fans will all hate!"
+Dialogue: 0,0:02:22.14,0:02:29.64,Sub,,0,0,0,,Or we'd never escape the first Macross.\NDoing it alongside its opposite, Plus,
+Dialogue: 0,0:02:30.50,0:02:36.24,Sub,,0,0,0,,I hoped seeing both together would get it\Nacross, but people rarely saw it that way.
+Dialogue: 0,0:02:36.62,0:02:41.70,Sub,,0,0,0,,So the moment 7 came out, it\Nwas "Quit singing, you idiot!"
+Dialogue: 0,0:02:42.66,0:02:46.15,Sub,,0,0,0,,I was set to direct Macross Plus,
+Dialogue: 0,0:02:46.20,0:02:55.94,Sub,,0,0,0,,as chief director. Who could handle the\Nseries? We thought Amino could, so we asked.
+Dialogue: 0,0:02:58.08,0:03:09.26,Sub,,0,0,0,,And going all in on songs, he said "No\Nbackground music!" Scary. No ordinary man.
+Dialogue: 0,0:03:12.22,0:03:24.86,Sub,,0,0,0,,It was fun, blowing away the usual rules\Nof drama. I was more adventurous back then.
+Dialogue: 0,0:03:26.46,0:03:32.56,Sub,,0,0,0,,In the first TV season, our rule was: no\Nshot setups that worked in other shows.
+Dialogue: 0,0:03:34.36,0:03:38.06,Sub,,0,0,0,,When we actually did it, it took\Nso much work. Sorry about that!
+Dialogue: 0,0:03:38.40,0:03:45.68,Sub,,0,0,0,,I'd thought everyone used those tricks, but\Nthey were essential for mass production.
+Dialogue: 0,0:03:46.94,0:03:58.60,Sub,,0,0,0,,Even so, could we bring in something to\Nsmash normal story structure? That's Basara.
+Dialogue: 2,0:00:02.83,0:00:05.06,CapBox,,0,0,0,,{\pos(0,0)\p1}m 326 523 l 956 523 l 956 605 l 326 605{\p0}
+Dialogue: 3,0:00:02.83,0:00:05.06,Cap,,0,0,0,,{\pos(641,564)\fs34}Macross 30th Anniversary Program
+Dialogue: 2,0:00:05.70,0:00:13.00,CapBox,,0,0,0,,{\pos(0,0)\p1}m 402 127 l 878 127 l 878 205 l 402 205{\p0}
+Dialogue: 3,0:00:05.70,0:00:13.00,Cap,,0,0,0,,{\pos(640,166)\fs34}Special Intensive Course
+Dialogue: 2,0:00:05.70,0:00:13.00,CapBox,,0,0,0,,{\pos(0,0)\p1}m 316 571 l 964 571 l 964 689 l 316 689{\p0}
+Dialogue: 3,0:00:05.70,0:00:13.00,Cap,,0,0,0,,{\pos(640,630)\fs34}Macross Super-Dimension Seminar!!\NLecture 3
+Dialogue: 2,0:00:21.14,0:00:26.35,CapBox,,0,0,0,,{\pos(0,0)\p1}m 566 543 l 1134 543 l 1134 677 l 566 677{\p0}
+Dialogue: 3,0:00:21.14,0:00:26.35,Cap,,0,0,0,,{\pos(850,610)\fs34}Galactic Macross History\NLecturer Sheryl Nome
+Dialogue: 2,0:00:26.98,0:00:35.59,CapBox,,0,0,0,,{\pos(0,0)\p1}m 35 507 l 873 507 l 873 585 l 35 585{\p0}
+Dialogue: 3,0:00:26.98,0:00:35.59,Cap,,0,0,0,,{\pos(454,546)\fs34}TV series: Oct 1994 - Oct 1995, 49 episodes
+Dialogue: 2,0:00:26.98,0:00:35.59,CapBox,,0,0,0,,{\pos(0,0)\p1}m 10 567 l 1001 567 l 1001 645 l 10 645{\p0}
+Dialogue: 3,0:00:26.98,0:00:35.59,Cap,,0,0,0,,{\pos(506,606)\fs34}Movie: The Galaxy's Calling Me! (released Oct 1995)
+Dialogue: 2,0:00:26.98,0:00:35.59,CapBox,,0,0,0,,{\pos(0,0)\p1}m 10 627 l 1077 627 l 1077 703 l 10 703{\p0}
+Dialogue: 3,0:00:26.98,0:00:35.59,Cap,,0,0,0,,{\pos(544,665)\fs34}OVA: Macross Dynamite 7, Dec 1997 - Aug 1998, 4 volumes
+Dialogue: 2,0:01:03.99,0:01:07.26,CapBox,,0,0,0,,{\pos(0,0)\p1}m 28 415 l 276 415 l 276 489 l 28 489{\p0}
+Dialogue: 3,0:01:03.99,0:01:07.26,Cap,,0,0,0,,{\pos(152,452)\fs34}Basara Nekki
+Dialogue: 2,0:01:50.50,0:01:57.94,CapBox,,0,0,0,,{\pos(0,0)\p1}m 58 615 l 514 615 l 514 701 l 58 701{\p0}
+Dialogue: 3,0:01:50.50,0:01:57.94,Cap,,0,0,0,,{\pos(286,658)\fs34\c&H0080FFC0&}▷ A singing pilot
